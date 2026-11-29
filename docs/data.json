@@ -1,6 +1,6 @@
 {
- "updated_il": "29.11.2026 13:46",
- "updated_iso": "2026-11-29T13:46:23.198068+02:00",
+ "updated_il": "29.11.2026 22:22",
+ "updated_iso": "2026-11-29T22:22:46.127401+02:00",
  "central_bank_rates": [
   {
    "label": "Israel — BoI",
@@ -75,17 +75,17 @@
  "fx": [
   {
    "label": "USD/ILS",
-   "value": 3.3118,
+   "value": 3.3221,
    "status": "ok",
-   "d1": -1.968153596702793,
+   "d1": 0.3110067342917855,
    "key": "ILS=X",
    "as_of": "2026-11-29"
   },
   {
    "label": "EUR/ILS",
-   "value": 3.6339,
+   "value": 3.5968,
    "status": "ok",
-   "d1": -1.7566617689667163,
+   "d1": -1.020119010166609,
    "key": "EURILS=X",
    "as_of": "2026-11-29"
   }
@@ -496,7 +496,7 @@
   "  JP yields (2026/11/26): {'1Y': 1.606, '3Y': 1.826, '5Y': 2.073, '10Y': 2.704}",
   "Indices: israel",
   "  search 'TA Banks 5': TA-BANKS.TA[TLV] TA Banks-5, HRL-F12.TA[TLV] Harel Index Funds Ltd. - Harel Sal (4A) TA-Banks 5, 204.TA[TLV] TA Banks 5-Equal Weight",
-  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, WETHAQ.KW[KUW] Wethaq Takaful Insurance Company K.S.C.P., CTIHY[PNK] China Taiping Insurance Holdings Company Limited, CINSF[PNK] China Taiping Insurance Holdings Company Limited, HIUC.MU[MUN] China Taiping Insurance Holdings Co Ltd",
+  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, CTIHY[PNK] China Taiping Insurance Holdings Company Limited, WETHAQ.KW[KUW] Wethaq Takaful Insurance Company K.S.C.P., CINSF[PNK] China Taiping Insurance Holdings Company Limited, 330.TA[TLV] TA-Insurance",
   "Indices: us",
   "Indices: europe",
   "Indices: asia",
