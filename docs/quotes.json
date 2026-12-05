@@ -1,7 +1,14 @@
 {
  "news": {
   "שב״א (Shva)": {
-   "items": [],
+   "items": [
+    {
+     "title": "המדריך הגדול לכרטיסי אשראי: מה זה, איך זה עובד ומה זה באמת עולה",
+     "source": "ביזפורטל",
+     "date": "2026-08-15",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51WHhUVGZza0RqNkYyZ0tZUVpCX0ctNE1QZ0Eta2pPQ002UWVORFdadUJ2U0YtNEItb3ZGcmVjMFJuMHVXeG9hak5hQUNMQXhjUzU4a0U1TGZnaWhMeUJLckt4RURHcUJtcE83NFZRc3hoV2lZWDlwSjFR?oc=5"
+    }
+   ],
    "status": "ok"
   },
   "מס״ב (Masav)": {
@@ -62,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-05T11:44:55+00:00",
+ "updated_iso": "2026-12-05T20:19:26+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -313,6 +320,12 @@
    },
    "news": [
     {
+     "title": "מזרחי טפחות מציע לפצל כל מניה לחמש",
+     "source": "פאנדר",
+     "date": "2026-11-23",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5YXpNdmt2S0x2TEEzcHpMWC1yd0owU2NCOXhBd2JGcE9IckhuODQ1QmljMEN0NEhIZzJCLWVmQ0hXeGRCSFNIZkFNeldNVUE0?oc=5"
+    },
+    {
      "title": "מזרחי-טפחות יבצע פיצול מניות - מה יקרה למחיר בשוק?",
      "source": "ספונסר",
      "date": "2026-11-23",
@@ -329,12 +342,6 @@
      "source": "היום",
      "date": "2026-11-22",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uMmpBMjFySmVHV085dGhuTkpTTkhRZ0ZsdER5OXR2eVRvYXFoQWtXWV9LUmgwaUpOYWtGX3VZWktIanFHX2wtV3E5bm02bTlaUkVHMHk1eGFHV0JIZV9kbmlIVHpJQQ?oc=5"
-    },
-    {
-     "title": "מזרחי טפחות יפצל את המניה ל-5: מה קרה לטסלה, לאנבידיה ולדלק אחרי פיצול",
-     "source": "ביזפורטל",
-     "date": "2026-11-22",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fTUg5VktGY3FERUhrWVNUUjNHZmkxTjA0dS1Hc0MycU5mb0g3NmxJalJ3NndVNkhWTDZpWGtaNGlEWHZ1OU00eFhHMHh4amhFdE5VNThwb3owMGF6WHZUMVpLWUYyWWRacmgwekFWM1Y?oc=5"
     }
    ]
   },
@@ -560,16 +567,16 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55dVRCZXRJOFg4TXNmbTh0S2trWnRVcThlbE5ETTdjaVhpcHNRdFk5eVpMdVd0c2dMb2RESkdybVVfU0ZtclNJLXYwV2k5MEhn?oc=5"
     },
     {
-     "title": "מה הכסף שלכם עשה בנובמבר?",
-     "source": "ביזפורטל",
-     "date": "2026-12-01",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85QWFyYjJiZFpwbktkRDdaMXQ1RVA2ZHdIdFNlQ0lFS3R1Y295VzlYQ1BvbnhxaElVbzRrTWdZVUhzeEdFTlFKVTRLM0RQTFFnNFpaS1RYT1h0UlI3emF2RnVWYnRPWWo4bmtXTzIyeEY0N2Q3N1JOQ0xR?oc=5"
-    },
-    {
      "title": "מגדל מכרה מניות רימון ב-47 מיליון שקל, יום לפני הצניחה במניה",
      "source": "גלובס",
      "date": "2026-11-26",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JR21OUnlhd0ZzX1JnS0hkcjVkdUJERXhnUlFCSmZUTG41dk1xcWNOcW5NRy1ZN1FBZnBycnpkV2dYS3JtcjhYaE91cjVadW1Rekl0UHNnNDlfZk5JYXN2S1dINlQ2WWc0?oc=5"
+    },
+    {
+     "title": "ענף הביטוח מתחזק, השבבים מאבדים גובה: המהפך בצמרת הבורסה בתל אביב",
+     "source": "כלכליסט",
+     "date": "2026-11-23",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wZnRaaFEwQkN1ZkpScU91bzJaNi1aTVUxdzRMY0lha2E1SE81Vk4wdVRjU190UkI0S1kwQmtSbnQzSFFnMS0tWGFPRldac3VaSVdqRDl5dEZialE3RHl0Vzdn?oc=5"
     }
    ]
   },
@@ -695,12 +702,6 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSWw3cTJGUWZ5bHZIalAtdXR4QnZsX2JYUExwNEx2LWR1d1hOem5HNXNuOVhXSHdYbzBxVDZUMkppNlNROGpRQjZOWGtsSUpZVVFrcmRQR0ViQUpYemFRWkRaOA?oc=5"
     },
     {
-     "title": "מניית עמל עולה 5% למרות ירידה ברווחים",
-     "source": "ביזפורטל",
-     "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9odzduVmVaV3J1VjhEYUMtZi1BVkRSOC00TjJkLUh0UjhxQXU2Nm5uN19JSHB6cDA3RmdVSVk1Z0J1bUtRSXFabERLcmlMb0RRY0xzNV9PM0NKd1p5V0J6ZE9PRFlFR0E0cEN6bFI2bng?oc=5"
-    },
-    {
      "title": "נעילה מעורבת בת\"א; הדולר זינק ומתקרב ל3.35 שקלים",
      "source": "גלובס",
      "date": "2026-11-24",
@@ -711,6 +712,12 @@
      "source": "כלכליסט",
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OM285UVh0b0k3aEFOTGpZQXI4TGNCd29JTXRoQ1FNZUhqN041SzZfekFsLVhPeS1jRjMxaVREb1ljMjkyVmNoLVZPZ3h6Q2NEOG5kMTc2VGVqUFdNWVFtdDV3?oc=5"
+    },
+    {
+     "title": "אלטשולר שחם פיננסים: חידוש תנאי המנכ״ל, יאיר לוינשטיין, לאישור האסיפה",
+     "source": "פאנדר",
+     "date": "2026-11-22",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1b05Ybzg3R1BLRjZQOTQ0TFFTS2JnSTJDbEdXaGk3QzZ4eDhLdmNhUEppUGdiSVZ5b0U4SW96WkRkSnZ4Y3drRVlSOXd3ajdv?oc=5"
     }
    ]
   },
