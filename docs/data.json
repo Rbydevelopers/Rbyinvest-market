@@ -1,13 +1,13 @@
 {
- "updated_il": "05.12.2026 22:18",
- "updated_iso": "2026-12-05T22:18:52.088639+02:00",
+ "updated_il": "06.12.2026 13:42",
+ "updated_iso": "2026-12-06T13:42:07.030778+02:00",
  "central_bank_rates": [
   {
    "label": "Israel — BoI",
    "value": 3.25,
    "status": "ok",
    "key": "israel",
-   "as_of": "2026-12-05"
+   "as_of": "2026-12-06"
   },
   {
    "label": "United States — Fed",
@@ -15,21 +15,21 @@
    "status": "ok",
    "key": "us",
    "display": "3.75–4.00%",
-   "as_of": "2026-12-05"
+   "as_of": "2026-12-06"
   },
   {
    "label": "Euro Area — ECB",
    "value": 2.5,
    "status": "ok",
    "key": "ecb",
-   "as_of": "2026-12-05"
+   "as_of": "2026-12-06"
   },
   {
    "label": "United Kingdom — BoE",
    "value": 3.96,
    "status": "ok",
    "key": "uk",
-   "as_of": "2026-12-05"
+   "as_of": "2026-12-06"
   },
   {
    "label": "Japan — BoJ",
@@ -45,7 +45,7 @@
    "status": "ok",
    "d1": 17.388955314311637,
    "key": "^VIX",
-   "as_of": "2026-12-05"
+   "as_of": "2026-12-06"
   },
   {
    "label": "Brent Oil",
@@ -53,7 +53,7 @@
    "status": "ok",
    "d1": -1.4095170578612426,
    "key": "BZ=F",
-   "as_of": "2026-12-05"
+   "as_of": "2026-12-06"
   },
   {
    "label": "Gold (USD/oz)",
@@ -61,15 +61,15 @@
    "status": "ok",
    "d1": 0.3288378584822116,
    "key": "GC=F",
-   "as_of": "2026-12-05"
+   "as_of": "2026-12-06"
   },
   {
    "label": "Silver (USD/oz)",
-   "value": 45.68,
+   "value": 46.12,
    "status": "ok",
-   "d1": -0.5291121313871994,
+   "d1": 0.4289561828107802,
    "key": "SI=F",
-   "as_of": "2026-12-05"
+   "as_of": "2026-12-06"
   }
  ],
  "fx": [
@@ -79,7 +79,7 @@
    "status": "ok",
    "d1": -0.21259436851336355,
    "key": "ILS=X",
-   "as_of": "2026-12-05"
+   "as_of": "2026-12-06"
   },
   {
    "label": "EUR/ILS",
@@ -87,7 +87,7 @@
    "status": "ok",
    "d1": -0.49772518465214244,
    "key": "EURILS=X",
-   "as_of": "2026-12-05"
+   "as_of": "2026-12-06"
   }
  ],
  "bond_yields": [
@@ -98,22 +98,22 @@
     "1Y": {
      "value": 4.71,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "3Y": {
      "value": 4.89,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "5Y": {
      "value": 4.92,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "10Y": {
      "value": 5.08,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     }
    }
   },
@@ -124,22 +124,22 @@
     "1Y": {
      "value": 3.06,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "3Y": {
      "value": 3.64,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "5Y": {
      "value": 3.84,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "10Y": {
      "value": 4.27,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     }
    }
   },
@@ -150,22 +150,22 @@
     "1Y": {
      "value": 3.01,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "3Y": {
      "value": 3.05,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "5Y": {
      "value": 3.06,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "10Y": {
      "value": 3.31,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     }
    }
   },
@@ -184,12 +184,12 @@
     "5Y": {
      "value": 4.9,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "10Y": {
      "value": 5.22,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     }
    }
   },
@@ -200,22 +200,22 @@
     "1Y": {
      "value": 1.71,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "3Y": {
      "value": 1.94,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "5Y": {
      "value": 2.19,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     },
     "10Y": {
      "value": 2.81,
      "status": "ok",
-     "as_of": "2026-12-05"
+     "as_of": "2026-12-06"
     }
    }
   }
@@ -231,7 +231,7 @@
     "m1": 5.577994482506665,
     "ytd": 15.808251183372324,
     "key": "TA35.TA",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    },
    {
     "label": "TA-90",
@@ -242,7 +242,7 @@
     "m1": 11.646508437157998,
     "ytd": 2.0150308729382838,
     "key": "TA90.TA",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    },
    {
     "label": "TA-125",
@@ -253,7 +253,7 @@
     "m1": 7.052846941411017,
     "ytd": 12.739193276650806,
     "key": "^TA125.TA",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    },
    {
     "label": "TA Banks 5",
@@ -279,7 +279,7 @@
     "m1": -5.092595121112309,
     "ytd": 6.596593736304879,
     "key": "^GSPC",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    },
    {
     "label": "Nasdaq Composite",
@@ -290,7 +290,7 @@
     "m1": -6.02152538499956,
     "ytd": 4.065009291255328,
     "key": "^IXIC",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    },
    {
     "label": "Dow Jones",
@@ -301,7 +301,7 @@
     "m1": -4.864169242531413,
     "ytd": 5.612391604104028,
     "key": "^DJI",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    },
    {
     "label": "Russell 2000",
@@ -312,7 +312,7 @@
     "m1": -2.941599975457332,
     "ytd": 11.72484136431362,
     "key": "^RUT",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    }
   ],
   "europe": [
@@ -325,7 +325,7 @@
     "m1": -1.9692323195026784,
     "ytd": 5.825303112107827,
     "key": "^GDAXI",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    },
    {
     "label": "CAC 40 — France",
@@ -336,7 +336,7 @@
     "m1": 2.072787125681086,
     "ytd": 2.42837463187926,
     "key": "^FCHI",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    },
    {
     "label": "FTSE 100 — United Kingdom",
@@ -347,7 +347,7 @@
     "m1": 1.3583607904734674,
     "ytd": 10.521168948629445,
     "key": "^FTSE",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    }
   ],
   "asia": [
@@ -360,7 +360,7 @@
     "m1": -3.6082133936136462,
     "ytd": 19.080947817812287,
     "key": "^N225",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    },
    {
     "label": "KOSPI — South Korea",
@@ -371,7 +371,7 @@
     "m1": -7.7808862943285035,
     "ytd": 24.37917554011184,
     "key": "^KS11",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    },
    {
     "label": "Nifty 50 — India",
@@ -382,19 +382,90 @@
     "m1": 7.254830052624639,
     "ytd": -1.6483192440326144,
     "key": "^NSEI",
-    "as_of": "2026-12-05"
+    "as_of": "2026-12-06"
    }
   ]
  },
  "calendar": [
   {
+   "date": "2026-12-07",
+   "time": "15:30",
+   "country": "EU",
+   "event": "ECB President-Designate Hernandez de Cos Speaks",
+   "previous": "—",
+   "forecast": "—"
+  },
+  {
    "date": "2026-12-09",
    "time": "21:00",
    "country": "US",
-   "event": "FOMC rate decision",
+   "event": "Federal Funds Rate",
+   "previous": "4.00%",
+   "forecast": "4.25%"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "21:00",
+   "country": "US",
+   "event": "FOMC Economic Projections",
    "previous": "—",
-   "forecast": "—",
-   "indicative": false
+   "forecast": "—"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "21:00",
+   "country": "US",
+   "event": "FOMC Statement",
+   "previous": "—",
+   "forecast": "—"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "21:30",
+   "country": "US",
+   "event": "FOMC Press Conference",
+   "previous": "—",
+   "forecast": "—"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:30",
+   "country": "US",
+   "event": "Core CPI m/m",
+   "previous": "0.3%",
+   "forecast": "0.2%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:30",
+   "country": "US",
+   "event": "Core CPI y/y",
+   "previous": "2.6%",
+   "forecast": "2.9%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:30",
+   "country": "US",
+   "event": "CPI m/m",
+   "previous": "0.4%",
+   "forecast": "-0.1%"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "15:30",
+   "country": "US",
+   "event": "CPI y/y",
+   "previous": "3.7%",
+   "forecast": "3.7%"
+  },
+  {
+   "date": "2026-12-11",
+   "time": "09:00",
+   "country": "UK",
+   "event": "GDP m/m",
+   "previous": "0.2%",
+   "forecast": "0.1%"
   },
   {
    "date": "2026-12-16",
@@ -464,11 +535,11 @@
   "  JP yields (2026/12/3): {'1Y': 1.714, '3Y': 1.935, '5Y': 2.193, '10Y': 2.81}",
   "Indices: israel",
   "  search 'TA Banks 5': TA-BANKS.TA[TLV] TA Banks-5, HRL-F12.TA[TLV] Harel Index Funds Ltd. - Harel Sal (4A) TA-Banks 5, 204.TA[TLV] TA Banks 5-Equal Weight",
-  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, AKHI.QA[DOH] Al Khaleej Takaful Insurance Company Q.P.S.C., WETHAQ.KW[KUW] Wethaq Takaful Insurance Company K.S.C.P., HIUC.SG[STU] China Taiping Insurance Holdings Co Ltd, 330.TA[TLV] TA-Insurance",
+  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, AKHI.QA[DOH] Al Khaleej Takaful Insurance Company Q.P.S.C., 330.TA[TLV] TA-Insurance, WETHAQ.KW[KUW] Wethaq Takaful Insurance Company K.S.C.P., CTIHY[PNK] China Taiping Insurance Holdings Company Limited",
   "Indices: us",
   "Indices: europe",
   "Indices: asia",
   "Calendar",
-  "  ForexFactory: 4 high-impact events"
+  "  ForexFactory: 10 high-impact events"
  ]
 }

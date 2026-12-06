@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-05T20:19:26+00:00",
+ "updated_iso": "2026-12-06T11:42:57+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -273,12 +273,6 @@
    },
    "news": [
     {
-     "title": "150 מיליון שקל למוטי בן משה, 70 מיליון לפסגות - מערך המימון של עופר ינאי נחשף",
-     "source": "כלכליסט",
-     "date": "2026-11-19",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNV2lLR2JfZkxVckpzZU90RFJHb3JrTFdlckEtTWNyTm1PaWM2eFAyZDdKNXdvdGdQOFRCVTdCRGtYR3JiSDhpbF9JeFlxeWJIeGZyemN6R05vbld2OVVVbFU5dw?oc=5"
-    },
-    {
      "title": "מזרחי טפחות בדרך למסחר בארה\"ב: מה זה ADR ומי עוד שם",
      "source": "ביזפורטל",
      "date": "2026-11-09",
@@ -295,6 +289,12 @@
      "source": "גלובס",
      "date": "2026-11-02",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PMzFZQnh5NEdCUzFncEJzNU5PTUpmTTNPaS00YklSYUtKeEFXTmZ1Z1J1enJkZ2xadUVVbUhaRFBpdUtnWVg4QndEbm9HR1cxOHc4Z056RUh4bmozVHFuTnZYcnpFUjVZ?oc=5"
+    },
+    {
+     "title": "דוראל הוסיפה 4%, מניית הבורסה 3.6%; אלקטרה נדל\"ן נושקת ל-1 מיליארד שקל; נעילה מעורבת בבורסה",
+     "source": "ביזפורטל",
+     "date": "2026-10-08",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Pc0U2NGJyZkxQeFpxLWJnR1MyQ0NqM25YamVySEo1Yk9vOGV5TjVwZ2tsNWU4QmhTaTlHVWhnWmtsM3pMTkxIQVR3TFpSVlYwZ3ZWQ2hEOF91WUtYX2JiZVp0TkFOZzhxNnR4VUdSU0E?oc=5"
     }
    ]
   },
@@ -332,16 +332,16 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwcTgxOGdSU2lYaWttWnVzWjR0MkEwenEyR1FRaklEWnpiVnEyNnlFSEhTRm9JTTRhWWxKV1g0RlVsbUFpX3pXc3JFVUp6ZjF5eUF4b1BLcm1tdGl5TFJfdlM4VXJxUQ?oc=5"
     },
     {
+     "title": "5 זה יותר טוב מ-1: בנק מזרחי יבצע פיצול מניות כדי לקרוץ למשקיעים קטנים",
+     "source": "TheMarker",
+     "date": "2026-11-22",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYTFWazFSOGJxMDZPSmpPTnlRLXQ0SDBIazFfd0ZISFU5SndMY05JNllpZEgySHp3TEZzcTE3RnBHeWxGWmx0ajhjRF90bzdhVU9zNTM5Y3hwWmh1bzlYY28zaTdCUGU2UUl2ZnJYQWdBZGowV0ppOG51MWJKM1h2MG55cjZ4QzgyTWthc0lfelY5TUpDSHU5VVFUdXdOUGhkaDNn?oc=5"
+    },
+    {
      "title": "מזרחי טפחות יבצע פיצול מניות: כל מניה תחולק לחמש",
      "source": "כלכליסט",
      "date": "2026-11-22",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HWk5ScjlKdnNCelVJQmlXcWMwSnRCcUpZWXY0SGJ4OXRBSHJ5UWMyRWUyRTJ6X1FmMTA5UGFRc3pza3VXaTJ5UWtUX1pkZFV6WDVybjU2aWRuWG9GRkVhVE5iNA?oc=5"
-    },
-    {
-     "title": "מזרחי טפחות רוצה להנגיש לכם את המניה: יפצל את המניה ביחס של 1:5",
-     "source": "היום",
-     "date": "2026-11-22",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uMmpBMjFySmVHV085dGhuTkpTTkhRZ0ZsdER5OXR2eVRvYXFoQWtXWV9LUmgwaUpOYWtGX3VZWktIanFHX2wtV3E5bm02bTlaUkVHMHk1eGFHV0JIZV9kbmlIVHpJQQ?oc=5"
     }
    ]
   },
@@ -467,6 +467,12 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jT1lkNTlnb245bkVJOF9WWkZVTHJ4YUoyNTg1SWVUQ1ZZdDEySW51YXY4LWZwdUtWbWNWc1BkcFRSd250N3JXR25zUEtQR296U3RDOUtwcGJDd2p6ZVdBY2EwRW9XWkZ5?oc=5"
     },
     {
+     "title": "השוואת דוחות חברות הביטוח: כלל ראשונה ברווח, מגדל בתשואה להון, הפניקס בשווי שוק, מנורה בתשואה ב5 שנים, הראל בהכנסות מביטוח",
+     "source": "פאנדר",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aQjEzcElWWDZSSlFPTnhmNEl6TnBlU1FFSEFhaXhDNkZzR3gySGhwbHVZTU5hNGZrS3B6eW0tX09CbGdfejFPYVp4bk1ZV3Ff?oc=5"
+    },
+    {
      "title": "יום תנודתי שננעל בעליות - מניות ה'טנק' זינקו טאואר עם 8.6%",
      "source": "ביזפורטל",
      "date": "2026-11-23",
@@ -477,12 +483,6 @@
      "source": "אייס",
      "date": "2026-11-22",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpOHp4NVdoN2oxT0xYeFBjYzNsWjB6b09XRWdmSEZjLWhua1h0bEx4bDdZUjUzeTIzTlBNSlRMeHdaRDl5bWYyanJ0Q3VxSF9LLVBRS0prME5RTENQT2cw?oc=5"
-    },
-    {
-     "title": "הראל הופכת לבעלת עניין בטבע ובאלביט; מכירת מניות בנובה",
-     "source": "פאנדר",
-     "date": "2026-11-16",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wSFlHdUhXdTlqM1dLN29EckJNbC1rbXI1RHJLWXRQb0w0ZkV2Z1ZNN3ltVWljUExJU1FmdWwzUFNidUNRMWdicC1ZY190TmZj?oc=5"
     }
    ]
   },
@@ -520,16 +520,16 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jT1lkNTlnb245bkVJOF9WWkZVTHJ4YUoyNTg1SWVUQ1ZZdDEySW51YXY4LWZwdUtWbWNWc1BkcFRSd250N3JXR25zUEtQR296U3RDOUtwcGJDd2p6ZVdBY2EwRW9XWkZ5?oc=5"
     },
     {
+     "title": "השוואת דוחות חברות הביטוח: כלל ראשונה ברווח, מגדל בתשואה להון, הפניקס בשווי שוק, מנורה בתשואה ב5 שנים, הראל בהכנסות מביטוח",
+     "source": "פאנדר",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aQjEzcElWWDZSSlFPTnhmNEl6TnBlU1FFSEFhaXhDNkZzR3gySGhwbHVZTU5hNGZrS3B6eW0tX09CbGdfejFPYVp4bk1ZV3Ff?oc=5"
+    },
+    {
      "title": "מנכ\"ל הפניקס השקעות אחרי הקריסה: \"הרבה מתעשרים נולדים בשבועות אלה\" - שוק ההון - TheMarker",
      "source": "TheMarker",
      "date": "2026-11-22",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRlRhbW4wSFNMNTBHaU1KRk94Z0t3Y0E4UlBFdG80ZXFFVFhQOHk5eGhWZ2N5SjBqS1VHR3ZMNzNMNF9MdW9QZ1h6SzAtX3FOQzhjYkRCQUVud3Q1Yk5Dd2hRVDFHNHFpNXBVNm12WFVLNy1qQW1WSEdMcFFza1ZGWGZmWk5zcjMtN3ZhOWJPQ0pHY0cxVkpyS3pYOTBZU0dJdzVR?oc=5"
-    },
-    {
-     "title": "ת״א 90 - הודעות החברות - 14.11.2026: הפניקס ירדה ל-7.65% מזכויות ההצבעה באנרג׳יאן",
-     "source": "פאנדר",
-     "date": "2026-11-15",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yeUtBclV1RGVOU2xCU2ViRnVUTHpJeXVfWE90aExyVzdGWE9QMU8xUXVQZDdSUHBEMnlZZWpXV2Q0THdJZ3loUlltaTNueGQ5?oc=5"
     }
    ]
   },
@@ -602,6 +602,12 @@
    },
    "news": [
     {
+     "title": "כלל ביטוח",
+     "source": "פואנטה",
+     "date": "2026-12-06",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sclk5c01wWENTR2YyLWNvZWp5UTBUeWt3blNBRWxib0JuVWRRdFB2TUV6c3dwWDM0dXEwZlJ4d3ZpeEJCN3d2aFFQYk9LLW9rSi16NkxrWmZIUjZW?oc=5"
+    },
+    {
      "title": "הימור של 3 מיליארד שקל: כלל ביטוח רוכשת נתח ענק בהפניקס",
      "source": "אייס",
      "date": "2026-12-04",
@@ -618,12 +624,6 @@
      "source": "פאנדר",
      "date": "2026-12-02",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55dVRCZXRJOFg4TXNmbTh0S2trWnRVcThlbE5ETTdjaVhpcHNRdFk5eVpMdVd0c2dMb2RESkdybVVfU0ZtclNJLXYwV2k5MEhn?oc=5"
-    },
-    {
-     "title": "זינוק של 500% בפחות מ-3 שנים: האם למניות הללו יש לאן לעלות?",
-     "source": "גלובס",
-     "date": "2026-12-02",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jT1lkNTlnb245bkVJOF9WWkZVTHJ4YUoyNTg1SWVUQ1ZZdDEySW51YXY4LWZwdUtWbWNWc1BkcFRSd250N3JXR25zUEtQR296U3RDOUtwcGJDd2p6ZVdBY2EwRW9XWkZ5?oc=5"
     }
    ]
   },
@@ -655,6 +655,12 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jT1lkNTlnb245bkVJOF9WWkZVTHJ4YUoyNTg1SWVUQ1ZZdDEySW51YXY4LWZwdUtWbWNWc1BkcFRSd250N3JXR25zUEtQR296U3RDOUtwcGJDd2p6ZVdBY2EwRW9XWkZ5?oc=5"
     },
     {
+     "title": "השוואת דוחות חברות הביטוח: כלל ראשונה ברווח, מגדל בתשואה להון, הפניקס בשווי שוק, מנורה בתשואה ב5 שנים, הראל בהכנסות מביטוח",
+     "source": "פאנדר",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aQjEzcElWWDZSSlFPTnhmNEl6TnBlU1FFSEFhaXhDNkZzR3gySGhwbHVZTU5hNGZrS3B6eW0tX09CbGdfejFPYVp4bk1ZV3Ff?oc=5"
+    },
+    {
      "title": "רק מניית ביטוח אחת עלתה בת\"א באוקטובר: ומי איבדה כמעט 18%?",
      "source": "ice (אייס)",
      "date": "2026-11-03",
@@ -665,12 +671,6 @@
      "source": "פאנדר",
      "date": "2026-10-19",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2LV93TEtxOGZtejVfNHdCRXptRHV2T1J6M000QmxKRTkwUzF5Qi1pUmdjcWpWbzBrX3VsU2plc25xOE1YamlnQjJUS2d6MkhH?oc=5"
-    },
-    {
-     "title": "נעילה ירוקה: מניות הביטוח זינקו - איילון עלתה 4.1%, מנורה 3.7%; ת\"א 35 עלה 1.6%",
-     "source": "ביזפורטל",
-     "date": "2026-10-16",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sSzVMSjAteWF1bmpydmtuNmQtZ19Rb3NETUhKcy02R29OR1hBZmVDWmJoczI5WW1qZFUtNk5PbGZrX3VzcHRrQzVYSUNQMU8wbHJfLUZSVFl1TmtGTVhNZm9rVE1Fc3pZUU41NktON0g?oc=5"
     }
    ]
   },
@@ -743,6 +743,12 @@
    },
    "news": [
     {
+     "title": "הדקה שבה אפליקציות המסחר קרסו וכולם רק רצו לקנות מניה אחת",
+     "source": "גלובס",
+     "date": "2026-11-24",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HOGZ3R2xlOGp2OEo1VmJKUXRsR1A4aE1LQnhiWlZLWkt6Zl9PeERjOFdPcEhvTTZCZGNCRW1sbTk5Yjl6cWNYdzNud0JSbEV6WFN3VXFYdHlRMjZKa25FR055X0o3QVNm?oc=5"
+    },
+    {
      "title": "מניית מיטב צנחה אחרי פרצת אבטחה: מידע אישי של כ-3,000 לקוחות נחשף",
      "source": "מעריב",
      "date": "2026-09-29",
@@ -759,12 +765,6 @@
      "source": "TheMarker",
      "date": "2026-08-25",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0h3R2ZUVC1jRVZ2Skd3YVIyZ0IzRHpKVkt2Ri1NVkhBSWZpWjNmU1RnYmVxZGUwSVpoNzFMUEcwT2lxTXV6blg1TkFwcmZpM2hTNjdyN054MXJIRGxOakpORldpQ2JNWmdHX1g2M1lqRFZ5TnBJNi0zR1ZSbS14eHI1dFpJR3E3T0hrTXg1d1poQ3RQVTUyMHR1X0hveGtjRXluNldYS2hOVENSdHJYQVY0Y3BCekFJM2xsNGxZYjliRzA?oc=5"
-    },
-    {
-     "title": "דמי הניהול במיטב התייקרו ב-40% ב-4 שנים, ושיעורי הרווחיות זינקו לשיא",
-     "source": "TheMarker",
-     "date": "2026-08-17",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeUYtaEdoOEc4aXdENzlkTDRsQ1hSc2p5ZnR1NTJoa1JHZFFhNWJxY3V6VUNDMUN2Ri1UT0xMalM4dmR4MEY4VEk3MEF3YUFBRG5IanFjcmg0UWhURzVzUHBmc0VZMWhReWZwNWNnZ25LWDBZVTU2dmtqTlMtdnFZOEk1bVRiY3VQSURXUWpCQkhmQk5MWjd0UXpEanEyYWpZZFdB?oc=5"
     }
    ]
   }
