@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-06T11:42:57+00:00",
+ "updated_iso": "2026-12-06T20:20:30+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -602,6 +602,12 @@
    },
    "news": [
     {
+     "title": "הבורסה מחכה ל\"עלה בידי\": האם הראלי בתל אביב יימשך ומה מסמנים פערי הארביטראז'?",
+     "source": "ביזפורטל",
+     "date": "2026-12-06",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZSFFpYUlneXlHanBhajN1NVNoLXdDTm8wc1NrQlhXbmlRM1hpZEVyX3FWaUV5LUFTa0ltaVdWYjBRXzIzbmZpbkxFY21pSFVKekdjNkM3LW9sY3c4T29iS0s4bWtkQ0tDTW1hc2hYNTE?oc=5"
+    },
+    {
      "title": "כלל ביטוח",
      "source": "פואנטה",
      "date": "2026-12-06",
@@ -618,12 +624,6 @@
      "source": "גלובס",
      "date": "2026-12-03",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Weng4RTVSZlV4eE5vNmJfQU1HZURRX2llY2lHMVVGRk5GUnlvZXVmT3M2bDJsTVFFbjdpTHZ2ZG51dTlvLW5veXZrNGNDd3BhMlRnLVI5SzhTaF9NczBZa01QbGpzYlcw?oc=5"
-    },
-    {
-     "title": "דירוג 7 דוחות חברות הביטוח: מגדל, הפניקס, הראל, מנורה מבטחים, כלל, איילון והכשרה",
-     "source": "פאנדר",
-     "date": "2026-12-02",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55dVRCZXRJOFg4TXNmbTh0S2trWnRVcThlbE5ETTdjaVhpcHNRdFk5eVpMdVd0c2dMb2RESkdybVVfU0ZtclNJLXYwV2k5MEhn?oc=5"
     }
    ]
   },
