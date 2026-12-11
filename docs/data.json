@@ -1,35 +1,35 @@
 {
- "updated_il": "11.12.2026 01:57",
- "updated_iso": "2026-12-11T01:57:13.065879+02:00",
+ "updated_il": "11.12.2026 21:18",
+ "updated_iso": "2026-12-11T21:18:45.258865+02:00",
  "central_bank_rates": [
   {
    "label": "Israel — BoI",
    "value": 3.25,
    "status": "ok",
    "key": "israel",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   },
   {
    "label": "United States — Fed",
-   "value": 4.0,
+   "value": 4.25,
    "status": "ok",
    "key": "us",
-   "display": "3.75–4.00%",
-   "as_of": "2026-12-10"
+   "display": "4.00–4.25%",
+   "as_of": "2026-12-11"
   },
   {
    "label": "Euro Area — ECB",
    "value": 2.5,
    "status": "ok",
    "key": "ecb",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   },
   {
    "label": "United Kingdom — BoE",
    "value": 3.96,
    "status": "ok",
    "key": "uk",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   },
   {
    "label": "Japan — BoJ",
@@ -41,53 +41,53 @@
  "commodities": [
   {
    "label": "VIX",
-   "value": 26.23,
+   "value": 22.97,
    "status": "ok",
-   "d1": 26.53159730560548,
+   "d1": -12.42851805480395,
    "key": "^VIX",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   },
   {
    "label": "Brent Oil",
-   "value": 89.53,
+   "value": 83.32,
    "status": "ok",
-   "d1": -0.18951858944142863,
+   "d1": -7.6070088568826915,
    "key": "BZ=F",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   },
   {
    "label": "Gold (USD/oz)",
-   "value": 3694.0,
+   "value": 3748.0,
    "status": "ok",
-   "d1": -2.835500222094889,
+   "d1": 0.058731142698431604,
    "key": "GC=F",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   },
   {
    "label": "Silver (USD/oz)",
-   "value": 43.08,
+   "value": 43.8,
    "status": "ok",
-   "d1": -5.260954848102184,
+   "d1": -0.23460957373192537,
    "key": "SI=F",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   }
  ],
  "fx": [
   {
    "label": "USD/ILS",
-   "value": 3.3288,
+   "value": 3.3159,
    "status": "ok",
-   "d1": 1.791937760079998,
+   "d1": 1.3162988349701532,
    "key": "ILS=X",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   },
   {
    "label": "EUR/ILS",
-   "value": 3.5872,
+   "value": 3.5785,
    "status": "ok",
-   "d1": 0.870949967005008,
+   "d1": 0.4855931179299944,
    "key": "EURILS=X",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-11"
   }
  ],
  "bond_yields": [
@@ -98,22 +98,22 @@
     "1Y": {
      "value": 4.7,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "3Y": {
      "value": 4.75,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "5Y": {
      "value": 4.78,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "10Y": {
      "value": 4.93,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     }
    }
   },
@@ -124,22 +124,22 @@
     "1Y": {
      "value": 3.06,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "3Y": {
      "value": 3.64,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "5Y": {
      "value": 3.84,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "10Y": {
      "value": 4.27,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     }
    }
   },
@@ -148,24 +148,24 @@
    "label": "Germany",
    "tenors": {
     "1Y": {
-     "value": 3.01,
+     "value": 2.99,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "3Y": {
-     "value": 3.0,
+     "value": 2.93,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "5Y": {
-     "value": 3.0,
+     "value": 2.94,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "10Y": {
-     "value": 3.24,
+     "value": 3.2,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     }
    }
   },
@@ -182,14 +182,14 @@
      "status": "missing"
     },
     "5Y": {
-     "value": 4.78,
+     "value": 4.77,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "10Y": {
      "value": 5.09,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     }
    }
   },
@@ -198,24 +198,24 @@
    "label": "Japan",
    "tenors": {
     "1Y": {
-     "value": 1.69,
+     "value": 1.7,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "3Y": {
-     "value": 1.88,
+     "value": 1.87,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "5Y": {
      "value": 2.09,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     },
     "10Y": {
-     "value": 2.69,
+     "value": 2.68,
      "status": "ok",
-     "as_of": "2026-12-10"
+     "as_of": "2026-12-11"
     }
    }
   }
@@ -224,36 +224,36 @@
   "israel": [
    {
     "label": "TA-35",
-    "value": 4119.17,
+    "value": 4149.39,
     "status": "ok",
-    "d1": -0.8327357791910073,
-    "w1": 1.5541918253068499,
-    "m1": 2.632862137162073,
-    "ytd": 13.824751607176244,
+    "d1": 0.8619485363716928,
+    "w1": -0.9916619538985261,
+    "m1": 2.2332032453033612,
+    "ytd": 14.65982481691157,
     "key": "TA35.TA",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    },
    {
     "label": "TA-90",
-    "value": 3809.1,
+    "value": 3837.73,
     "status": "ok",
-    "d1": -0.8062363730018784,
-    "w1": 0.515893670125056,
-    "m1": 7.014631070832622,
-    "ytd": -0.1240217936263055,
+    "d1": 0.9631335541255615,
+    "w1": -1.3609433852747488,
+    "m1": 5.382926433403545,
+    "ytd": 0.6266640582870409,
     "key": "TA90.TA",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    },
    {
     "label": "TA-125",
-    "value": 4046.67,
+    "value": 4075.9,
     "status": "ok",
-    "d1": -0.8837199957136721,
-    "w1": 1.4419117089948141,
-    "m1": 3.78977747874365,
-    "ytd": 10.717822638640428,
+    "d1": 0.8831185405584696,
+    "w1": -1.083590891025188,
+    "m1": 3.1351189864309292,
+    "ytd": 11.517561647689734,
     "key": "^TA125.TA",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    },
    {
     "label": "TA Banks 5",
@@ -273,117 +273,117 @@
   "us": [
    {
     "label": "S&P 500",
-    "value": 7046.57,
+    "value": 7092.81,
     "status": "ok",
-    "d1": -2.913997868886109,
-    "w1": -4.85297228993119,
-    "m1": -6.3072032378391985,
-    "ytd": 2.9372554848988486,
+    "d1": 0.6562091276818727,
+    "w1": -2.799202564117831,
+    "m1": -6.910927559952295,
+    "ytd": 3.6127391511759477,
     "key": "^GSPC",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    },
    {
     "label": "Nasdaq Composite",
-    "value": 23334.34,
+    "value": 23619.38,
     "status": "ok",
-    "d1": -3.029669936595669,
-    "w1": -5.807445820987523,
-    "m1": -6.907916446705842,
-    "ytd": 0.39733950683111807,
+    "d1": 1.2215600298045137,
+    "w1": -2.3458951578902876,
+    "m1": -7.251994429808084,
+    "ytd": 1.6237532772336971,
     "key": "^IXIC",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    },
    {
     "label": "Dow Jones",
-    "value": 49148.59,
+    "value": 49209.65,
     "status": "ok",
-    "d1": -3.1271837122361146,
-    "w1": -3.925731201033833,
-    "m1": -5.903100087620084,
-    "ytd": 2.2580659842873274,
+    "d1": 0.12423264623484531,
+    "w1": -3.05578509248573,
+    "m1": -6.243206491908893,
+    "ytd": 2.3851038856481654,
     "key": "^DJI",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    },
    {
     "label": "Russell 2000",
-    "value": 2653.03,
+    "value": 2659.31,
     "status": "ok",
-    "d1": -2.9922637832020316,
-    "w1": -4.522765123043381,
-    "m1": -5.967080325901586,
-    "ytd": 6.894527716819643,
+    "d1": 0.23684041251845755,
+    "w1": -4.096650780135203,
+    "m1": -6.568146710479872,
+    "ytd": 7.147864778957658,
     "key": "^RUT",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    }
   ],
   "europe": [
    {
     "label": "DAX — Germany",
-    "value": 25975.26,
+    "value": 25315.6,
     "status": "ok",
-    "d1": 0.8395885447457951,
-    "w1": 0.6744618850459405,
-    "m1": -1.1113853197768364,
-    "ytd": 6.062983836945102,
+    "d1": -1.1304456075789449,
+    "w1": -2.3206775221126907,
+    "m1": -5.052625610764306,
+    "ytd": 3.3694390900775195,
     "key": "^GDAXI",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    },
    {
     "label": "CAC 40 — France",
-    "value": 8375.78,
+    "value": 8230.29,
     "status": "ok",
-    "d1": 0.7860011696949609,
-    "w1": 0.19966802605884126,
-    "m1": 1.7305390563924439,
-    "ytd": 2.776615417356898,
+    "d1": -0.36944964038004846,
+    "w1": -1.4029559633203514,
+    "m1": -1.2310293654213655,
+    "ytd": 0.9913496418491929,
     "key": "^FCHI",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    },
    {
     "label": "FTSE 100 — United Kingdom",
-    "value": 10877.32,
+    "value": 10790.92,
     "status": "ok",
-    "d1": -0.9189109418461294,
-    "w1": -0.4500955246419247,
-    "m1": 1.169320916818517,
-    "ytd": 9.524537171695592,
+    "d1": -0.7941298333551061,
+    "w1": -1.6889105264173976,
+    "m1": -0.4114261282358922,
+    "ytd": 8.65456529233648,
     "key": "^FTSE",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    }
   ],
   "asia": [
    {
     "label": "Nikkei 225 — Japan",
-    "value": 59354.99,
+    "value": 59814.04,
     "status": "ok",
-    "d1": -1.0953413478324348,
-    "w1": -2.107347265448567,
-    "m1": 0.9859350941293643,
-    "ytd": 17.909417674854012,
+    "d1": 0.773398823827276,
+    "w1": -2.914887738082872,
+    "m1": -1.0677200908768336,
+    "ytd": 18.821327724332914,
     "key": "^N225",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    },
    {
     "label": "KOSPI — South Korea",
-    "value": 5260.88,
+    "value": 5351.09,
     "status": "ok",
-    "d1": -1.2673625238531994,
-    "w1": -1.6448361467219064,
-    "m1": 4.822415103995148,
-    "ytd": 24.837867963135896,
+    "d1": 1.7147314317557338,
+    "w1": -3.029575848763033,
+    "m1": 2.1369953301748845,
+    "ytd": 26.978502123833504,
     "key": "^KS11",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    },
    {
     "label": "Nifty 50 — India",
-    "value": 25963.35,
+    "value": 25719.45,
     "status": "ok",
-    "d1": 0.10796075789114568,
-    "w1": 1.1427721440397276,
-    "m1": 3.668245331521569,
-    "ytd": -0.6362516168841426,
+    "d1": -0.939402636002451,
+    "w1": 0.2766213180108057,
+    "m1": 2.694383102179776,
+    "ytd": -1.5696772884259635,
     "key": "^NSEI",
-    "as_of": "2026-12-10"
+    "as_of": "2026-12-11"
    }
   ]
  },
@@ -459,12 +459,12 @@
   "  US yields (12/10/2026): {'1Y': 4.7, '3Y': 4.75, '5Y': 4.78, '10Y': 4.93}",
   "  IL sheet 'nominal' shape=(470, 11)\n                                                                              0                    1              2                         3         4         5         6         7         8          9          10\n0                                                                            NaN                  NaN            NaN                       NaN       NaN       NaN       NaN       NaN       NaN        NaN        NaN\n1                                                                            NaN                  NaN            NaN                       NaN       NaN       NaN       NaN       NaN       NaN        NaN        NaN\n2  Nominal rate of return derived from the zero coupon yield curve estimation1,3                  NaN            NaN                       NaN       NaN       NaN       NaN       NaN       NaN        NaN        NaN\n3                                                     (monthy averages, percent)                  NaN            NaN                       NaN       NaN       NaN       NaN       NaN       NaN        NaN        NaN\n4                                                                            NaN                  NaN            NaN                       NaN       NaN       NaN       NaN       NaN       NaN        NaN        NaN\n5                                                                            NaN                  NaN            NaN                       NaN       NaN       NaN       NaN       NaN       NaN        NaN       \n...\n                                                                                                                                         0    1    2    3   4   5   6   7   8   9   10\n467  3 The nominal yields include a premium component as well as biases deriving from differences in taxation, liquidity, or market depth.   NaN  NaN  NaN NaN NaN NaN NaN NaN NaN NaN\n468                                                                                         ",
   "  IL yields (sheet nominal, row 2026-11-30 00:00:00): {'1Y': 3.0613363805138287, '3Y': 3.642227670318575, '5Y': 3.8365828021023005, '10Y': 4.272590250794025}",
-  "  DE yields: {'1Y': 3.01, '3Y': 3.0, '5Y': 3.0, '10Y': 3.24}",
-  "  UK yields: {'1Y': None, '3Y': None, '5Y': 4.7801, '10Y': 5.0882}",
-  "  JP yields (2026/12/9): {'1Y': 1.687, '3Y': 1.877, '5Y': 2.088, '10Y': 2.694}",
+  "  DE yields: {'1Y': 2.99, '3Y': 2.93, '5Y': 2.94, '10Y': 3.2}",
+  "  UK yields: {'1Y': None, '3Y': None, '5Y': 4.7736, '10Y': 5.092}",
+  "  JP yields (2026/12/10): {'1Y': 1.697, '3Y': 1.874, '5Y': 2.086, '10Y': 2.681}",
   "Indices: israel",
   "  search 'TA Banks 5': TA-BANKS.TA[TLV] TA Banks-5, HRL-F12.TA[TLV] Harel Index Funds Ltd. - Harel Sal (4A) TA-Banks 5, 204.TA[TLV] TA Banks 5-Equal Weight",
-  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, CTIHY[PNK] China Taiping Insurance Holdings Company Limited, AKHI.QA[DOH] Al Khaleej Takaful Insurance Company Q.P.S.C., TA-INS.TA[TLV] TA Insurance & Financial Servic, HIUC.F[FRA] China Taiping Insurance Holdings Company Limited",
+  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, CTIHY[PNK] China Taiping Insurance Holdings Company Limited, FTI.KW[KUW] First Takaful Insurance Company - KPSC, TA-INS.TA[TLV] TA Insurance & Financial Servic, HIUC.MU[MUN] China Taiping Insurance Holdings Co Ltd",
   "Indices: us",
   "Indices: europe",
   "Indices: asia",
