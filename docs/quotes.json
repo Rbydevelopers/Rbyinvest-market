@@ -49,7 +49,7 @@
     },
     {
      "title": "דליפת מידע בביטס אוף גולד: מטבעות הקריפטו בטוחים, אך ייתכן שמידע על כ-200,000 לקוחות נחשף",
-     "source": "Crypto Jungle",
+     "source": "קריפטו ג'ונגל",
      "date": "2026-08-16",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OQ3lzbGlvYTc3RUxuZjZDUHN4VWU1WG11TldDajFHVktSTjdnUE5sX0VXSGZPdjBEQVN0aENXWHc0QXpBWUxGaDVHaVNqZEpoS3A5RlRNVmdQd0dOaVpEMVB1N3UwbEZxeVg3bGpXcFJJSl9fam1Z?oc=5"
     },
@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-11T19:19:33+00:00",
+ "updated_iso": "2026-12-12T10:29:52+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -116,23 +116,23 @@
   "NVDA": {
    "name": "NVIDIA Corporation",
    "ccy": "USD",
-   "last": 128.07,
+   "last": 127.53,
    "date": "2026-12-11",
-   "d1": 1.9909274790717246,
-   "w1": -7.737187827441239,
-   "m1": -26.28215594670763,
-   "ytd": -31.329754785941688,
+   "d1": 1.560881651060031,
+   "w1": -8.126214954031264,
+   "m1": -26.5929880184293,
+   "ytd": -31.619303603594172,
    "status": "ok"
   },
   "SPY": {
    "name": "State Street SPDR S&P 500 ETF T",
    "ccy": "USD",
-   "last": 708.17,
+   "last": 705.29,
    "date": "2026-12-11",
-   "d1": 0.6638213091906486,
-   "w1": -2.7345942358462882,
-   "m1": -6.79643790083918,
-   "ytd": 3.8494252489823966,
+   "d1": 0.2544389520033663,
+   "w1": -3.130155824574399,
+   "m1": -7.175480673646395,
+   "ytd": 3.427087591340827,
    "status": "ok"
   },
   "LUMI.TA": {
@@ -185,23 +185,23 @@
   "GOOGL": {
    "name": "Alphabet Inc.",
    "ccy": "USD",
-   "last": 267.24,
+   "last": 268.85,
    "date": "2026-12-11",
-   "d1": -1.7427827636169124,
-   "w1": -6.359726508448771,
-   "m1": -8.931682018184706,
-   "ytd": -14.619811426717256,
+   "d1": -1.1508216620264244,
+   "w1": -5.795580677655088,
+   "m1": -8.383031208109182,
+   "ytd": -14.105429359899158,
    "status": "ok"
   },
   "SNDK": {
    "name": "Sandisk Corporation",
    "ccy": "USD",
-   "last": 85.85,
+   "last": 85.59,
    "date": "2026-12-11",
-   "d1": 0.491628429644142,
-   "w1": -16.211205112990022,
-   "m1": -29.752786048957347,
-   "ytd": 189.3251216049227,
+   "d1": 0.18728319342538047,
+   "w1": -16.46496476412579,
+   "m1": -29.96553416795721,
+   "ytd": 188.44888222205194,
    "status": "ok"
   },
   "POLI.TA": {
@@ -557,7 +557,7 @@
     {
      "title": "כך תדעו איך הפנסיה שלכם תושפע מנפילת אנבידיה",
      "source": "גלובס",
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11dnhXZzVBYy1EV20tbnRCaFE5M1QtUkxFWXNLY0FXeFRISF9EYXVob1RNZEl0UzJqQXViT2FEM1JfRVBKMVlReDhRWHExQWJOZU9YcHMzX0l4SWFMblV0emZhb0Fqd3Za?oc=5"
     },
     {
@@ -651,7 +651,7 @@
     {
      "title": "כך תדעו איך הפנסיה שלכם תושפע מנפילת אנבידיה",
      "source": "גלובס",
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11dnhXZzVBYy1EV20tbnRCaFE5M1QtUkxFWXNLY0FXeFRISF9EYXVob1RNZEl0UzJqQXViT2FEM1JfRVBKMVlReDhRWHExQWJOZU9YcHMzX0l4SWFMblV0emZhb0Fqd3Za?oc=5"
     },
     {
@@ -761,10 +761,10 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MQVc2VF9iRlNaQUxMa3ItYm5CQmNYeDZKX25JOG9XYm5yNG9yZ1dhQktGTEl0Y1dBV3VqLXdqUjc2REljQ2Nyc1dueV95MDBuM1VQVDVPNkxjTjJyTWpKN2l5Q2Q5bHJl?oc=5"
     },
     {
-     "title": "דמי הניהול במיטב התייקרו ב-40% ב-4 שנים, ושיעורי הרווחיות זינקו לשיא",
+     "title": "\"אני לא מפחדת מנפילות בבורסה, וקונה 3–4 פעמים בחודש\". מה עיכב אותה?",
      "source": "TheMarker",
-     "date": "2026-08-17",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeUYtaEdoOEc4aXdENzlkTDRsQ1hSc2p5ZnR1NTJoa1JHZFFhNWJxY3V6VUNDMUN2Ri1UT0xMalM4dmR4MEY4VEk3MEF3YUFBRG5IanFjcmg0UWhURzVzUHBmc0VZMWhReWZwNWNnZ25LWDBZVTU2dmtqTlMtdnFZOEk1bVRiY3VQSURXUWpCQkhmQk5MWjd0UXpEanEyYWpZZFdB?oc=5"
+     "date": "2026-08-25",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0h3R2ZUVC1jRVZ2Skd3YVIyZ0IzRHpKVkt2Ri1NVkhBSWZpWjNmU1RnYmVxZGUwSVpoNzFMUEcwT2lxTXV6blg1TkFwcmZpM2hTNjdyN054MXJIRGxOakpORldpQ2JNWmdHX1g2M1lqRFZ5TnBJNi0zR1ZSbS14eHI1dFpJR3E3T0hrTXg1d1poQ3RQVTUyMHR1X0hveGtjRXluNldYS2hOVENSdHJYQVY0Y3BCekFJM2xsNGxZYjliRzA?oc=5"
     }
    ]
   }
