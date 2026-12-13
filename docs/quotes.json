@@ -31,7 +31,7 @@
     },
     {
      "title": "פז מקפיאה את המרת הנקודות לביטקוין באפליקציית Yellow",
-     "source": "Crypto Jungle",
+     "source": "קריפטו ג'ונגל",
      "date": "2026-08-17",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOckhQdGppbmJka3ZvQVZsdVpjSFF3TXBPX3ZPSDJWZHNWclFwQnp0ZE4zcm1BMEtxR1ByNmFKaEFHeUxZVXJLcWdhVzk3ZDhMNG1tQ0t3QVd3NExIZUR4aWFmT3hNWVgwOXRpekdfRFIzZDQyTEN4VEtNc3JWdUt0dmJhWllaaWxrSXc?oc=5"
     },
@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-12T10:29:52+00:00",
+ "updated_iso": "2026-12-13T02:43:14+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -157,6 +157,12 @@
    },
    "news": [
     {
+     "title": "הבנקים הרוויחו 8.1 מיליארד שקל - נסחרים במכפיל 10; ניתוח התוצאות",
+     "source": "ביזפורטל",
+     "date": "2026-11-18",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IWDRxQXpqSFlDSkd1YnBxc09WSmViQjFpd0VJdEdBLS1VSXlwRVB0QTBtNU50ZE4yekN4Szd2djY4OUNSbEN6eVJNRVl2WjlNMTZ0VmxhR0VjTHVNNnZJUlp1VFd0UVQ3TXhLOVZBYU0?oc=5"
+    },
+    {
      "title": "בנק לאומי רשם רווח שיא לבנק בישראל - כ-3 מיליארד שקל ברבעון",
      "source": "YNET",
      "date": "2026-11-17",
@@ -173,12 +179,6 @@
      "source": "כלכליסט",
      "date": "2026-10-11",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GUUhoUVJVbWJvQ0d3TEJoaWZzbVFObmY0cXNfVzhiSTFaS3B5VTFfN0s5eGFoWDNaSGZjTDZmdjlkRGh4aWNlVnBaY3BTTW1JTEZBQXR1YkVUUmh6Zm5vcThtYi0?oc=5"
-    },
-    {
-     "title": "עזב את לאומי לטובת נאוי וירוויח יותר ממנכ\"ל הבנק",
-     "source": "גלובס",
-     "date": "2026-09-16",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SbV9DMk5iT19ESGMzTGkzbXk2Xzgtd3EwQTZKRHYwbUtWYW5wREMxVXlaZ2JiTkRCWFRYaWJ5QjJTSXl2dDJmd25fa29rUkdoN3BXaVZDSFgyVFg5M09jaWZSUnNBLWJ2?oc=5"
     }
    ]
   },
@@ -367,10 +367,10 @@
    },
    "news": [
     {
-     "title": "האתגר הבא של מניות הבנקים: להצדיק את השווי הגבוה שלהן",
-     "source": "כלכליסט",
-     "date": "2026-12-10",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FbllHQkJNRm9PVHg5ejdwRG9kQS1hSktWT19INzZ1aThyYk8tNXZGa2p0YWNzTkJNN3Mzdnc1YzFOV2o3b2JzV1lncGhKODBKQWhwU2tjdHgzUE92UDRyMkRLQQ?oc=5"
+     "title": "טראלייט מוותרת על רכישת הפלטפורמה האירופית ב-165 מיליון דולר",
+     "source": "ביזפורטל",
+     "date": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjUDdRaHBpd2FTYlo5b2J5Qms2Z3lXVVRMdndPejZQY3ljclYwcDF5Rzc0SlVKbjlFZDVxWTlxS0JqaWQ3eUtjMkVYRXZERm1TR09ZcnBNbEFWN3ZENmVSM1FwLXluY0Y2YW85cUp5djA?oc=5"
     },
     {
      "title": "הבנק הבינלאומי: טלפון, סניפים, בעלים, מניה, דיבידנד ומדד השירות",
@@ -379,16 +379,16 @@
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Z0ZGN1ZDMlVqcHpDdjZ1a3hHbTEyR3ozUkhNdVJ6ZmhLQVdUdHIyd3ozSi14U2ktVWhpSzItS2dSY2pyNWZZeHJBSVRLb2RRUWdpc2dPYWRRMWdlOUV2cGlLOHROSUtrRWc?oc=5"
     },
     {
+     "title": "האתגר הבא של מניות הבנקים: להצדיק את השווי הגבוה שלהן",
+     "source": "כלכליסט",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FbllHQkJNRm9PVHg5ejdwRG9kQS1hSktWT19INzZ1aThyYk8tNXZGa2p0YWNzTkJNN3Mzdnc1YzFOV2o3b2JzV1lncGhKODBKQWhwU2tjdHgzUE92UDRyMkRLQQ?oc=5"
+    },
+    {
      "title": "דירוג מניות הבנקים בנובמבר: המנצח המפתיע והמפסיד הגדול",
      "source": "אייס",
      "date": "2026-12-06",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNmFCM29wMG82M2VENnRpRjJCRzNBd0ltRm4tNUp2SEVuTjBQWWZxamNTNU1rVUtONWhBejlPSnBnQlU2anFlMWRfdFVXdkVveDI1M2FWaUZTNHZIaWdR?oc=5"
-    },
-    {
-     "title": "השווי הנקי של מייסד אנבידיה צנח בכמעט 30% בתוך שבועיים, כאשר מחירי המניות צנחו למרות הכנסות שיא של 115.8 מיליארד דולר.",
-     "source": "Vietnam.vn",
-     "date": "2026-11-22",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbERBY3BvWWwzQ1V1LWY2Z2JOZG9TQmZIaUFGYzRCNlhzT1EzSDctUHZwczh3V2tJRXJSMHRSRjlod21KMnNWNndBb0gxcXFSQXZ6MGdybkpCeHo5YWRIdjBFNklsMm9HanVlRFRGS3d2NGZxaVhCMVZXNGdwR2pyaW4yOFFjSmJ4c3pSTnhNdk0zVnM5QUFCZUxsQWN1SzFhU1NYdHQzNDFfY0xWa3NzOEUwYVdlV1dqcmcwWWs5SGdJai1BaU4tMVpsc212a0laNXc?oc=5"
     }
    ]
   },
@@ -473,16 +473,16 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jT1lkNTlnb245bkVJOF9WWkZVTHJ4YUoyNTg1SWVUQ1ZZdDEySW51YXY4LWZwdUtWbWNWc1BkcFRSd250N3JXR25zUEtQR296U3RDOUtwcGJDd2p6ZVdBY2EwRW9XWkZ5?oc=5"
     },
     {
+     "title": "דירוג 7 דוחות חברות הביטוח: מגדל, הפניקס, הראל, מנורה מבטחים, כלל, איילון והכשרה",
+     "source": "פאנדר",
+     "date": "2026-12-02",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55dVRCZXRJOFg4TXNmbTh0S2trWnRVcThlbE5ETTdjaVhpcHNRdFk5eVpMdVd0c2dMb2RESkdybVVfU0ZtclNJLXYwV2k5MEhn?oc=5"
+    },
+    {
      "title": "הראל תחלק 300 מיליון שקל; הפועלים רשם אג״ח בכ-3.86 מיליארד שקל - ת״א 35 - הודעות החברות - 23.11.2026",
      "source": "פאנדר",
      "date": "2026-11-23",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5cHZiMEJwWFh2VElzQVg3dHdpalJneFhCOXRvSVp0WldYR1VVQk1TdjlTVFpfTFhRZm4tWUxiMS1PSjA2RTE4cDZjX1hSNWN2?oc=5"
-    },
-    {
-     "title": "יום תנודתי שננעל בעליות - מניות ה'טנק' זינקו טאואר עם 8.6%",
-     "source": "ביזפורטל",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhQmoyMGZHeG51QnRsWXVmYW1FdFpTYkszU2NWdVRBMHhidVFaeHc5cTVJRFQybjFCVEFrMzhuS29zTk1YTjQ2NmJjSzVtaVU0R0t3bmJ5MG1QRkJEUENkeEVHMHVfd2lXTUwxSE5pUkg?oc=5"
     }
    ]
   },
@@ -655,6 +655,12 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11dnhXZzVBYy1EV20tbnRCaFE5M1QtUkxFWXNLY0FXeFRISF9EYXVob1RNZEl0UzJqQXViT2FEM1JfRVBKMVlReDhRWHExQWJOZU9YcHMzX0l4SWFMblV0emZhb0Fqd3Za?oc=5"
     },
     {
+     "title": "דירוג 7 דוחות חברות הביטוח: מגדל, הפניקס, הראל, מנורה מבטחים, כלל, איילון והכשרה",
+     "source": "פאנדר",
+     "date": "2026-12-02",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55dVRCZXRJOFg4TXNmbTh0S2trWnRVcThlbE5ETTdjaVhpcHNRdFk5eVpMdVd0c2dMb2RESkdybVVfU0ZtclNJLXYwV2k5MEhn?oc=5"
+    },
+    {
      "title": "זינוק של 500% בפחות מ-3 שנים: האם למניות הללו יש לאן לעלות?",
      "source": "גלובס",
      "date": "2026-12-02",
@@ -665,12 +671,6 @@
      "source": "אייס",
      "date": "2026-11-03",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85a2x4MnVWQ3FDTEU4bEx0dDRlQ3MteE5EUEpTN1o3WmZJVlJCYm1tVEVZcF9Nak5wTFZFYW00ZEJWcjdnS2pOYTBOZW40cjF3Z05hNk84b0lfNFZpdnFR?oc=5"
-    },
-    {
-     "title": "מנורה מבטחים דיווחה על הסכמות במסגרת הליך ייצוגי, הראל והפניקס ברכישה עצמית - דיווחי חברות ת״א 35:",
-     "source": "פאנדר",
-     "date": "2026-10-19",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2LV93TEtxOGZtejVfNHdCRXptRHV2T1J6M000QmxKRTkwUzF5Qi1pUmdjcWpWbzBrX3VsU2plc25xOE1YamlnQjJUS2d6MkhH?oc=5"
     }
    ]
   },
