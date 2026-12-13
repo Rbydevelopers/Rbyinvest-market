@@ -1,6 +1,6 @@
 {
- "updated_il": "13.12.2026 04:42",
- "updated_iso": "2026-12-13T04:42:35.081392+02:00",
+ "updated_il": "13.12.2026 19:23",
+ "updated_iso": "2026-12-13T19:23:50.316115+02:00",
  "central_bank_rates": [
   {
    "label": "Israel — BoI",
@@ -49,9 +49,9 @@
   },
   {
    "label": "Brent Oil",
-   "value": 84.77,
+   "value": 83.04,
    "status": "ok",
-   "d1": -5.999116925927616,
+   "d1": -7.917497633051839,
    "key": "BZ=F",
    "as_of": "2026-12-13"
   },
@@ -65,9 +65,9 @@
   },
   {
    "label": "Silver (USD/oz)",
-   "value": 43.29,
+   "value": 43.68,
    "status": "ok",
-   "d1": -1.3917045822244845,
+   "d1": -0.503383987429562,
    "key": "SI=F",
    "as_of": "2026-12-13"
   }
@@ -388,40 +388,124 @@
  },
  "calendar": [
   {
+   "date": "2026-12-15",
+   "time": "09:00",
+   "country": "UK",
+   "event": "Unemployment Rate",
+   "previous": "4.6%",
+   "forecast": "4.6%"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "15:30",
+   "country": "US",
+   "event": "Core PPI m/m",
+   "previous": "0.3%",
+   "forecast": "0.2%"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "15:30",
+   "country": "US",
+   "event": "PPI m/m",
+   "previous": "0.3%",
+   "forecast": "-0.2%"
+  },
+  {
    "date": "2026-12-16",
    "time": "09:00",
    "country": "UK",
-   "event": "CPI (Nov)",
-   "previous": "—",
-   "forecast": "—",
-   "indicative": false
+   "event": "CPI y/y",
+   "previous": "3.6%",
+   "forecast": "3.7%"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:30",
+   "country": "US",
+   "event": "Core Retail Sales m/m",
+   "previous": "0.6%",
+   "forecast": "-0.1%"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "15:30",
+   "country": "US",
+   "event": "Retail Sales m/m",
+   "previous": "0.2%",
+   "forecast": "0.0%"
   },
   {
    "date": "2026-12-17",
    "time": "14:00",
    "country": "UK",
-   "event": "BoE rate decision",
+   "event": "Monetary Policy Summary",
    "previous": "—",
-   "forecast": "—",
-   "indicative": false
+   "forecast": "—"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "14:00",
+   "country": "UK",
+   "event": "MPC Official Bank Rate Votes",
+   "previous": "9-0-0",
+   "forecast": "6-0-3"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "14:00",
+   "country": "UK",
+   "event": "Official Bank Rate",
+   "previous": "4.00%",
+   "forecast": "4.25%"
   },
   {
    "date": "2026-12-17",
    "time": "15:15",
    "country": "EU",
-   "event": "ECB rate decision",
+   "event": "Main Refinancing Rate",
+   "previous": "2.65%",
+   "forecast": "2.90%"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "15:15",
+   "country": "EU",
+   "event": "Monetary Policy Statement",
    "previous": "—",
-   "forecast": "—",
-   "indicative": false
+   "forecast": "—"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "15:45",
+   "country": "EU",
+   "event": "ECB Press Conference",
+   "previous": "—",
+   "forecast": "—"
   },
   {
    "date": "2026-12-18",
-   "time": "—",
+   "time": "05:30",
    "country": "JP",
-   "event": "BoJ rate decision",
+   "event": "BOJ Policy Rate",
+   "previous": "<1.25%",
+   "forecast": "<1.50%"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "05:30",
+   "country": "JP",
+   "event": "Monetary Policy Statement",
    "previous": "—",
-   "forecast": "—",
-   "indicative": false
+   "forecast": "—"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "08:30",
+   "country": "JP",
+   "event": "BOJ Press Conference",
+   "previous": "—",
+   "forecast": "—"
   },
   {
    "date": "2026-12-23",
@@ -455,11 +539,11 @@
   "  JP yields (2026/12/10): {'1Y': 1.697, '3Y': 1.874, '5Y': 2.086, '10Y': 2.681}",
   "Indices: israel",
   "  search 'TA Banks 5': TA-BANKS.TA[TLV] TA Banks-5, HRL-F12.TA[TLV] Harel Index Funds Ltd. - Harel Sal (4A) TA-Banks 5, 204.TA[TLV] TA Banks 5-Equal Weight",
-  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, FTI.KW[KUW] First Takaful Insurance Company - KPSC, 330.TA[TLV] TA-Insurance, HIUC.MU[MUN] China Taiping Insurance Holdings Co Ltd, HIUC.SG[STU] China Taiping Insurance Holdings Co Ltd",
+  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, CTIHY[PNK] China Taiping Insurance Holdings Company Limited, FTI.KW[KUW] First Takaful Insurance Company - KPSC, CINSF[PNK] China Taiping Insurance Holdings Company Limited, HIUC.F[FRA] China Taiping Insurance Holdings Company Limited",
   "Indices: us",
   "Indices: europe",
   "Indices: asia",
   "Calendar",
-  "  ForexFactory: 10 high-impact events"
+  "  ForexFactory: 15 high-impact events"
  ]
 }
