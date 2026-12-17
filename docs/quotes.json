@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-17T16:26:36+00:00",
+ "updated_iso": "2026-12-17T21:06:17+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -116,23 +116,23 @@
   "NVDA": {
    "name": "NVIDIA Corporation",
    "ccy": "USD",
-   "last": 135.9185,
+   "last": 137.77,
    "date": "2026-12-17",
-   "d1": 10.251869040773197,
-   "w1": 8.241222535592252,
-   "m1": -12.570116468743775,
-   "ytd": -27.12144621575486,
+   "d1": 11.753735915511253,
+   "w1": 9.715700093403434,
+   "m1": -11.379133974930088,
+   "ytd": -26.12868403621398,
    "status": "ok"
   },
   "SPY": {
    "name": "State Street SPDR S&P 500 ETF T",
    "ccy": "USD",
-   "last": 714.32,
+   "last": 719.05,
    "date": "2026-12-17",
-   "d1": 2.6100671224495997,
-   "w1": 1.5380252060012367,
-   "m1": -2.4739221037612613,
-   "ytd": 4.7512941732243075,
+   "d1": 3.289515560698386,
+   "w1": 2.2103749528029404,
+   "m1": -1.8281380869156871,
+   "ytd": 5.444921077742415,
    "status": "ok"
   },
   "LUMI.TA": {
@@ -163,12 +163,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16cTFtMXB3QjBlNmNpVGRLTkV4cmE3SlBueS04blFEOWI1OHlxOVZaVmhDWEZxekdyZUdBazhQcEh2SWJTSUxsSnh0cWd6cjBP?oc=5"
     },
     {
-     "title": "37% מתיק ההשקעות במניה אחת: \"זה איש עסקים ששם כסף על הציבור שלי\"",
-     "source": "TheMarker",
-     "date": "2026-12-01",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXBRcDUyZHRmZlZIRnlMWGxYZzZCbFpVdGRlLUFYajJJUUx0RUZERUJsaUswa253WmEyY0pQVGxaY2s1TDFTcTg2Q19VZ3lOQ1pZZFdXcXNVb1VWeFZ3eXJlVjZvc2hraHE4R3BPZHE3RFY1WmNWQlV6Xy04X1o4YXNzZlNvMHYzcEhPbnFnVUxaU1U3VlpzQWxYV0Y2Qjh6R1dHMXdhcVVyeXpLT094a2hBcnpWX3FCeHRZaUxSMDdXNGs?oc=5"
-    },
-    {
      "title": "בנק הפועלים הכניס יותר - בנק לאומי הרוויח יותר - FUNDER-PRO: השוואת הדוחות של שני ענקי הבנקאות הישראלים - מי מהם מוכן יותר להאטה ?",
      "source": "פאנדר",
      "date": "2026-11-19",
@@ -179,29 +173,35 @@
      "source": "כלכליסט",
      "date": "2026-11-19",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNV2lLR2JfZkxVckpzZU90RFJHb3JrTFdlckEtTWNyTm1PaWM2eFAyZDdKNXdvdGdQOFRCVTdCRGtYR3JiSDhpbF9JeFlxeWJIeGZyemN6R05vbld2OVVVbFU5dw?oc=5"
+    },
+    {
+     "title": "הבנקים הרוויחו 8.1 מיליארד שקל - נסחרים במכפיל 10; ניתוח התוצאות",
+     "source": "ביזפורטל",
+     "date": "2026-11-18",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IWDRxQXpqSFlDSkd1YnBxc09WSmViQjFpd0VJdEdBLS1VSXlwRVB0QTBtNU50ZE4yekN4Szd2djY4OUNSbEN6eVJNRVl2WjlNMTZ0VmxhR0VjTHVNNnZJUlp1VFd0UVQ3TXhLOVZBYU0?oc=5"
     }
    ]
   },
   "GOOGL": {
    "name": "Alphabet Inc.",
    "ccy": "USD",
-   "last": 278.19,
+   "last": 279.92,
    "date": "2026-12-17",
-   "d1": 4.5827076847391846,
-   "w1": 2.283252887797804,
-   "m1": -0.7173482077295068,
-   "ytd": -11.121404970796721,
+   "d1": 5.233087754787369,
+   "w1": 2.9193330835645126,
+   "m1": -0.09992818240492918,
+   "ytd": -10.568685805835665,
    "status": "ok"
   },
   "SNDK": {
    "name": "Sandisk Corporation",
    "ccy": "USD",
-   "last": 95.885,
+   "last": 96.55,
    "date": "2026-12-17",
-   "d1": 4.211498652355927,
-   "w1": 12.23809176367434,
-   "m1": -3.7830482055553616,
-   "ytd": 223.14432610637468,
+   "d1": 4.9342471580485325,
+   "w1": 13.016507909234232,
+   "m1": -3.1157450861201696,
+   "ytd": 225.38546150733026,
    "status": "ok"
   },
   "POLI.TA": {
@@ -414,18 +414,6 @@
    },
    "news": [
     {
-     "title": "ירושלים של זהב, בנק ישראל בלי: האם הגיע הזמן לשנות כיוון?",
-     "source": "ביזפורטל",
-     "date": "2026-12-17",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hVnhwRjRvT2VEMlZhQWlkeFBRdWdlT2hlbWlzSkdRSVIwb2FTd0pxX2xUWlN1Y0xJMExtNTUwRHRzNG5BSXFfSEVUTkJ3dlpLeHhVOE44UEl3VW5jdFJDdExKbFZudlVTTnpOa29RdGt2QQ?oc=5"
-    },
-    {
-     "title": "בנק ישראל: הזרים משכו 5 מיליארד דולר מהבנקים וקנו ב-4.2 מיליארד דולר בבורסה",
-     "source": "ביזפורטל",
-     "date": "2026-12-16",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96MUllOWJxaHhCOGtaZkltMHZyUzhxX0xhRkNjTGJoR3VUV3lXaVZOcGQyYmN1SnU4MVhXOXVWMk5yVkt4OUI5dEFUNjRBV3pQNlduNC1SdmMzSHdqLXdodHFIWG1QcGVZ?oc=5"
-    },
-    {
      "title": "מניות זולות או מלכודת חוב? ההזדמנויות והסיכונים באשראי החוץ-בנקאי",
      "source": "ביזפורטל",
      "date": "2026-12-14",
@@ -436,6 +424,18 @@
      "source": "פואנטה",
      "date": "2026-12-13",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KM25GSHBNU3NWNldYRkw2aU5nV3lVWXRWUjIzY2Q5REtoVndySC15Mll3UmhvYi1vWHhPSTZoN2hBZk50MjQwc0tJNnFYUXBoS0tXR0lqNkFnMHlHLXNieUxB?oc=5"
+    },
+    {
+     "title": "המפץ הפוליטי הזניק את הבורסה: הביטוח זינק 5.4%, יזמיות הבניה בכ-4%",
+     "source": "ביזפורטל",
+     "date": "2026-12-03",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pVlNCYlN0OGJzb29OOWlWNFlqSWxWckRQMlY1dW9wY19WWDdFLWtNaXFnQzNmbkhFdHpQeFlqeUh5T3BsQ0VTOUlTQWo2ZlczcU1XU1R0NldxbUFURTZyMFUzNkZTVmtXbnJuVE9iWjc?oc=5"
+    },
+    {
+     "title": "נעילה שלילית בבורסה; מניות האנרגיה המתחדשת בלטו בעליות",
+     "source": "ביזפורטל",
+     "date": "2026-12-02",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OTElKekJQT0xGcS04cDdYN0FtU0pFTkpJR3g2MjFXZjVkYXdrZEFwVjJXREo1bmdJM25zVnZJNjEyMjVtemtTek1aUDRiMUZ3WlNhY205STdzN0lFSlNMZTlWYUVYOWs2WlJFV3VsRjU?oc=5"
     }
    ]
   },
@@ -461,6 +461,12 @@
    },
    "news": [
     {
+     "title": "הבעלים של החברה הזו רוכש מניות מדי יום. מה הוא יודע שאנחנו לא?",
+     "source": "גלובס",
+     "date": "2026-12-14",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HRTB2dm1SMFM3T3ZXRndSODdpN2pLZFBxYUg1dkh2VlI3NzlNT0lhS1hpZU9tdXRZZ21PMXVaY0QzS1VvdHd1YUZha3VvUV85ejNRaGRZMjVxTHNwNmFOOXJIV3FkcXpU?oc=5"
+    },
+    {
      "title": "הראל השקעות אישרה את תנאי ההעסקה של יאיר המבורגר, גדעון המבורגר ויואב מנור",
      "source": "פאנדר",
      "date": "2026-12-09",
@@ -477,12 +483,6 @@
      "source": "פאנדר",
      "date": "2026-12-02",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55dVRCZXRJOFg4TXNmbTh0S2trWnRVcThlbE5ETTdjaVhpcHNRdFk5eVpMdVd0c2dMb2RESkdybVVfU0ZtclNJLXYwV2k5MEhn?oc=5"
-    },
-    {
-     "title": "5 מנהלי השקעות ל 300 מנהלי פמלי אופיס - ככה תכינו את הלקוחות ל 2027",
-     "source": "פאנדר",
-     "date": "2026-11-29",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45b2l3QWtYeWppaXJYdzV1b2NXdVRsWmZBRFRwdWNyR0ZzTTM3dHFTTVhDUURsU0tfdk14TnlocUlxajY0Z3lRaW84N2g5eFhF?oc=5"
     }
    ]
   },
@@ -649,12 +649,6 @@
    },
    "news": [
     {
-     "title": "מדד הבנקים עלה 0.9%, קמטק ירדה 4.3% בנעילה בת\"א",
-     "source": "ביזפורטל",
-     "date": "2026-12-10",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0T01rMkJXNFg0LXBNU2NwY0N2anhKUWE0cFQwZlBuWmJjWXFDU0NKRkZ1cmVYbGVCV1ludkdMY2Ywb0JJYWJjTW5ibzJIcV80VklqUk9jTEtJcGUydDA0dV90aWExOGhCMElFSWtOS2k?oc=5"
-    },
-    {
      "title": "דירוג 7 דוחות חברות הביטוח: מגדל, הפניקס, הראל, מנורה מבטחים, כלל, איילון והכשרה",
      "source": "פאנדר",
      "date": "2026-12-02",
@@ -671,6 +665,12 @@
      "source": "ביזפורטל",
      "date": "2026-11-29",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfYTVpcThtVHd0ejJtcEFBS3Q1dWlvWFNBUi0zNHFNSDR2U0YyckM1VUp5SkpaQnJ1Q0E1UDF0MlFsb0I0bEl2UF9SVUNTRnp2NDA1OHNHdl83aWVHSW1CSTJoeGFZbVdHcE9kZ3lYdGs?oc=5"
+    },
+    {
+     "title": "מנורה מבטחים: הרווח המותאם ברבעון עלה ב-6.5% ל-526 מיליון ש\"ח; תחלק דיבידנד של 150 מיליון ש\"ח",
+     "source": "פאנדר",
+     "date": "2026-11-25",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wWklXbWZXUktDUGNvRnFkbl9vUW05cUxLTV84VmdsZ1VxdkRIcHQ5YnEtNlZoWU5vbkx0WDJwT0JlNS13NVFEVFA5dmpsWENQ?oc=5"
     }
    ]
   },
@@ -696,6 +696,12 @@
    },
    "news": [
     {
+     "title": "מהפכת המדדים בבורסה: 13 מיליארד שקל יחליפו ידיים",
+     "source": "כלכליסט",
+     "date": "2026-11-29",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSWw3cTJGUWZ5bHZIalAtdXR4QnZsX2JYUExwNEx2LWR1d1hOem5HNXNuOVhXSHdYbzBxVDZUMkppNlNROGpRQjZOWGtsSUpZVVFrcmRQR0ViQUpYemFRWkRaOA?oc=5"
+    },
+    {
      "title": "מניית עמל עולה 5% למרות ירידה ברווחים",
      "source": "ביזפורטל",
      "date": "2026-11-24",
@@ -708,16 +714,10 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03dXNlTWYzdE1SdmszWlFjTW9iRUhzdHlnOHh3MnAyUnlodk5UTngwY3d5VGtlY2VteEdlXzhweUd4eWNWRUwwNEpYVXNlYkh1S0NOWnlIbGdyVjVrY0xFS3hHemE1Z3hr?oc=5"
     },
     {
-     "title": "ירידה ברווח, עלייה בהוצאות הנהלה וכלליות - אבל עמל ממשיכה לחלק דיבידנדים",
+     "title": "ירידה ברווח הרבעוני של עמל הולדינגס - גם בשל הוצאות השכר",
      "source": "כלכליסט",
-     "date": "2026-08-26",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kRUxOMFZBWUJCQW5vNVIwN25UUkNxTEhyMEdhbjUydkFTYjQ2YVlMNFVfNFFrMHRZU1NpWjNiSDJqQko1TWljVDRhWXAtWGxsaU16eEExLS1WV2Y3dFRPMTJBMA?oc=5"
-    },
-    {
-     "title": "מנכלית עמל ומעבר: \"התוצאות ברבעון פחות טובות ממה שייחלנו\"",
-     "source": "גלובס",
-     "date": "2026-08-26",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtUEFVdlJRUmVjMlR2ejFBb3A0VnRnRlgtdEUxUkFEWjBwQmFkRDQ2X0JtbUFMQURyMXlyMzFlTGcwY2FMb1djdHpLX3FDSjhmMnVERDY2ZGQ1dFFhdVU5NGlzV0FLVzJJ?oc=5"
+     "date": "2026-11-24",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OM285UVh0b0k3aEFOTGpZQXI4TGNCd29JTXRoQ1FNZUhqN041SzZfekFsLVhPeS1jRjMxaVREb1ljMjkyVmNoLVZPZ3h6Q2NEOG5kMTc2VGVqUFdNWVFtdDV3?oc=5"
     }
    ]
   },
