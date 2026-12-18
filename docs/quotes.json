@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-18T16:09:34+00:00",
+ "updated_iso": "2026-12-18T21:03:16+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -116,23 +116,23 @@
   "NVDA": {
    "name": "NVIDIA Corporation",
    "ccy": "USD",
-   "last": 137.2128,
+   "last": 141.22,
    "date": "2026-12-18",
-   "d1": -0.40444594825833624,
-   "w1": 7.592566757352359,
-   "m1": -9.10652293998523,
-   "ytd": -26.427453580554626,
+   "d1": 2.5041713299357227,
+   "w1": 10.734731100482598,
+   "m1": -6.452043627439341,
+   "ytd": -24.278819720802613,
    "status": "ok"
   },
   "SPY": {
    "name": "State Street SPDR S&P 500 ETF T",
    "ccy": "USD",
-   "last": 725.24,
+   "last": 727.33,
    "date": "2026-12-18",
-   "d1": 0.8482319800991123,
-   "w1": 2.8286255056154896,
-   "m1": -0.6792689523059003,
-   "ytd": 6.352652570664752,
+   "d1": 1.1388606216565567,
+   "w1": 3.124961327842013,
+   "m1": -0.39304232665142713,
+   "ytd": 6.659144081083523,
    "status": "ok"
   },
   "LUMI.TA": {
@@ -185,23 +185,23 @@
   "GOOGL": {
    "name": "Alphabet Inc.",
    "ccy": "USD",
-   "last": 281.91,
+   "last": 282.49,
    "date": "2026-12-18",
-   "d1": 0.710913882150388,
-   "w1": 4.8577263388884795,
-   "m1": -0.1876500406159054,
-   "ytd": -9.93290617823982,
+   "d1": 0.9181111329519487,
+   "w1": 5.073455019974049,
+   "m1": 0.01769855280295829,
+   "ytd": -9.747606953873799,
    "status": "ok"
   },
   "SNDK": {
    "name": "Sandisk Corporation",
    "ccy": "USD",
-   "last": 87.75,
+   "last": 92.32,
    "date": "2026-12-18",
-   "d1": -9.114451345009666,
-   "w1": 2.523663692637812,
-   "m1": -9.561718778749551,
-   "ytd": 195.72836193450945,
+   "d1": -4.381153001793281,
+   "w1": 7.863072373978164,
+   "m1": -4.851714019985554,
+   "ytd": 211.12982659310288,
    "status": "ok"
   },
   "POLI.TA": {
@@ -232,6 +232,12 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16cTFtMXB3QjBlNmNpVGRLTkV4cmE3SlBueS04blFEOWI1OHlxOVZaVmhDWEZxekdyZUdBazhQcEh2SWJTSUxsSnh0cWd6cjBP?oc=5"
     },
     {
+     "title": "בנק הפועלים יחלק 100 שקל דמי חנוכה לילדים",
+     "source": "ביזפורטל",
+     "date": "2026-11-30",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0ZldkcXVlYlZVMXhzNTdCQUxPLWVWRnVMTTdyZ2wwOGMzb3JSWFVkT2QtTkR1dUhjOGNsbjZhOFR0WU13UDBFWmkxempiendpMGJmYnlJZjMzUU1hcW5jMzIxbjBLc0tQ?oc=5"
+    },
+    {
      "title": "הילה קורח ואירנה בבשורה למשקיעים: היוזמה של בנק הפועלים חוזרת",
      "source": "אייס",
      "date": "2026-11-27",
@@ -242,12 +248,6 @@
      "source": "C14",
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wcHE5bXkyd0E1Z1BYZFRudlhPTWQ0ZGhweEhXbGZSaXZqRGNoVGMwa2N3bUZ6aThIQ2k0LXlFWVRKYy11NUx5dkFpaWdMZw?oc=5"
-    },
-    {
-     "title": "בנק הפועלים יוזם חלוקה נוספת של מניות הבנק לכ-1.3 מיליון לקוחות",
-     "source": "כיכר השבת",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYWhQV3BWY3hkZVhSOFAtNnNTbEtGbDhQanZBalJtS3Uya3g5b181OW5FSjZ2M2NoREc5QklxQ2VVRjhCczBERGVDQ1JzakRVc0ZNVWRfR2V3WERhNzlyaXFtY0ZfbTBYM1EyMThUcDlBM3NJT1ZCamRwMk5FWmt1bnJjYlZ4RDFXWi13?oc=5"
     }
    ]
   },
@@ -326,12 +326,6 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rQVJ6N25LSEQtbGEzMmhvZEhSSVk4dkcwTDBqVE1mZTdFTVZHRjZJQ1R6bGdfMVhCdGxjbmFpMVIteWlWSjBub3pBVUl4Xy1lWjJuREY3QlQ5NTdJVTR0Z2hmNjhqNE45XzZnUkVSTUM?oc=5"
     },
     {
-     "title": "הבורסה קונה מניות מס”ב מלאומי וממזרחי טפחות ב-146 מיליון שקל - פורום שוק ההון הישראלי",
-     "source": "ספונסר",
-     "date": "2026-12-15",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lWG5KM1AyRXppWEw0d1JiMnRkM192aGtBZlBocVJNMHljRzJlbXFsNjhFOFZ4MWpEcnJJSDYtbHRoUGRJSmlmamlNclNoYTZuaC1DRFRaaHhseXg2TVlEWUdHU1EyLWlYdzNEMF9kS1JmVDRsdmRPMFZZS1pLdw?oc=5"
-    },
-    {
      "title": "הבנקאי שטוען: המניות בסקטור הזה מעניינות לאחר שאיבדו 40%",
      "source": "גלובס",
      "date": "2026-12-08",
@@ -342,6 +336,12 @@
      "source": "ביזפורטל",
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DMlE2WGFob19oWG5ad2lOQ0JpbEY3YXBaRkJQSzZxYzBscE16YXZzZTN5aWs1UERjeWxiSDB0WjFpRVhmTEVUUk1SMFI1aDR0Z1VjUjdaZHRBSEZTSHJzbmlxQmx1cmtXbFlaN2VSaF8?oc=5"
+    },
+    {
+     "title": "מזרחי טפחות מציע לפצל כל מניה לחמש",
+     "source": "פאנדר",
+     "date": "2026-11-23",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5YXpNdmt2S0x2TEEzcHpMWC1yd0owU2NCOXhBd2JGcE9IckhuODQ1QmljMEN0NEhIZzJCLWVmQ0hXeGRCSFNIZkFNeldNVUE0?oc=5"
     }
    ]
   },
@@ -661,16 +661,16 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jT1lkNTlnb245bkVJOF9WWkZVTHJ4YUoyNTg1SWVUQ1ZZdDEySW51YXY4LWZwdUtWbWNWc1BkcFRSd250N3JXR25zUEtQR296U3RDOUtwcGJDd2p6ZVdBY2EwRW9XWkZ5?oc=5"
     },
     {
-     "title": "טאואר העבירה בניסיון השני בונוס מניות של עד 14 מיליון דולר למנכ\"ל",
-     "source": "ביזפורטל",
-     "date": "2026-11-29",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfYTVpcThtVHd0ejJtcEFBS3Q1dWlvWFNBUi0zNHFNSDR2U0YyckM1VUp5SkpaQnJ1Q0E1UDF0MlFsb0I0bEl2UF9SVUNTRnp2NDA1OHNHdl83aWVHSW1CSTJoeGFZbVdHcE9kZ3lYdGs?oc=5"
-    },
-    {
      "title": "מנורה מבטחים: הרווח המותאם ברבעון עלה ב-6.5% ל-526 מיליון ש\"ח; תחלק דיבידנד של 150 מיליון ש\"ח",
      "source": "פאנדר",
      "date": "2026-11-25",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wWklXbWZXUktDUGNvRnFkbl9vUW05cUxLTV84VmdsZ1VxdkRIcHQ5YnEtNlZoWU5vbkx0WDJwT0JlNS13NVFEVFA5dmpsWENQ?oc=5"
+    },
+    {
+     "title": "הראל תחלק 300 מיליון שקל; הפועלים רשם אג״ח בכ-3.86 מיליארד שקל - ת״א 35 - הודעות החברות - 23.11.2026",
+     "source": "פאנדר",
+     "date": "2026-11-23",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5cHZiMEJwWFh2VElzQVg3dHdpalJneFhCOXRvSVp0WldYR1VVQk1TdjlTVFpfTFhRZm4tWUxiMS1PSjA2RTE4cDZjX1hSNWN2?oc=5"
     }
    ]
   },
