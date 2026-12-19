@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-19T09:02:25+00:00",
+ "updated_iso": "2026-12-19T14:56:58+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -420,12 +420,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KM25GSHBNU3NWNldYRkw2aU5nV3lVWXRWUjIzY2Q5REtoVndySC15Mll3UmhvYi1vWHhPSTZoN2hBZk50MjQwc0tJNnFYUXBoS0tXR0lqNkFnMHlHLXNieUxB?oc=5"
     },
     {
-     "title": "המפץ הפוליטי הזניק את הבורסה: הביטוח זינק 5.4%, יזמיות הבניה בכ-4%",
-     "source": "ביזפורטל",
-     "date": "2026-12-03",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pVlNCYlN0OGJzb29OOWlWNFlqSWxWckRQMlY1dW9wY19WWDdFLWtNaXFnQzNmbkhFdHpQeFlqeUh5T3BsQ0VTOUlTQWo2ZlczcU1XU1R0NldxbUFURTZyMFUzNkZTVmtXbnJuVE9iWjc?oc=5"
-    },
-    {
      "title": "אחרי שלא הצליח לרכוש את ישראכרט, בנק ירושלים בוחן רכישת מניות בכאל",
      "source": "פאנדר",
      "date": "2026-12-02",
@@ -436,6 +430,12 @@
      "source": "TheMarker",
      "date": "2026-12-01",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXBRcDUyZHRmZlZIRnlMWGxYZzZCbFpVdGRlLUFYajJJUUx0RUZERUJsaUswa253WmEyY0pQVGxaY2s1TDFTcTg2Q19VZ3lOQ1pZZFdXcXNVb1VWeFZ3eXJlVjZvc2hraHE4R3BPZHE3RFY1WmNWQlV6Xy04X1o4YXNzZlNvMHYzcEhPbnFnVUxaU1U3VlpzQWxYV0Y2Qjh6R1dHMXdhcVVyeXpLT094a2hBcnpWX3FCeHRZaUxSMDdXNGs?oc=5"
+    },
+    {
+     "title": "ההסכם הקואליציוני הזניק את הבורסה, מדד הביטוח עלה 5.3%",
+     "source": "ביזפורטל",
+     "date": "2026-12-01",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DTDg2N3ZOUzVoQTNiRFp2cFJqamQyQVdyeDl3NWZfU1hlcWcxbnY2a1g1MjVPSWhRZHFXbVpIdTJFU0NYY1RjVk55NzBVb0dreUFuTGh5V1NiOFBEanI2V1NpbjUwTzJiMGh2V29vMkQ?oc=5"
     }
    ]
   },
@@ -608,12 +608,6 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0T01rMkJXNFg0LXBNU2NwY0N2anhKUWE0cFQwZlBuWmJjWXFDU0NKRkZ1cmVYbGVCV1ludkdMY2Ywb0JJYWJjTW5ibzJIcV80VklqUk9jTEtJcGUydDA0dV90aWExOGhCMElFSWtOS2k?oc=5"
     },
     {
-     "title": "הפניקס: בעלים, מנכ״ל, מוצרים, מניה, דיבידנד וטלפון שירות",
-     "source": "פואנטה",
-     "date": "2026-12-09",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BTWFFZ2NXa21BUHE1QWVQS1JEdkhkejVrUmlyWmZkNUlaeHRGTUE1OG9PS09HVEFCanJSTWpnVXo0dVRySXpyN3gzckRtLU9wZHJj?oc=5"
-    },
-    {
      "title": "כלל קנתה מניות הפניקס ב-1.1 מיליארד שקל בעסקת בלוק",
      "source": "ביזפורטל",
      "date": "2026-12-05",
@@ -624,6 +618,12 @@
      "source": "גלובס",
      "date": "2026-12-03",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Weng4RTVSZlV4eE5vNmJfQU1HZURRX2llY2lHMVVGRk5GUnlvZXVmT3M2bDJsTVFFbjdpTHZ2ZG51dTlvLW5veXZrNGNDd3BhMlRnLVI5SzhTaF9NczBZa01QbGpzYlcw?oc=5"
+    },
+    {
+     "title": "אחרי אנתרופיק: מנכ\"ל כלל חושף השקעה בחברת AI נוספת; כמה תרמו ההשקעות הלא-סחירות לתשואות?",
+     "source": "ביזפורטל",
+     "date": "2026-12-03",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXUGRpVlZJTHdKZWFObHZaR09uWmpJSGpEQ19EaE5tRFNRQUpHU0twcl9BX3RSVE9PRDkxLXlqaWN6NnBvc21DQUJTZWVuT0pvcHU1T0RTd2VRQjN0S1ZldmpKX1RxX3YyVU50dkRRLXk?oc=5"
     }
    ]
   },
