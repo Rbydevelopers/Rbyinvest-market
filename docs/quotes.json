@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-18T21:03:16+00:00",
+ "updated_iso": "2026-12-19T09:02:25+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -127,12 +127,12 @@
   "SPY": {
    "name": "State Street SPDR S&P 500 ETF T",
    "ccy": "USD",
-   "last": 727.33,
+   "last": 727.39,
    "date": "2026-12-18",
-   "d1": 1.1388606216565567,
-   "w1": 3.124961327842013,
-   "m1": -0.39304232665142713,
-   "ytd": 6.659144081083523,
+   "d1": 1.1472035809373171,
+   "w1": 3.133468120858085,
+   "m1": -0.3848257342670469,
+   "ytd": 6.667942409347449,
    "status": "ok"
   },
   "LUMI.TA": {
@@ -163,6 +163,12 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16cTFtMXB3QjBlNmNpVGRLTkV4cmE3SlBueS04blFEOWI1OHlxOVZaVmhDWEZxekdyZUdBazhQcEh2SWJTSUxsSnh0cWd6cjBP?oc=5"
     },
     {
+     "title": "אחרי רווחי השיא, מנכ\"ל לאומי פרידמן מימש אופציות ב-5.5 מיליון שקל",
+     "source": "גלובס",
+     "date": "2026-11-19",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1anBuQlk2ZUdHbWVNUkthMnJUcFhaZlM2aUNBTlJDUmxaTHlUVXJuSTJKRWM1cnk3Z1hEWlE3VTVzdmhzZmVWb3ptUS1YMjAyWnExVFItVUd5VmNlNTd0eDV0VnN1M0Vk?oc=5"
+    },
+    {
      "title": "בנק הפועלים הכניס יותר - בנק לאומי הרוויח יותר - FUNDER-PRO: השוואת הדוחות של שני ענקי הבנקאות הישראלים - מי מהם מוכן יותר להאטה ?",
      "source": "פאנדר",
      "date": "2026-11-19",
@@ -173,12 +179,6 @@
      "source": "כלכליסט",
      "date": "2026-11-19",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNV2lLR2JfZkxVckpzZU90RFJHb3JrTFdlckEtTWNyTm1PaWM2eFAyZDdKNXdvdGdQOFRCVTdCRGtYR3JiSDhpbF9JeFlxeWJIeGZyemN6R05vbld2OVVVbFU5dw?oc=5"
-    },
-    {
-     "title": "הבנקים הרוויחו 8.1 מיליארד שקל - נסחרים במכפיל 10; ניתוח התוצאות",
-     "source": "ביזפורטל",
-     "date": "2026-11-18",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IWDRxQXpqSFlDSkd1YnBxc09WSmViQjFpd0VJdEdBLS1VSXlwRVB0QTBtNU50ZE4yekN4Szd2djY4OUNSbEN6eVJNRVl2WjlNMTZ0VmxhR0VjTHVNNnZJUlp1VFd0UVQ3TXhLOVZBYU0?oc=5"
     }
    ]
   },
@@ -232,10 +232,10 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16cTFtMXB3QjBlNmNpVGRLTkV4cmE3SlBueS04blFEOWI1OHlxOVZaVmhDWEZxekdyZUdBazhQcEh2SWJTSUxsSnh0cWd6cjBP?oc=5"
     },
     {
-     "title": "בנק הפועלים יחלק 100 שקל דמי חנוכה לילדים",
+     "title": "\"התיק צריך להתאים ליעדים, לא לתעודת הזהות\": יועצת ההשקעות שממליצה על סבלנות",
      "source": "ביזפורטל",
-     "date": "2026-11-30",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0ZldkcXVlYlZVMXhzNTdCQUxPLWVWRnVMTTdyZ2wwOGMzb3JSWFVkT2QtTkR1dUhjOGNsbjZhOFR0WU13UDBFWmkxempiendpMGJmYnlJZjMzUU1hcW5jMzIxbjBLc0tQ?oc=5"
+     "date": "2026-12-14",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xSkRiQkVFQ2k1alVDS0dOWjNFSC1BNmVvbUxuNVk2QTZZdXVnalNrUGcydUMxRWtVelFFOU04T0swS3FjUEgtRk03UllsU0FFbnZNTHVVTnNya041TkNELTBSZWdaa09zdEdOTUcxSng?oc=5"
     },
     {
      "title": "הילה קורח ואירנה בבשורה למשקיעים: היוזמה של בנק הפועלים חוזרת",
@@ -244,10 +244,10 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZaTVnRUFxMTBPb3JNM1pCTTZub3dBMExjQTRNTHFBRk5objRoQ2RzakFCMHJiYWc1X2JUYmZjaDYyVThhMTd3S2t3V1ExNFZWR2p5TlBMVFhMZzc0TXZsNU85ZjQ1QlRNUnpGSWo1SVVOUQ?oc=5"
     },
     {
-     "title": "תביעה של 600 מיליון שקל נגד בנק הפועלים: טעות ענק במערכת",
-     "source": "C14",
+     "title": "הסוחרת היומית בני\"ע בבקשה לייצוגית נגד בנק הפועלים - בסכום מדהים",
+     "source": "פאנדר",
      "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wcHE5bXkyd0E1Z1BYZFRudlhPTWQ0ZGhweEhXbGZSaXZqRGNoVGMwa2N3bUZ6aThIQ2k0LXlFWVRKYy11NUx5dkFpaWdMZw?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vd1o3dHN0SXVTMHdYZG5PSDdldXZ5T19UdEtvSnBWdlRodGF3c3hGZG9NSkRTRXVTTmgzRWZXNGs4MU9xV2I2WE5iTkd4cjJm?oc=5"
     }
    ]
   },
@@ -608,6 +608,12 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0T01rMkJXNFg0LXBNU2NwY0N2anhKUWE0cFQwZlBuWmJjWXFDU0NKRkZ1cmVYbGVCV1ludkdMY2Ywb0JJYWJjTW5ibzJIcV80VklqUk9jTEtJcGUydDA0dV90aWExOGhCMElFSWtOS2k?oc=5"
     },
     {
+     "title": "הפניקס: בעלים, מנכ״ל, מוצרים, מניה, דיבידנד וטלפון שירות",
+     "source": "פואנטה",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BTWFFZ2NXa21BUHE1QWVQS1JEdkhkejVrUmlyWmZkNUlaeHRGTUE1OG9PS09HVEFCanJSTWpnVXo0dVRySXpyN3gzckRtLU9wZHJj?oc=5"
+    },
+    {
      "title": "כלל קנתה מניות הפניקס ב-1.1 מיליארד שקל בעסקת בלוק",
      "source": "ביזפורטל",
      "date": "2026-12-05",
@@ -618,12 +624,6 @@
      "source": "גלובס",
      "date": "2026-12-03",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Weng4RTVSZlV4eE5vNmJfQU1HZURRX2llY2lHMVVGRk5GUnlvZXVmT3M2bDJsTVFFbjdpTHZ2ZG51dTlvLW5veXZrNGNDd3BhMlRnLVI5SzhTaF9NczBZa01QbGpzYlcw?oc=5"
-    },
-    {
-     "title": "אחרי אנתרופיק: מנכ\"ל כלל חושף השקעה בחברת AI נוספת; כמה תרמו ההשקעות הלא-סחירות לתשואות?",
-     "source": "ביזפורטל",
-     "date": "2026-12-03",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXUGRpVlZJTHdKZWFObHZaR09uWmpJSGpEQ19EaE5tRFNRQUpHU0twcl9BX3RSVE9PRDkxLXlqaWN6NnBvc21DQUJTZWVuT0pvcHU1T0RTd2VRQjN0S1ZldmpKX1RxX3YyVU50dkRRLXk?oc=5"
     }
    ]
   },
@@ -696,16 +696,16 @@
    },
    "news": [
     {
+     "title": "כמה מניות רכש עידו חג׳ג׳ בקבוצת חג׳ג׳ ?",
+     "source": "פאנדר",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11NEtVRmRwNzRvTWpXQjlMS25TdVVDMV9sVUxpWWoxbkdtdmt3T2J2Q2NVTEU5ZFVTRVJGMHBjblg0anVuZHVfX3VXTEVIem1B?oc=5"
+    },
+    {
      "title": "מהפכת המדדים בבורסה: 13 מיליארד שקל יחליפו ידיים",
      "source": "כלכליסט",
      "date": "2026-11-29",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSWw3cTJGUWZ5bHZIalAtdXR4QnZsX2JYUExwNEx2LWR1d1hOem5HNXNuOVhXSHdYbzBxVDZUMkppNlNROGpRQjZOWGtsSUpZVVFrcmRQR0ViQUpYemFRWkRaOA?oc=5"
-    },
-    {
-     "title": "מניית עמל עולה 5% למרות ירידה ברווחים",
-     "source": "ביזפורטל",
-     "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9odzduVmVaV3J1VjhEYUMtZi1BVkRSOC00TjJkLUh0UjhxQXU2Nm5uN19JSHB6cDA3RmdVSVk1Z0J1bUtRSXFabERLcmlMb0RRY0xzNV9PM0NKd1p5V0J6ZE9PRFlFR0E0cEN6bFI2bng?oc=5"
     },
     {
      "title": "ת״א-SME60 - הודעות החברות - 24.11.2026: סולאיר חתמה עם Himin; עמל ופלסאון מחלקות דיבידנדים",
@@ -714,10 +714,10 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0VGh3SXl2dUJ6YjlPa1QtOTJSMElfMDVIUThlZDh0SlFCcnZ2a2ZhQmhBdGtDZURVcnNiYk01NXJXTi1XaTBITEFxakRjYmNf?oc=5"
     },
     {
-     "title": "נעילה מעורבת בת\"א; הדולר זינק ומתקרב ל3.35 שקלים",
-     "source": "גלובס",
+     "title": "מניית עמל עולה 5% למרות ירידה ברווחים",
+     "source": "ביזפורטל",
      "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03dXNlTWYzdE1SdmszWlFjTW9iRUhzdHlnOHh3MnAyUnlodk5UTngwY3d5VGtlY2VteEdlXzhweUd4eWNWRUwwNEpYVXNlYkh1S0NOWnlIbGdyVjVrY0xFS3hHemE1Z3hr?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9odzduVmVaV3J1VjhEYUMtZi1BVkRSOC00TjJkLUh0UjhxQXU2Nm5uN19JSHB6cDA3RmdVSVk1Z0J1bUtRSXFabERLcmlMb0RRY0xzNV9PM0NKd1p5V0J6ZE9PRFlFR0E0cEN6bFI2bng?oc=5"
     }
    ]
   },
@@ -743,6 +743,12 @@
    },
    "news": [
     {
+     "title": "היתרון הגדול של הבנקים - האפליקציות של מיטב, אי.בי.אי ואקסלנס קרסו ביום הזינוק של אנבידיה",
+     "source": "ביזפורטל",
+     "date": "2026-11-24",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yaVNJQXdOSkhyU1ZvTzgyODAxYWF2LTdJc0JMLUFoSkZvalZ2Und4SEFwY3dnM3pSR2ZSVnFQVFdUU1RJRzV2cVBKSkRFOU9IakdWZS1LQkxibmxibkRQSmpZTUF2eE5Gbm9QemYxNmk?oc=5"
+    },
+    {
      "title": "הדקה שבה אפליקציות המסחר קרסו וכולם רק רצו לקנות מניה אחת",
      "source": "גלובס",
      "date": "2026-11-24",
@@ -759,12 +765,6 @@
      "source": "Investing.com",
      "date": "2026-11-18",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GeEt2SGlBSFM5bk5hRDlWaGtBcFkzd0hYaHBYVnJYQnI5bU9sY2Etb0ZtNmU0Rk13cDdGWksyR1BBM3NBRFlsWEJQd0xOYi1Wc04tbk5Sbm10UWlzNGNZZ0Q2SUwwcnpMT3ZUSml5VEVnYlk?oc=5"
-    },
-    {
-     "title": "מניית מיטב צנחה אחרי פרצת אבטחה: מידע אישי של כ-3,000 לקוחות נחשף",
-     "source": "מעריב",
-     "date": "2026-09-29",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50azk3UGJSdDhQSHcxejFZbGRpQnpITGF5NU4zUTdFZ19rR2pBbVZwc3o2dElmV1B3YU1WZm94NUJKdDRxaVowWU50Ni1QSVlMcnNlLS1XbllmNUVETkJVYXJ6RmJNQQ?oc=5"
     }
    ]
   }
