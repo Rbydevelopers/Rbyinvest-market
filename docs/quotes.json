@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-19T14:56:58+00:00",
+ "updated_iso": "2026-12-19T19:03:41+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -367,16 +367,16 @@
    },
    "news": [
     {
+     "title": "בנק הפועלים ובנק לאומי דיווחו על רכישות מניות בכ-20.3 מיליון שקל יחד",
+     "source": "פאנדר",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16cTFtMXB3QjBlNmNpVGRLTkV4cmE3SlBueS04blFEOWI1OHlxOVZaVmhDWEZxekdyZUdBazhQcEh2SWJTSUxsSnh0cWd6cjBP?oc=5"
+    },
+    {
      "title": "הכר את היועץ: הראיונות עם יועצי ההשקעות בבנקים ובבתי ההשקעות",
      "source": "ביזפורטל",
      "date": "2026-12-14",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FTC1weFFZR0Y4Mk5PQlF5dDhNSmVxeVlFTnFpZFYwb1VUT0REUzVFVktwQzQzUXZodjdvZVl4QldWamlFTUtzWDAyVE1jc2ZDR0VyckFDblBra2VSZm5qRS1QRWxmTzUyQnhoTk1zRzM?oc=5"
-    },
-    {
-     "title": "לראשונה בבנקאות: הבנק הבינלאומי משיק שירות איתותי מניות לנייד",
-     "source": "אייס",
-     "date": "2026-12-13",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TOWVScTFOUWtsZk1tMGlzV0Rua1FiazJMeGFqZ3lZc2pmVDdyTXVKZ09nbHU1aURTUlFZTnM0YkpJUmljdGc1cEgwMHVHVlZHZWJMOTlPQzdQdlRTUFJB?oc=5"
     },
     {
      "title": "איתותים על מניות בוול סטריט: השירות החדש של הבנק הבינלאומי",
@@ -385,10 +385,10 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KM25GSHBNU3NWNldYRkw2aU5nV3lVWXRWUjIzY2Q5REtoVndySC15Mll3UmhvYi1vWHhPSTZoN2hBZk50MjQwc0tJNnFYUXBoS0tXR0lqNkFnMHlHLXNieUxB?oc=5"
     },
     {
-     "title": "דירוג מניות הבנקים בנובמבר: המנצח המפתיע והמפסיד הגדול",
-     "source": "אייס",
-     "date": "2026-12-06",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNmFCM29wMG82M2VENnRpRjJCRzNBd0ltRm4tNUp2SEVuTjBQWWZxamNTNU1rVUtONWhBejlPSnBnQlU2anFlMWRfdFVXdkVveDI1M2FWaUZTNHZIaWdR?oc=5"
+     "title": "הבנק הבינלאומי: טלפון, סניפים, בעלים, מניה, דיבידנד ומדד השירות",
+     "source": "פואנטה",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Z0ZGN1ZDMlVqcHpDdjZ1a3hHbTEyR3ozUkhNdVJ6ZmhLQVdUdHIyd3ozSi14U2ktVWhpSzItS2dSY2pyNWZZeHJBSVRLb2RRUWdpc2dPYWRRMWdlOUV2cGlLOHROSUtrRWc?oc=5"
     }
    ]
   },
@@ -414,12 +414,6 @@
    },
    "news": [
     {
-     "title": "איתותים על מניות בוול סטריט: השירות החדש של הבנק הבינלאומי",
-     "source": "פואנטה",
-     "date": "2026-12-13",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KM25GSHBNU3NWNldYRkw2aU5nV3lVWXRWUjIzY2Q5REtoVndySC15Mll3UmhvYi1vWHhPSTZoN2hBZk50MjQwc0tJNnFYUXBoS0tXR0lqNkFnMHlHLXNieUxB?oc=5"
-    },
-    {
      "title": "אחרי שלא הצליח לרכוש את ישראכרט, בנק ירושלים בוחן רכישת מניות בכאל",
      "source": "פאנדר",
      "date": "2026-12-02",
@@ -436,6 +430,12 @@
      "source": "ביזפורטל",
      "date": "2026-12-01",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DTDg2N3ZOUzVoQTNiRFp2cFJqamQyQVdyeDl3NWZfU1hlcWcxbnY2a1g1MjVPSWhRZHFXbVpIdTJFU0NYY1RjVk55NzBVb0dreUFuTGh5V1NiOFBEanI2V1NpbjUwTzJiMGh2V29vMkQ?oc=5"
+    },
+    {
+     "title": "בנק הפועלים יוזם חלוקה נוספת של מניות הבנק לכ-1.3 מיליון לקוחות",
+     "source": "כיכר השבת",
+     "date": "2026-11-23",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYWhQV3BWY3hkZVhSOFAtNnNTbEtGbDhQanZBalJtS3Uya3g5b181OW5FSjZ2M2NoREc5QklxQ2VVRjhCczBERGVDQ1JzakRVc0ZNVWRfR2V3WERhNzlyaXFtY0ZfbTBYM1EyMThUcDlBM3NJT1ZCamRwMk5FWmt1bnJjYlZ4RDFXWi13?oc=5"
     }
    ]
   },
@@ -508,6 +508,12 @@
    },
    "news": [
     {
+     "title": "הפניקס: בעלים, מנכ״ל, מוצרים, מניה, דיבידנד וטלפון שירות",
+     "source": "פואנטה",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BTWFFZ2NXa21BUHE1QWVQS1JEdkhkejVrUmlyWmZkNUlaeHRGTUE1OG9PS09HVEFCanJSTWpnVXo0dVRySXpyN3gzckRtLU9wZHJj?oc=5"
+    },
+    {
      "title": "סולאיר חתמה עם הפניקס על השקעה של עד 200 מיליון אירו",
      "source": "פאנדר",
      "date": "2026-12-09",
@@ -524,12 +530,6 @@
      "source": "כלכליסט",
      "date": "2026-12-07",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BNzVyb2J2T1VrRWNSSTczMGhxU2RXeWFQR1ktb2Q4UzNuMk1qdzlJajAzaGk0cldJRW5aMDF3NUZmQl95SldGM253X2JiTWRjSFQyLURndFdLQUs0Y1JLXzZhVQ?oc=5"
-    },
-    {
-     "title": "כלל קנתה מניות הפניקס ב-1.1 מיליארד שקל בעסקת בלוק",
-     "source": "ביזפורטל",
-     "date": "2026-12-05",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oTDFqOWY2ZzJfMVYtdG5TeWdlYTVKSnliZGlzc280RmJzd2RPTDM2dVZVY0tVVlJVNzZLbTRwYjd0cC1ZYTJZUnpYQ1JVVHpGUWtNVGQtem5JdkhYOWd6RkhGNTYycjVzT1VoWnQzOHE?oc=5"
     }
    ]
   },
@@ -608,6 +608,12 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0T01rMkJXNFg0LXBNU2NwY0N2anhKUWE0cFQwZlBuWmJjWXFDU0NKRkZ1cmVYbGVCV1ludkdMY2Ywb0JJYWJjTW5ibzJIcV80VklqUk9jTEtJcGUydDA0dV90aWExOGhCMElFSWtOS2k?oc=5"
     },
     {
+     "title": "הפניקס: בעלים, מנכ״ל, מוצרים, מניה, דיבידנד וטלפון שירות",
+     "source": "פואנטה",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BTWFFZ2NXa21BUHE1QWVQS1JEdkhkejVrUmlyWmZkNUlaeHRGTUE1OG9PS09HVEFCanJSTWpnVXo0dVRySXpyN3gzckRtLU9wZHJj?oc=5"
+    },
+    {
      "title": "כלל קנתה מניות הפניקס ב-1.1 מיליארד שקל בעסקת בלוק",
      "source": "ביזפורטל",
      "date": "2026-12-05",
@@ -618,12 +624,6 @@
      "source": "גלובס",
      "date": "2026-12-03",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Weng4RTVSZlV4eE5vNmJfQU1HZURRX2llY2lHMVVGRk5GUnlvZXVmT3M2bDJsTVFFbjdpTHZ2ZG51dTlvLW5veXZrNGNDd3BhMlRnLVI5SzhTaF9NczBZa01QbGpzYlcw?oc=5"
-    },
-    {
-     "title": "אחרי אנתרופיק: מנכ\"ל כלל חושף השקעה בחברת AI נוספת; כמה תרמו ההשקעות הלא-סחירות לתשואות?",
-     "source": "ביזפורטל",
-     "date": "2026-12-03",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXUGRpVlZJTHdKZWFObHZaR09uWmpJSGpEQ19EaE5tRFNRQUpHU0twcl9BX3RSVE9PRDkxLXlqaWN6NnBvc21DQUJTZWVuT0pvcHU1T0RTd2VRQjN0S1ZldmpKX1RxX3YyVU50dkRRLXk?oc=5"
     }
    ]
   },
@@ -708,16 +708,16 @@
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tSWw3cTJGUWZ5bHZIalAtdXR4QnZsX2JYUExwNEx2LWR1d1hOem5HNXNuOVhXSHdYbzBxVDZUMkppNlNROGpRQjZOWGtsSUpZVVFrcmRQR0ViQUpYemFRWkRaOA?oc=5"
     },
     {
-     "title": "ת״א-SME60 - הודעות החברות - 24.11.2026: סולאיר חתמה עם Himin; עמל ופלסאון מחלקות דיבידנדים",
-     "source": "פאנדר",
-     "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0VGh3SXl2dUJ6YjlPa1QtOTJSMElfMDVIUThlZDh0SlFCcnZ2a2ZhQmhBdGtDZURVcnNiYk01NXJXTi1XaTBITEFxakRjYmNf?oc=5"
-    },
-    {
      "title": "מניית עמל עולה 5% למרות ירידה ברווחים",
      "source": "ביזפורטל",
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9odzduVmVaV3J1VjhEYUMtZi1BVkRSOC00TjJkLUh0UjhxQXU2Nm5uN19JSHB6cDA3RmdVSVk1Z0J1bUtRSXFabERLcmlMb0RRY0xzNV9PM0NKd1p5V0J6ZE9PRFlFR0E0cEN6bFI2bng?oc=5"
+    },
+    {
+     "title": "ת״א-SME60 - הודעות החברות - 24.11.2026: סולאיר חתמה עם Himin; עמל ופלסאון מחלקות דיבידנדים",
+     "source": "פאנדר",
+     "date": "2026-11-24",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0VGh3SXl2dUJ6YjlPa1QtOTJSMElfMDVIUThlZDh0SlFCcnZ2a2ZhQmhBdGtDZURVcnNiYk01NXJXTi1XaTBITEFxakRjYmNf?oc=5"
     }
    ]
   },
