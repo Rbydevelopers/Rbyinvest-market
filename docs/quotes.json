@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-19T19:03:41+00:00",
+ "updated_iso": "2026-12-19T21:59:59+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -426,16 +426,16 @@
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXBRcDUyZHRmZlZIRnlMWGxYZzZCbFpVdGRlLUFYajJJUUx0RUZERUJsaUswa253WmEyY0pQVGxaY2s1TDFTcTg2Q19VZ3lOQ1pZZFdXcXNVb1VWeFZ3eXJlVjZvc2hraHE4R3BPZHE3RFY1WmNWQlV6Xy04X1o4YXNzZlNvMHYzcEhPbnFnVUxaU1U3VlpzQWxYV0Y2Qjh6R1dHMXdhcVVyeXpLT094a2hBcnpWX3FCeHRZaUxSMDdXNGs?oc=5"
     },
     {
-     "title": "ההסכם הקואליציוני הזניק את הבורסה, מדד הביטוח עלה 5.3%",
-     "source": "ביזפורטל",
-     "date": "2026-12-01",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DTDg2N3ZOUzVoQTNiRFp2cFJqamQyQVdyeDl3NWZfU1hlcWcxbnY2a1g1MjVPSWhRZHFXbVpIdTJFU0NYY1RjVk55NzBVb0dreUFuTGh5V1NiOFBEanI2V1NpbjUwTzJiMGh2V29vMkQ?oc=5"
-    },
-    {
      "title": "בנק הפועלים יוזם חלוקה נוספת של מניות הבנק לכ-1.3 מיליון לקוחות",
      "source": "כיכר השבת",
      "date": "2026-11-23",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYWhQV3BWY3hkZVhSOFAtNnNTbEtGbDhQanZBalJtS3Uya3g5b181OW5FSjZ2M2NoREc5QklxQ2VVRjhCczBERGVDQ1JzakRVc0ZNVWRfR2V3WERhNzlyaXFtY0ZfbTBYM1EyMThUcDlBM3NJT1ZCamRwMk5FWmt1bnJjYlZ4RDFXWi13?oc=5"
+    },
+    {
+     "title": "יועצת ההשקעות שמזהה \"הזדמנות שלא ראינו הרבה זמן\", ולא במניות",
+     "source": "גלובס",
+     "date": "2026-11-12",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VZ3IxX05KOElycmtZVmN3RGpaSUhkQi1rSFNNQllfaHdzdThyUGpPR1REejRkOU9RMlBORkFCcmVCVy1HMHA3bE83ZXhvbzU2eWVhMy15ajZzY3BCODc2UngwWS1mZWtu?oc=5"
     }
    ]
   },

@@ -1,6 +1,6 @@
 {
- "updated_il": "19.12.2026 21:03",
- "updated_iso": "2026-12-19T21:03:03.447509+02:00",
+ "updated_il": "19.12.2026 23:59",
+ "updated_iso": "2026-12-19T23:59:23.783426+02:00",
  "central_bank_rates": [
   {
    "label": "Israel — BoI",
@@ -259,7 +259,6 @@
     "label": "TA Banks 5",
     "value": null,
     "status": "missing",
-    "src": "TA-BANKS.TA",
     "key": "TA-BANKS5.TA"
    },
    {
@@ -418,8 +417,8 @@
   "  UK yields: {'1Y': None, '3Y': None, '5Y': 4.5737, '10Y': 4.9287}",
   "  JP yields (2026/12/17): {'1Y': 1.755, '3Y': 1.93, '5Y': 2.141, '10Y': 2.701}",
   "Indices: israel",
-  "  search 'TA Banks 5': TA-BANKS.TA[TLV] TA Banks-5, HRL-F12.TA[TLV] Harel Index Funds Ltd. - Harel Sal (4A) TA-Banks 5, 204.TA[TLV] TA Banks 5-Equal Weight",
-  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, CTIHY[PNK] China Taiping Insurance Holdings Company Limited, AKHI.QA[DOH] Al Khaleej Takaful Insurance Company Q.P.S.C., CINSF[PNK] China Taiping Insurance Holdings Company Limited, FTI.KW[KUW] First Takaful Insurance Company - KPSC",
+  "  search 'TA Banks 5': ",
+  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, CTIHY[PNK] China Taiping Insurance Holdings Company Limited, CINSF[PNK] China Taiping Insurance Holdings Company Limited, FTI.KW[KUW] First Takaful Insurance Company - KPSC, AKHI.QA[DOH] Al Khaleej Takaful Insurance Company Q.P.S.C.",
   "Indices: us",
   "Indices: europe",
   "Indices: asia",
