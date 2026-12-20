@@ -1,6 +1,6 @@
 {
- "updated_il": "20.12.2026 17:38",
- "updated_iso": "2026-12-20T17:38:03.696361+02:00",
+ "updated_il": "20.12.2026 21:55",
+ "updated_iso": "2026-12-20T21:55:10.196114+02:00",
  "central_bank_rates": [
   {
    "label": "Israel — BoI",
@@ -20,9 +20,9 @@
   {
    "label": "Euro Area — ECB",
    "value": 2.75,
-   "status": "ok",
-   "key": "ecb",
-   "as_of": "2026-12-20"
+   "status": "stale",
+   "as_of": "2026-12-20",
+   "key": "ecb"
   },
   {
    "label": "United Kingdom — BoE",
@@ -414,6 +414,7 @@
  ],
  "_log": [
   "Central bank rates",
+  "  ECB: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=20)",
   "Commodities",
   "FX",
   "Bond yields",
