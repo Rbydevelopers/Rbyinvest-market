@@ -1,6 +1,6 @@
 {
- "updated_il": "20.12.2026 21:55",
- "updated_iso": "2026-12-20T21:55:10.196114+02:00",
+ "updated_il": "21.12.2026 01:20",
+ "updated_iso": "2026-12-21T01:20:48.583499+02:00",
  "central_bank_rates": [
   {
    "label": "Israel — BoI",
@@ -20,9 +20,9 @@
   {
    "label": "Euro Area — ECB",
    "value": 2.75,
-   "status": "stale",
-   "as_of": "2026-12-20",
-   "key": "ecb"
+   "status": "ok",
+   "key": "ecb",
+   "as_of": "2026-12-20"
   },
   {
    "label": "United Kingdom — BoE",
@@ -49,25 +49,25 @@
   },
   {
    "label": "Brent Oil",
-   "value": 87.8,
+   "value": 88.09,
    "status": "ok",
-   "d1": -2.0745042765792365,
+   "d1": -2.143968426069076,
    "key": "BZ=F",
    "as_of": "2026-12-20"
   },
   {
    "label": "Gold (USD/oz)",
-   "value": 3677.9,
+   "value": 3685.6,
    "status": "ok",
-   "d1": -1.5182400747026148,
+   "d1": 0.20936391737016447,
    "key": "GC=F",
    "as_of": "2026-12-20"
   },
   {
    "label": "Silver (USD/oz)",
-   "value": 43.14,
+   "value": 43.49,
    "status": "ok",
-   "d1": -0.42241508507562253,
+   "d1": 1.7522120845394618,
    "key": "SI=F",
    "as_of": "2026-12-20"
   }
@@ -75,17 +75,17 @@
  "fx": [
   {
    "label": "USD/ILS",
-   "value": 3.3176,
+   "value": 3.3128,
    "status": "ok",
-   "d1": -0.42201245957222966,
+   "d1": -0.5660872212992829,
    "key": "ILS=X",
    "as_of": "2026-12-20"
   },
   {
    "label": "EUR/ILS",
-   "value": 3.5645,
+   "value": 3.5339,
    "status": "ok",
-   "d1": -1.5346867539310138,
+   "d1": -0.8593294493304593,
    "key": "EURILS=X",
    "as_of": "2026-12-20"
   }
@@ -414,7 +414,6 @@
  ],
  "_log": [
   "Central bank rates",
-  "  ECB: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=20)",
   "Commodities",
   "FX",
   "Bond yields",
@@ -426,7 +425,7 @@
   "  JP yields (2026/12/17): {'1Y': 1.755, '3Y': 1.93, '5Y': 2.141, '10Y': 2.701}",
   "Indices: israel",
   "  search 'TA Banks 5': TA-BANKS.TA[TLV] TA Banks-5, HRL-F12.TA[TLV] Harel Index Funds Ltd. - Harel Sal (4A) TA-Banks 5, 204.TA[TLV] TA Banks 5-Equal Weight",
-  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, FTI.KW[KUW] First Takaful Insurance Company - KPSC, AKHI.QA[DOH] Al Khaleej Takaful Insurance Company Q.P.S.C., CINSF[PNK] China Taiping Insurance Holdings Company Limited, 330.TA[TLV] TA-Insurance",
+  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, FTI.KW[KUW] First Takaful Insurance Company - KPSC, CINSF[PNK] China Taiping Insurance Holdings Company Limited, AKHI.QA[DOH] Al Khaleej Takaful Insurance Company Q.P.S.C., 330.TA[TLV] TA-Insurance",
   "Indices: us",
   "Indices: europe",
   "Indices: asia",

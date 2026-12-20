@@ -13,7 +13,7 @@
   },
   "מס״ב (Masav)": {
    "items": [],
-   "status": "ok"
+   "status": "missing"
   },
   "Bits of Gold": {
    "items": [
@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-20T19:55:59+00:00",
+ "updated_iso": "2026-12-20T23:21:16+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -232,6 +232,12 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrcGNZWWZ2SmN6OWJQeEcyZEV2SVdiVzFsaGxWeS1qUHZpVVdVQzUtRE9JSXhyX3ZFUElGNlVhek1OUVJ3cEVqbmVlbWVRMEZxcW1LSm1jdXB5RElXbkNSWl9tMHpKbER3?oc=5"
     },
     {
+     "title": "פועלים - ביצועים",
+     "source": "ביזפורטל",
+     "date": "2026-12-18",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRem1IZm5mem5IQjByalI0ZGRaZTAxSTV1eldNS2ZCSDF0ZTNjVWdHQmNMNjN6eFhNSjNJNkRYSXhiV3dvdkg2T3F2M3JOOGN5Zzd5Ym9CaExlV0RDbXJtMWF4V3hHd2hvdFBmLU9tNkxVRmpW?oc=5"
+    },
+    {
      "title": "בנק הפועלים : כל החדשות והעדכונים",
      "source": "גלובס",
      "date": "2026-12-18",
@@ -242,12 +248,6 @@
      "source": "פאנדר",
      "date": "2026-12-16",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16cTFtMXB3QjBlNmNpVGRLTkV4cmE3SlBueS04blFEOWI1OHlxOVZaVmhDWEZxekdyZUdBazhQcEh2SWJTSUxsSnh0cWd6cjBP?oc=5"
-    },
-    {
-     "title": "הילה קורח ואירנה בבשורה למשקיעים: היוזמה של בנק הפועלים חוזרת",
-     "source": "אייס",
-     "date": "2026-11-27",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZaTVnRUFxMTBPb3JNM1pCTTZub3dBMExjQTRNTHFBRk5objRoQ2RzakFCMHJiYWc1X2JUYmZjaDYyVThhMTd3S2t3V1ExNFZWR2p5TlBMVFhMZzc0TXZsNU85ZjQ1QlRNUnpGSWo1SVVOUQ?oc=5"
     }
    ]
   },
@@ -467,6 +467,12 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yNVB2aDJiLTNtNnF5OGtwdmJuTGdkdzBuYkRIcVZZTnlSV2pmMGtTOG5NSzVxRFJIMVctRzgwTDBQdHo4LWlZMk9DSndRQ3plczBaTDF5LUFSLTg4bTdRRkxQRjc1Q1R4em00SVhSR08xUTlf?oc=5"
     },
     {
+     "title": "הראל השקעות - פרופיל מניה",
+     "source": "ביזפורטל",
+     "date": "2026-12-18",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NQ1JtV2JBUWREMWRSMW9neVFUNFhSZGkzNU9FZWxLU0xTTnlqUG8yZTBCbkV1aTVvUGtNbkFlMlMxQmxTbmZZMHYtTjlwbWV6QmRfdU54eG5FSEZkbnk4bnhaeF92UkxWTUpQRFF0OA?oc=5"
+    },
+    {
      "title": "הראל השקעות - ביצועים",
      "source": "ביזפורטל",
      "date": "2026-12-18",
@@ -477,12 +483,6 @@
      "source": "פאנדר",
      "date": "2026-12-09",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RQTU5YTJmb3dxT1RYX0htaVB4TjdvWGU1c0Vfa0MwcFRLTy1tZFZ4X1F4SW5ybUpKb2x2clc3SXVJajBZYWRtcXJmWGo1YVcx?oc=5"
-    },
-    {
-     "title": "זינוק של 500% בפחות מ-3 שנים: האם למניות הללו יש לאן לעלות?",
-     "source": "גלובס",
-     "date": "2026-12-02",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jT1lkNTlnb245bkVJOF9WWkZVTHJ4YUoyNTg1SWVUQ1ZZdDEySW51YXY4LWZwdUtWbWNWc1BkcFRSd250N3JXR25zUEtQR296U3RDOUtwcGJDd2p6ZVdBY2EwRW9XWkZ5?oc=5"
     }
    ]
   },
@@ -508,6 +508,12 @@
    },
    "news": [
     {
+     "title": "מניית הפניקס: שער, גרף, חדשות ודוחות",
+     "source": "ביזפורטל",
+     "date": "2026-12-18",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xbWdldExMUEptRjNnbWZfanBmUXlqRk5kSk01dXFYellZVTlnNDI4Z29Wd05HLWYwTkkxamhZbmQ4T0Y4M29CcEY4ZUtxMFRmVG9QOEtrcldFOG9mR1pOdllmQVJQenRvUnp6M2U4MU1EQVB4?oc=5"
+    },
+    {
      "title": "הפניקס: בעלים, מנכ״ל, מוצרים, מניה, דיבידנד וטלפון שירות",
      "source": "פואנטה",
      "date": "2026-12-09",
@@ -524,12 +530,6 @@
      "source": "אייס",
      "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHbDgtZ3pJY1pvUGFBMEFTSFRhdHIzM3ZDeTNQRVN1Qi1qRG9RQ0FkNFJ2a1ZGajZPOVBuaGZNWUprNW9uUTRZZ0hwMm5VT2xubk9OVnA2bndEWjlIZUpJ?oc=5"
-    },
-    {
-     "title": "אחרי מכירת מניות הנוסע המתמיד לאל על, הפניקס תמשוך מגמא את התגמול כדיבידנד",
-     "source": "כלכליסט",
-     "date": "2026-12-07",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BNzVyb2J2T1VrRWNSSTczMGhxU2RXeWFQR1ktb2Q4UzNuMk1qdzlJajAzaGk0cldJRW5aMDF3NUZmQl95SldGM253X2JiTWRjSFQyLURndFdLQUs0Y1JLXzZhVQ?oc=5"
     }
    ]
   },
@@ -573,10 +573,10 @@
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHb0c2NWE4SUpVWlB6NkZQRmZDNDAwQWkxVkZ4SFBzd3JSTUpPREN5MUJNcUdLVTMxUWduU3FGVUlyRWxOcFFQZFV4UkM4U0ZYR0l3?oc=5"
     },
     {
-     "title": "דירוג 7 דוחות חברות הביטוח: מגדל, הפניקס, הראל, מנורה מבטחים, כלל, איילון והכשרה",
+     "title": "בשורה לציבור החוסכים מהדרין: מסלול S&P 500 של מגדל קיבל הכשר \"גלאט הון\"",
      "source": "פאנדר",
-     "date": "2026-12-02",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55dVRCZXRJOFg4TXNmbTh0S2trWnRVcThlbE5ETTdjaVhpcHNRdFk5eVpMdVd0c2dMb2RESkdybVVfU0ZtclNJLXYwV2k5MEhn?oc=5"
+     "date": "2026-12-03",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sSDFfMGlDczV3dVd0bWE4LW1IdWZIQTRIdTRTV2RLLWlaV1poRVdWXzlPUmFSVmU3N2l4eXMyT0ljeW52dWd5MUw5MDlOM1E3?oc=5"
     }
    ]
   },
@@ -708,16 +708,16 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9odzduVmVaV3J1VjhEYUMtZi1BVkRSOC00TjJkLUh0UjhxQXU2Nm5uN19JSHB6cDA3RmdVSVk1Z0J1bUtRSXFabERLcmlMb0RRY0xzNV9PM0NKd1p5V0J6ZE9PRFlFR0E0cEN6bFI2bng?oc=5"
     },
     {
-     "title": "ת״א-SME60 - הודעות החברות - 24.11.2026: סולאיר חתמה עם Himin; עמל ופלסאון מחלקות דיבידנדים",
-     "source": "פאנדר",
-     "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0VGh3SXl2dUJ6YjlPa1QtOTJSMElfMDVIUThlZDh0SlFCcnZ2a2ZhQmhBdGtDZURVcnNiYk01NXJXTi1XaTBITEFxakRjYmNf?oc=5"
-    },
-    {
      "title": "נעילה מעורבת בת\"א; הדולר זינק ומתקרב ל3.35 שקלים",
      "source": "גלובס",
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03dXNlTWYzdE1SdmszWlFjTW9iRUhzdHlnOHh3MnAyUnlodk5UTngwY3d5VGtlY2VteEdlXzhweUd4eWNWRUwwNEpYVXNlYkh1S0NOWnlIbGdyVjVrY0xFS3hHemE1Z3hr?oc=5"
+    },
+    {
+     "title": "ת״א-SME60 - הודעות החברות - 24.11.2026: סולאיר חתמה עם Himin; עמל ופלסאון מחלקות דיבידנדים",
+     "source": "פאנדר",
+     "date": "2026-11-24",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0VGh3SXl2dUJ6YjlPa1QtOTJSMElfMDVIUThlZDh0SlFCcnZ2a2ZhQmhBdGtDZURVcnNiYk01NXJXTi1XaTBITEFxakRjYmNf?oc=5"
     }
    ]
   },
