@@ -69,7 +69,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-23T22:47:51+00:00",
+ "updated_iso": "2026-12-24T10:05:14+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -118,7 +118,7 @@
    "ccy": "USD",
    "last": 140.81,
    "date": "2026-12-23",
-   "d1": -0.4454219965624562,
+   "d1": 4.357819018742082,
    "w1": 14.219661707395147,
    "m1": -14.686461705524877,
    "ytd": -24.498660826491292,
@@ -129,7 +129,7 @@
    "ccy": "USD",
    "last": 734.44,
    "date": "2026-12-23",
-   "d1": 0.404662062078498,
+   "d1": 0.7877027773047773,
    "w1": 5.500248033399369,
    "m1": 1.6821532602799838,
    "ytd": 7.701786257548271,
@@ -138,12 +138,12 @@
   "LUMI.TA": {
    "name": "BK LEUMI LE ISRAEL",
    "ccy": "ILA",
-   "last": 7410.0,
-   "date": "2026-12-22",
-   "d1": 2.0520589450488957,
-   "w1": 0.5563848554756445,
-   "m1": 3.3905399748848986,
-   "ytd": 5.555555555555558,
+   "last": 7462.0,
+   "date": "2026-12-24",
+   "d1": 0.2956989247311803,
+   "w1": 0.9606277905560789,
+   "m1": 3.337487882564738,
+   "ytd": 6.296296296296289,
    "status": "ok",
    "he_name": "בנק לאומי",
    "fin": {
@@ -187,7 +187,7 @@
    "ccy": "USD",
    "last": 289.42,
    "date": "2026-12-23",
-   "d1": -0.25502833782587997,
+   "d1": -0.17246136066582096,
    "w1": 8.804516326215929,
    "m1": 2.594827070486727,
    "ytd": -7.5335420358676135,
@@ -198,7 +198,7 @@
    "ccy": "USD",
    "last": 87.315,
    "date": "2026-12-23",
-   "d1": -4.937393694124648,
+   "d1": 1.1292635451360722,
    "w1": -5.102705777435778,
    "m1": -0.4503439142508614,
    "ytd": 194.26236631686345,
@@ -207,12 +207,12 @@
   "POLI.TA": {
    "name": "BANK HAPOALIM B.M.",
    "ccy": "ILA",
-   "last": 7334.0,
-   "date": "2026-12-22",
-   "d1": 1.1167792637529317,
-   "w1": 0.4519928776879789,
-   "m1": 3.0200870908835498,
-   "ytd": 1.7904233171408768,
+   "last": 7354.0,
+   "date": "2026-12-24",
+   "d1": 0.19073569482288555,
+   "w1": 0.7397260273972694,
+   "m1": 4.016973125884027,
+   "ytd": 2.068008327550319,
    "status": "ok",
    "he_name": "בנק הפועלים",
    "fin": {
@@ -225,6 +225,12 @@
     "eps": 1.81
    },
    "news": [
+    {
+     "title": "לא כל ירידה מחייבת פעולה: יועץ ההשקעות של הפועלים אופטימי לגבי 2027",
+     "source": "ביזפורטל",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sTDVIX2UxWEl3Rlc5cW4wSzZDdk5kU1RPenU5N3AtNVhpRmc1eURVeTlVMTdqTkdBemQxUTMzbWVaeWlXZTVSaFVQbFpDN3U2dnJoMFpLcEpjd3NFREFGLWVVNWR4V3VEUVhqbnU3S1E?oc=5"
+    },
     {
      "title": "בנק הפועלים חילק ב-20 בדצמבר 424,414 מניות ל-417,656 חשבונות",
      "source": "פאנדר",
@@ -242,24 +248,18 @@
      "source": "TheMarker",
      "date": "2026-12-22",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVHRFMktRYTZiSF9kX3dQT1g1bWlKOWRNamdqX1VJdFBTQnBnTXpSOVljWElmX2hhcmNLTGpiQjF4WFdQQ0pXVlR0NnBTTlZLUDl6M1FCSllsN1I0OTZRNGJuTGV1WG5fYU9MOHlhcUF0MFpUODZaRkpzRkl2WlpIWU4zaWN5TGN1REVGcDI1NE10LUlnbVc5XzNxY0p1eERT?oc=5"
-    },
-    {
-     "title": "מעל חצי מיליון לקוחות בחרו לקבל את מניית בנק הפועלים",
-     "source": "כלכליסט",
-     "date": "2026-12-21",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54ajc3UEpxZ19KRGNDWDU1TzNKX2pRWXRvMTkwLWZFTmNRRzNLV3BGaFgzdEVBUWNRY3QxM2JQWHhobnpPeXB2bUUyRFVqTHVrWGt1MFdaQlVGZzZrLVJrWXNXRQ?oc=5"
     }
    ]
   },
   "DSCT.TA": {
    "name": "ISRAEL DISCOUNT BK",
    "ccy": "ILA",
-   "last": 3063.0,
-   "date": "2026-12-22",
-   "d1": 1.4238410596026485,
-   "w1": 0.8229098090849263,
-   "m1": 5.986159169550165,
-   "ytd": -9.43228858663513,
+   "last": 3074.0,
+   "date": "2026-12-24",
+   "d1": 0.8861174926156901,
+   "w1": 0.2609262883235486,
+   "m1": 4.914675767918086,
+   "ytd": -9.107037256061501,
    "status": "ok",
    "he_name": "בנק דיסקונט",
    "fin": {
@@ -301,12 +301,12 @@
   "MZTF.TA": {
    "name": "MIZRAHI TEFAHOT BK",
    "ccy": "ILA",
-   "last": 21050.0,
-   "date": "2026-12-22",
-   "d1": 1.9864341085271242,
-   "w1": -0.33143939393939226,
-   "m1": 3.439803439803435,
-   "ytd": -5.350719424460426,
+   "last": 21280.0,
+   "date": "2026-12-24",
+   "d1": 0.5671077504725952,
+   "w1": 0.6622516556291425,
+   "m1": 4.827586206896561,
+   "ytd": -4.316546762589923,
    "status": "ok",
    "he_name": "מזרחי טפחות",
    "fin": {
@@ -319,6 +319,12 @@
     "eps": 5.21
    },
    "news": [
+    {
+     "title": "שני הבנקים שעשויים להרוויח ממכירת קרפור - בלי להחזיק אפילו מניה אחת ברשת",
+     "source": "ביזפורטל",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rQVJ6N25LSEQtbGEzMmhvZEhSSVk4dkcwTDBqVE1mZTdFTVZHRjZJQ1R6bGdfMVhCdGxjbmFpMVIteWlWSjBub3pBVUl4Xy1lWjJuREY3QlQ5NTdJVTR0Z2hmNjhqNE45XzZnUkVSTUM?oc=5"
+    },
     {
      "title": "הבורסה תרכוש מלאומי ומזרחי טפחות 37.5% ממס\"ב ב-146 מיליון שקל",
      "source": "ביזפורטל",
@@ -336,24 +342,18 @@
      "source": "ביזפורטל",
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DMlE2WGFob19oWG5ad2lOQ0JpbEY3YXBaRkJQSzZxYzBscE16YXZzZTN5aWs1UERjeWxiSDB0WjFpRVhmTEVUUk1SMFI1aDR0Z1VjUjdaZHRBSEZTSHJzbmlxQmx1cmtXbFlaN2VSaF8?oc=5"
-    },
-    {
-     "title": "מזרחי טפחות מציע לפצל כל מניה לחמש",
-     "source": "פאנדר",
-     "date": "2026-11-23",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5YXpNdmt2S0x2TEEzcHpMWC1yd0owU2NCOXhBd2JGcE9IckhuODQ1QmljMEN0NEhIZzJCLWVmQ0hXeGRCSFNIZkFNeldNVUE0?oc=5"
     }
    ]
   },
   "FIBI.TA": {
    "name": "FIRST INTER BK ISR",
    "ccy": "ILA",
-   "last": 21060.0,
-   "date": "2026-12-22",
-   "d1": 2.183406113537112,
-   "w1": 2.034883720930236,
-   "m1": 2.731707317073173,
-   "ytd": -15.92814371257485,
+   "last": 21400.0,
+   "date": "2026-12-24",
+   "d1": 0.5166744950681146,
+   "w1": 2.441359502154139,
+   "m1": 4.390243902439028,
+   "ytd": -14.57085828343313,
    "status": "ok",
    "he_name": "הבינלאומי הראשון",
    "fin": {
@@ -367,10 +367,10 @@
    },
    "news": [
     {
-     "title": "בינלאומי - המלצות על מניה",
-     "source": "ביזפורטל",
-     "date": "2026-12-18",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53SnU0UFpPSXJQS2JNWHdJbWptYWM4S3hCWXQzaWtwa2dJcXMwM214d01Ocm56cEZld1hTQmZteVRiNTRjaFpfRXZUMEZLOGF1VTF2M1ZFU3RsdGtHc1g5Z2tLN3ZIWE54XzA0c3FrNDkzd0pTNlFF?oc=5"
+     "title": "העברת רישום מניות מ-HNX ל-HOSE: השלמת העסקה ב-HNX ב-23 בדצמבר 2026",
+     "source": "Vietnam.vn",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSHc0TVhxMG9PejBZa3ZoM1hZUnZ5T1JHVW1kS3V1YVkxMUkwZEtNSVpyTmpqNjYyTFV5cGZDZ1VfeGJUOUtUM1otMEs4bmNEYWo0b3kyOWVjQTJndVNxSTFDZnBVZjNQVFRkTFZQSkwtaDNDa0RFTHdJYU1ITkQzYmpocWNINWJZeEFnQjNFS0w5VVdRT2lTWEJGODktcGtjbzk3VlZJYTBPWkQxQmhtQnk2QTA?oc=5"
     },
     {
      "title": "הכר את היועץ: הראיונות עם יועצי ההשקעות בבנקים ובבתי ההשקעות",
@@ -381,26 +381,26 @@
     {
      "title": "הבנק הבינלאומי: טלפון, סניפים, בעלים, מניה, דיבידנד ומדד השירות",
      "source": "פואנטה",
-     "date": "2026-12-10",
+     "date": "2026-12-09",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Z0ZGN1ZDMlVqcHpDdjZ1a3hHbTEyR3ozUkhNdVJ6ZmhLQVdUdHIyd3ozSi14U2ktVWhpSzItS2dSY2pyNWZZeHJBSVRLb2RRUWdpc2dPYWRRMWdlOUV2cGlLOHROSUtrRWc?oc=5"
     },
     {
-     "title": "דירוג מניות הבנקים בנובמבר: המנצח המפתיע והמפסיד הגדול",
-     "source": "אייס",
-     "date": "2026-12-06",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNmFCM29wMG82M2VENnRpRjJCRzNBd0ltRm4tNUp2SEVuTjBQWWZxamNTNU1rVUtONWhBejlPSnBnQlU2anFlMWRfdFVXdkVveDI1M2FWaUZTNHZIaWdR?oc=5"
+     "title": "הבינלאומי בתשואה של 16% על ההון, יחלק את כל הרווח הרבעוני כדיבידנד",
+     "source": "ביזפורטל",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnVWFwWmU0cmtEazZYNi1CdjlSM2V4cUpUX0U1UzBWVmRPREdvcnlyYnRDWGNVMkxuRk9wS0RqUExJWGpjZnBOVlNDSm00SFJTX3RyZUpPNlh3S05lbTVGRXotd2dVcHgxcnRYYjIzZzU?oc=5"
     }
    ]
   },
   "JBNK.TA": {
    "name": "BANK OF JERUSALEM",
    "ccy": "ILA",
-   "last": 1724.0,
-   "date": "2026-12-22",
-   "d1": -1.7663817663817638,
-   "w1": -3.579418344519014,
-   "m1": -2.156640181611802,
-   "ytd": -25.561312607944732,
+   "last": 1709.0,
+   "date": "2026-12-24",
+   "d1": -0.8700696055684465,
+   "w1": -2.2870211549456787,
+   "m1": -1.7251293847038496,
+   "ytd": -26.208981001727118,
    "status": "ok",
    "he_name": "בנק ירושלים",
    "fin": {
@@ -442,12 +442,12 @@
   "HARL.TA": {
    "name": "HAREL INS INVS",
    "ccy": "ILA",
-   "last": 18420.0,
-   "date": "2026-12-22",
-   "d1": 0.49099836333879043,
-   "w1": -1.707577374599789,
-   "m1": 4.957264957264962,
-   "ytd": 48.18986323411103,
+   "last": 18460.0,
+   "date": "2026-12-24",
+   "d1": -0.48517520215632937,
+   "w1": -1.7562533262373559,
+   "m1": 8.3969465648855,
+   "ytd": 48.51166532582462,
    "status": "ok",
    "he_name": "הראל השקעות",
    "fin": {
@@ -461,19 +461,13 @@
    },
    "news": [
     {
-     "title": "בנק הפועלים חילק ב-20 בדצמבר 424,414 מניות ל-417,656 חשבונות",
-     "source": "פאנדר",
-     "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ob2lINTA2eTJsR1VycHRRamttVEhOdS1NWmJGU0RUUTBRSGNRZVZPVEZSU3g2LXlzR1VKTXZId0t4ZkJ4ZkU4Z2g3ZlNhbzVw?oc=5"
-    },
-    {
      "title": "נעילה מעורבת בתל אביב: מניות השבבים טיפסו, מדד הבנייה איבד כמעט 2%",
      "source": "גלובס",
      "date": "2026-12-16",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQmRHVENyMTlGcEJYTFdEYi1sQkVMbDdHaUVYaUVsdDF3SFpXNzRnSXNvWTZaY0RoY2k5Zk5kT0VHX1JiVFluazVKTmJiUHVOMmVaTFIyR2h2Yno2NVZZVHlUeVRXV3JI?oc=5"
     },
     {
-     "title": "המניה זינקה ב-1,000%: הראל משקיעה כמעט 400 מיליון שקל באל על",
+     "title": "המניה זינקה ב-1,000%: הראל משקיעה כ-400 מיליון שקל באל על",
      "source": "גלובס",
      "date": "2026-12-14",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5ejN6X05oaGdtcDB4M3BibmVfbS1BQkZpWEFjS3pRYzhocGpaeXVsMUltdG5GQ1lEUFdCZXRzVnJibDFyVVZ4M3hkNjlxQzFKemloVy1ZcE5rVFNlaHpZSGhodEROQ0RW?oc=5"
@@ -483,18 +477,24 @@
      "source": "פאנדר",
      "date": "2026-12-09",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RQTU5YTJmb3dxT1RYX0htaVB4TjdvWGU1c0Vfa0MwcFRLTy1tZFZ4X1F4SW5ybUpKb2x2clc3SXVJajBZYWRtcXJmWGo1YVcx?oc=5"
+    },
+    {
+     "title": "דירוג 7 דוחות חברות הביטוח: מגדל, הפניקס, הראל, מנורה מבטחים, כלל, איילון והכשרה",
+     "source": "פאנדר",
+     "date": "2026-12-02",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55dVRCZXRJOFg4TXNmbTh0S2trWnRVcThlbE5ETTdjaVhpcHNRdFk5eVpMdVd0c2dMb2RESkdybVVfU0ZtclNJLXYwV2k5MEhn?oc=5"
     }
    ]
   },
   "PHOE.TA": {
    "name": "PHOENIX FINANC LTD",
    "ccy": "ILA",
-   "last": 17390.0,
-   "date": "2026-12-22",
-   "d1": 0.5783689994216301,
-   "w1": -2.3033707865168562,
-   "m1": 4.695966285370257,
-   "ytd": 31.94233687405159,
+   "last": 17360.0,
+   "date": "2026-12-24",
+   "d1": 0.11534025374855261,
+   "w1": -1.7543859649122862,
+   "m1": 8.09464508094646,
+   "ytd": 31.714719271623682,
    "status": "ok",
    "he_name": "הפניקס",
    "fin": {
@@ -536,12 +536,12 @@
   "MGDL.TA": {
    "name": "MIGDAL INS & FINAN",
    "ccy": "ILA",
-   "last": 2133.0,
-   "date": "2026-12-22",
-   "d1": -0.42016806722688926,
-   "w1": -3.309156844968264,
-   "m1": 22.234957020057312,
-   "ytd": 37.96895213454074,
+   "last": 2124.0,
+   "date": "2026-12-24",
+   "d1": -0.2348520432127743,
+   "w1": -3.542234332425065,
+   "m1": 24.210526315789483,
+   "ytd": 37.38680465717983,
    "status": "ok",
    "he_name": "מגדל ביטוח",
    "fin": {
@@ -583,12 +583,12 @@
   "CLIS.TA": {
    "name": "CLAL FIN & INS LTD",
    "ccy": "ILA",
-   "last": 28350.0,
-   "date": "2026-12-22",
-   "d1": 0.8179231863442382,
-   "w1": -2.2413793103448265,
-   "m1": 13.128491620111738,
-   "ytd": 37.8220709771512,
+   "last": 28440.0,
+   "date": "2026-12-24",
+   "d1": 0.03517411185367525,
+   "w1": -0.6289308176100628,
+   "m1": 16.129032258064523,
+   "ytd": 38.25960136120563,
    "status": "ok",
    "he_name": "כלל ביטוח",
    "fin": {
@@ -601,12 +601,6 @@
     "eps": 6.53
    },
    "news": [
-    {
-     "title": "מניית לוזון רונסון: שער, גרף, חדשות ודוחות",
-     "source": "ביזפורטל",
-     "date": "2026-12-18",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15VnNhTENwWDZNdlZEUGpGOHluclZMOEE2WFhKVjU4UVRYZkNEa1Y1ZE5wNS03Z1pSMDlZcjlPQnQySXBuMm5SQWZyeXplLVNxbjc0S2cxZ01wbi0ybmtuaG1XbTNCT3JBT3J2LXNVSTdHcWs?oc=5"
-    },
     {
      "title": "מדד הבנקים עלה 0.9%, קמטק ירדה 4.3% בנעילה בת\"א",
      "source": "ביזפורטל",
@@ -624,18 +618,24 @@
      "source": "ביזפורטל",
      "date": "2026-12-08",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kc2M4ay1fOTZuNDAyb1U1NnVGZVpMdmNTbDViU2FRX20zejhDX3pZUXhVdDNNdXpVTkpnMEVqd0FNMTVSTGJRMFF1eTdSeks2dDRkOUpiSS1MX1ZnSm82NW8zUnBSbXl5QlBQNERCT3I?oc=5"
+    },
+    {
+     "title": "כלל קנתה מניות הפניקס ב-1.1 מיליארד שקל בעסקת בלוק",
+     "source": "ביזפורטל",
+     "date": "2026-12-05",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oTDFqOWY2ZzJfMVYtdG5TeWdlYTVKSnliZGlzc280RmJzd2RPTDM2dVZVY0tVVlJVNzZLbTRwYjd0cC1ZYTJZUnpYQ1JVVHpGUWtNVGQtem5JdkhYOWd6RkhGNTYycjVzT1VoWnQzOHE?oc=5"
     }
    ]
   },
   "MMHD.TA": {
    "name": "MENORA MIVTACHIM",
    "ccy": "ILA",
-   "last": 52260.0,
-   "date": "2026-12-22",
-   "d1": -0.11467889908256534,
-   "w1": -2.772093023255817,
-   "m1": 11.642811365092932,
-   "ytd": 30.846269404106152,
+   "last": 52550.0,
+   "date": "2026-12-24",
+   "d1": -0.15200456013680919,
+   "w1": -1.5917602996254665,
+   "m1": 12.502676086491116,
+   "ytd": 31.57235853780671,
    "status": "ok",
    "he_name": "מנורה מבטחים",
    "fin": {
@@ -677,12 +677,12 @@
   "AMAL.TA": {
    "name": "AMAL HOLDINGS AD L",
    "ccy": "ILA",
-   "last": 1520.0,
-   "date": "2026-12-22",
-   "d1": 1.333333333333342,
-   "w1": 0.0,
-   "m1": 1.8084393837910273,
-   "ytd": 7526.693310211637,
+   "last": 1507.0,
+   "date": "2026-12-24",
+   "d1": 2.169491525423739,
+   "w1": 0.4666666666666597,
+   "m1": -3.086816720257235,
+   "ytd": 7461.465012163773,
    "status": "ok",
    "he_name": "עמל החזקות",
    "fin": {
@@ -696,6 +696,12 @@
    },
    "news": [
     {
+     "title": "עמל הולדינגס - בעלי עניין",
+     "source": "ביזפורטל",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdmlZNF85em9FMmw3ZkJFdGxwb0JkQXF0SWZ6OVF6N0RfcGFrUF9VQm5XSEVPd3pfaXd1aUFSWTA0ZVhBVjlKei1rNUlNTkRYNkljODFMbkMwLV9nUzRiaUdUWlptSl9WZFVFbnJXYW5Zd0laZk1xU0kySnRWaDFjR19SbFl0UzU3OElLeVMxSGY2aFo5cGpqNjhDSQ?oc=5"
+    },
+    {
      "title": "עמל הולדינגס - פרופיל מניה",
      "source": "ביזפורטל",
      "date": "2026-12-22",
@@ -704,14 +710,8 @@
     {
      "title": "עמל הולדינגס - בעלי עניין",
      "source": "ביזפורטל",
-     "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1ZfWGFqNUhMblhDbUFNdWhhV1ZHZlFVMFAwZjBla2JxNW85cXowSGZSZUxLVTRXc2pJZGZ2WW44aV9CWG5KVnR4bFBjREh0QTNDX1d5bXRWeko0Q0xwZEFEaG9OMDhQeDRVdU1lWC1aSk5MQ1JlaGZ5Q1NxMFgwRnlPSFhHWUlaZXlmRzVXc2wxaENkOVpSZFVlRnl5dnc?oc=5"
-    },
-    {
-     "title": "עמל הולדינגס - בעלי עניין",
-     "source": "ביזפורטל",
      "date": "2026-12-18",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdmlZNF85em9FMmw3ZkJFdGxwb0JkQXF0SWZ6OVF6N0RfcGFrUF9VQm5XSEVPd3pfaXd1aUFSWTA0ZVhBVjlKei1rNUlNTkRYNkljODFMbkMwLV9nUzRiaUdUWlptSl9WZFVFbnJXYW5Zd0laZk1xU0kySnRWaDFjR19SbFl0UzU3OElLeVMxSGY2aFo5cGpqNjhDSQ?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmhvSF84SExwWFNjS3M5b2V1UWlsN0l0bE5DU3RiN0dob3JrY0g2SHFZbEI1aTFUaTJRM3YzWWNKU05CWmp0Tk41NmhfWnRscmZWSjVyMGVTLTBMcnJSUlZmcDlpZmZpeWNnSElDcjNoSUdRcTNpRDZWeXA4NUxUYUEtUE5qbzBnZmN1eHYxX09KbkxqOFFfMFNXY1I0MjA?oc=5"
     },
     {
      "title": "נעילה מעורבת בת\"א; הדולר זינק ומתקרב ל3.35 שקלים",
@@ -724,12 +724,12 @@
   "MTRD.TA": {
    "name": "MEITAV TRADE INV",
    "ccy": "ILA",
-   "last": 1656.0,
-   "date": "2026-12-22",
-   "d1": -1.1933174224343701,
-   "w1": -1.7793594306049876,
-   "m1": 8.51900393184797,
-   "ytd": 7700.282787126052,
+   "last": 1775.0,
+   "date": "2026-12-24",
+   "d1": 6.927710843373491,
+   "w1": 4.534746760895181,
+   "m1": 11.006879299562232,
+   "ytd": 8260.81035455842,
    "status": "ok",
    "he_name": "מיטב טרייד",
    "fin": {
@@ -743,6 +743,12 @@
    },
    "news": [
     {
+     "title": "עליות קלות בפתיחה בתמיכת ה\"טנק\" - מיטב טרייד קופצת 6%",
+     "source": "ביזפורטל",
+     "date": "2026-12-24",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ta05sTTRBaWItcVNmMjlZcVVvRG1vZ28yclllaV9kZHlLMHBYMDRxZTZnN2dfZWFabDM4NDUxcG1CYS1DYjRFQ3REUExNUWtsREZpT2pzS1NNZkRVU0NUM0htWXRMdXdvSF84WmJZQm0?oc=5"
+    },
+    {
      "title": "הדקה שבה אפליקציות המסחר קרסו וכולם רק רצו לקנות מניה אחת",
      "source": "גלובס",
      "date": "2026-11-24",
@@ -753,12 +759,6 @@
      "source": "ביזפורטל",
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yaVNJQXdOSkhyU1ZvTzgyODAxYWF2LTdJc0JMLUFoSkZvalZ2Und4SEFwY3dnM3pSR2ZSVnFQVFdUU1RJRzV2cVBKSkRFOU9IakdWZS1LQkxibmxibkRQSmpZTUF2eE5Gbm9QemYxNmk?oc=5"
-    },
-    {
-     "title": "מיטב: הרווח ברבעון עלה ב-29% ל-148 מיליון שקל, והתחזית לשנה עולה",
-     "source": "ביזפורטל",
-     "date": "2026-11-19",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PeU1WbDlxc2VRRjlzZ1dPeGhnaU5YZ05sSjg1TmdtNjdBa1lUVXpka3ZITEp5bHBVTHJUR0VFUV9uUG44TEJub3NOT2lLaXExNVJYWUZrd1ZLTUdtQldfMzdHVEdDUkE5VkhCc1VpcTg?oc=5"
     },
     {
      "title": "מניית מיטב צנחה אחרי פרצת אבטחה: מידע אישי של כ-3,000 לקוחות נחשף",
