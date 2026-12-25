@@ -1,6 +1,6 @@
 {
- "updated_il": "25.12.2026 12:11",
- "updated_iso": "2026-12-25T12:11:35.330476+02:00",
+ "updated_il": "25.12.2026 19:36",
+ "updated_iso": "2026-12-25T19:36:46.128429+02:00",
  "central_bank_rates": [
   {
    "label": "Israel — BoI",
@@ -20,9 +20,9 @@
   {
    "label": "Euro Area — ECB",
    "value": 2.75,
-   "status": "ok",
-   "key": "ecb",
-   "as_of": "2026-12-25"
+   "status": "stale",
+   "as_of": "2026-12-25",
+   "key": "ecb"
   },
   {
    "label": "United Kingdom — BoE",
@@ -224,34 +224,34 @@
   "israel": [
    {
     "label": "TA-35",
-    "value": 4244.97,
+    "value": 4232.84,
     "status": "ok",
-    "d1": -0.5328325097508468,
-    "w1": -0.33994951941650475,
-    "m1": 11.934203482157502,
-    "ytd": 17.300982831150623,
+    "d1": -0.8170685802612487,
+    "w1": -0.6247367698249962,
+    "m1": 11.614341773452463,
+    "ytd": 16.965785084314188,
     "key": "TA35.TA",
     "as_of": "2026-12-25"
    },
    {
     "label": "TA-90",
-    "value": 3823.56,
+    "value": 3834.71,
     "status": "ok",
-    "d1": -0.20019476549568704,
-    "w1": -0.9050175730277554,
-    "m1": 11.300448277523568,
-    "ytd": 0.2551235967370058,
+    "d1": 0.09083193873744566,
+    "w1": -0.6160462060596839,
+    "m1": 11.625012063652873,
+    "ytd": 0.5474780570917659,
     "key": "TA90.TA",
     "as_of": "2026-12-25"
    },
    {
     "label": "TA-125",
-    "value": 4147.38,
+    "value": 4141.21,
     "status": "ok",
-    "d1": -0.44121322031498433,
-    "w1": -0.4443289020778063,
-    "m1": 12.026254803644898,
-    "ytd": 13.473270403912085,
+    "d1": -0.5893235824609988,
+    "w1": -0.5924346291256044,
+    "m1": 11.859596995675158,
+    "ytd": 13.304459917996802,
     "key": "^TA125.TA",
     "as_of": "2026-12-25"
    },
@@ -353,12 +353,12 @@
   "asia": [
    {
     "label": "Nikkei 225 — Japan",
-    "value": 60245.04,
+    "value": 60615.39,
     "status": "ok",
-    "d1": -0.610986019691262,
-    "w1": -0.39236652324070587,
-    "m1": 5.671506802855086,
-    "ytd": 19.677514550233035,
+    "d1": 0.6956564285388378,
+    "w1": 1.4212599850745855,
+    "m1": 3.360515285893406,
+    "ytd": 20.413222505602,
     "key": "^N225",
     "as_of": "2026-12-25"
    },
@@ -389,6 +389,7 @@
  "calendar": [],
  "_log": [
   "Central bank rates",
+  "  ECB: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=20)",
   "Commodities",
   "FX",
   "Bond yields",
@@ -400,7 +401,7 @@
   "  JP yields (2026/12/24): {'1Y': 1.774, '3Y': 1.946, '5Y': 2.169, '10Y': 2.774}",
   "Indices: israel",
   "  search 'TA Banks 5': TA-BANKS.TA[TLV] TA Banks-5, HRL-F12.TA[TLV] Harel Index Funds Ltd. - Harel Sal (4A) TA-Banks 5, 204.TA[TLV] TA Banks 5-Equal Weight",
-  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, WETHAQ.KW[KUW] Wethaq Takaful Insurance Company K.S.C.P., AKHI.QA[DOH] Al Khaleej Takaful Insurance Company Q.P.S.C., CTIHY[PNK] China Taiping Insurance Holdings Company Limited, HIUC.F[FRA] China Taiping Insurance Holdings Company Limited",
+  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, WETHAQ.KW[KUW] Wethaq Takaful Insurance Company K.S.C.P., CTIHY[PNK] China Taiping Insurance Holdings Company Limited, AKHI.QA[DOH] Al Khaleej Takaful Insurance Company Q.P.S.C., HIUC.F[FRA] China Taiping Insurance Holdings Company Limited",
   "Indices: us",
   "Indices: europe",
   "Indices: asia",
