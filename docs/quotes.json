@@ -66,10 +66,10 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xUV90RW80QnBpY3RfUWxHS3pGWW52SUFxT2ZVblF4aW1UWkxVa1podEtsdktmYThKNm9uZDYwZ3NTN2llSFJrTUI2WGRTdEdQNC1sSFVrcExnX3RXSkRaeGFWQUhCTzFya1AzUF9MejFIOGFuNWdDc0tRUVU?oc=5"
     }
    ],
-   "status": "ok"
+   "status": "stale"
   }
  },
- "updated_iso": "2026-12-26T16:13:47+00:00",
+ "updated_iso": "2026-12-26T20:46:09+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [

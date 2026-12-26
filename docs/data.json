@@ -1,6 +1,6 @@
 {
- "updated_il": "26.12.2026 18:13",
- "updated_iso": "2026-12-26T18:13:04.502765+02:00",
+ "updated_il": "26.12.2026 22:45",
+ "updated_iso": "2026-12-26T22:45:22.468895+02:00",
  "central_bank_rates": [
   {
    "label": "Israel — BoI",
@@ -401,7 +401,7 @@
   "  JP yields (2026/12/24): {'1Y': 1.774, '3Y': 1.946, '5Y': 2.169, '10Y': 2.774}",
   "Indices: israel",
   "  search 'TA Banks 5': TA-BANKS.TA[TLV] TA Banks-5, HRL-F12.TA[TLV] Harel Index Funds Ltd. - Harel Sal (4A) TA-Banks 5, 204.TA[TLV] TA Banks 5-Equal Weight",
-  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, HIUC.F[FRA] China Taiping Insurance Holdings Company Limited, FTI.KW[KUW] First Takaful Insurance Company - KPSC, WETHAQ.KW[KUW] Wethaq Takaful Insurance Company K.S.C.P., TA-INS.TA[TLV] TA Insurance & Financial Servic",
+  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, HIUC.F[FRA] China Taiping Insurance Holdings Company Limited, FTI.KW[KUW] First Takaful Insurance Company - KPSC, TA-INS.TA[TLV] TA Insurance & Financial Servic, WETHAQ.KW[KUW] Wethaq Takaful Insurance Company K.S.C.P.",
   "Indices: us",
   "Indices: europe",
   "Indices: asia",
