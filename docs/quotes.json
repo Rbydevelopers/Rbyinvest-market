@@ -1,14 +1,7 @@
 {
  "news": {
   "שב״א (Shva)": {
-   "items": [
-    {
-     "title": "המדריך הגדול לכרטיסי אשראי: מה זה, איך זה עובד ומה זה באמת עולה",
-     "source": "ביזפורטל",
-     "date": "2026-08-15",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51WHhUVGZza0RqNkYyZ0tZUVpCX0ctNE1QZ0Eta2pPQ002UWVORFdadUJ2U0YtNEItb3ZGcmVjMFJuMHVXeG9hak5hQUNMQXhjUzU4a0U1TGZnaWhMeUJLckt4RURHcUJtcE83NFZRc3hoV2lZWDlwSjFR?oc=5"
-    }
-   ],
+   "items": [],
    "status": "ok"
   },
   "מס״ב (Masav)": {
@@ -60,16 +53,16 @@
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40c2UyZ1ZRbmJOYjlKMzQyTlRPSWdETUp1cjRGNU1vSEN1UlVyYXo0TnlWc3ZpYWFDZzh4M2o1ZUhTMDFFemRqSFJ0bnFUZ1RrRDRackNoakoxbE9lRlRHMWpKQ08?oc=5"
     },
     {
-     "title": "אחרי 13 שנים: Bits of Gold חושפת מיתוג חדש ופלטפורמה מעודכנת",
-     "source": "קריפטו ג'ונגל",
-     "date": "2026-06-22",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xUV90RW80QnBpY3RfUWxHS3pGWW52SUFxT2ZVblF4aW1UWkxVa1podEtsdktmYThKNm9uZDYwZ3NTN2llSFJrTUI2WGRTdEdQNC1sSFVrcExnX3RXSkRaeGFWQUhCTzFya1AzUF9MejFIOGFuNWdDc0tRUVU?oc=5"
+     "title": "מהפכה באפליקציית Yellow : כך תוכלו להמיר את הכסף הצבור לביטקוין",
+     "source": "ice (אייס)",
+     "date": "2026-07-28",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGQWNoNHRNcHhfOHVMa3FfQ0w0U2xOeXg0dndPUEtLcEowRERGQUJSLVRpSGdpa2ZMVWxoR29NbVI5VjB2Yzl0Z1ZicGswUGtXQlVWZ3U0a3pfa21FLUE?oc=5"
     }
    ],
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-27T16:53:45+00:00",
+ "updated_iso": "2026-12-27T21:21:45+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -273,10 +266,10 @@
    },
    "news": [
     {
-     "title": "מניית דיסקונט: שער, גרף, חדשות ודוחות",
+     "title": "דיסקונט - ביצועים",
      "source": "ביזפורטל",
      "date": "2026-12-25",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84bE5VT2hfOUdPWG9fX0R3Y3hOZDE1QkswcTk4aTJZS0EyQldKOUFRd1ZvWU9qSWtXQWdoZkt6bmhjeVFGRThzYmNaWDlXeFJYQXJSMEpQTXU3YlozS3dFVFBsb1lsdHlLUmdZRzJnS3RiUjcw?oc=5"
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCUmY5NjFIX2EzdHRwaHp1d3lqVnBHOG1wNnU3cVVSS3hvS3ZOeDhQRFMzM255RXlYMnNCRDNlYnlHWHh6aU13aXQzM2hFZ3lyT25EWEI5OG13R3lvVkZWUVk1WGFfRllMcEF2N01NRHVfX0cy?oc=5"
     },
     {
      "title": "מניית דיסקונט השקעות: שער, גרף, חדשות ודוחות",
@@ -326,12 +319,6 @@
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GYjJaNDlrWmZFTXQ1YTdxQjNsN1VFaklrbHpWcXBJcE9vMXFpb1FnSlY3SnhfT2FhcU9LREFGMFUtbzlSam1zSnFTeHJxY2Q3N3VMeFJ5YkoweFlVMGY3bkRBY21mZEpuYmVVeXNaSDlIaVpr?oc=5"
     },
     {
-     "title": "מניית דיסקונט: שער, גרף, חדשות ודוחות",
-     "source": "ביזפורטל",
-     "date": "2026-12-25",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84bE5VT2hfOUdPWG9fX0R3Y3hOZDE1QkswcTk4aTJZS0EyQldKOUFRd1ZvWU9qSWtXQWdoZkt6bmhjeVFGRThzYmNaWDlXeFJYQXJSMEpQTXU3YlozS3dFVFBsb1lsdHlLUmdZRzJnS3RiUjcw?oc=5"
-    },
-    {
      "title": "שני הבנקים שעשויים להרוויח ממכירת קרפור - בלי להחזיק אפילו מניה אחת ברשת",
      "source": "ביזפורטל",
      "date": "2026-12-16",
@@ -342,6 +329,12 @@
      "source": "ביזפורטל",
      "date": "2026-12-15",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LYWJaZm1PaXJzR3Z0VnNaTzVxYjZZZ0VsRWQ4dld2V21zbW1CVTNITVhwLTA4RGZadGUyWkZRRXhmTEhTYXB0cGZtUlFRbkQxVFQ1bFBKeE5teHhRUUVOTWFvZlhxN04yQjRkVG83Nlo?oc=5"
+    },
+    {
+     "title": "הבנקאי שטוען: המניות בסקטור הזה מעניינות לאחר שאיבדו 40%",
+     "source": "גלובס",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnbHE2Vk16LUg3bDRXZEVCcEJVNF9BVGF1Z210cnVST3p1d0YyVm84RzZXN2FuN2hOMlFxVnlUNFJJM01xNUdHTlZuUDBHQlpRc3hxT0RNYUN1Q3FKQ2t0aXZVdVRzeEUt?oc=5"
     }
    ]
   },
@@ -367,6 +360,18 @@
    },
    "news": [
     {
+     "title": "מניית בינלאומי: שער, גרף, חדשות ודוחות",
+     "source": "ביזפורטל",
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZTURSYTdZQzRseTJneWxwMGhOa09DYVhvYUs5ZExRVS1tVENPb2xPNWlFMlItVG42bG5hWGotZWlsZVVNZnRjWms4aWFHRGxGbExudTltc3g1VVhNNkZabHFuWGpiNnNkVUJiR2s3SFFVODEy?oc=5"
+    },
+    {
+     "title": "מניית פיבי: שער, גרף, חדשות ודוחות",
+     "source": "ביזפורטל",
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGSExLSnFKZWpEUy1kOTZXNHhCT3lfNFhiQWU0Qmt1eS1jeGwxUHJ2M0lNczBCQzZ0LWMyQ0VpWmtWa1J0X3dFZjY0dkhiNloxaDcyWUJSUVdXSTE3ZS1HVGR2ak5qcUlsb0lMbVNfRUVGRmpZ?oc=5"
+    },
+    {
      "title": "הכר את היועץ: הראיונות עם יועצי ההשקעות בבנקים ובבתי ההשקעות",
      "source": "ביזפורטל",
      "date": "2026-12-15",
@@ -377,18 +382,6 @@
      "source": "פואנטה",
      "date": "2026-12-09",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Z0ZGN1ZDMlVqcHpDdjZ1a3hHbTEyR3ozUkhNdVJ6ZmhLQVdUdHIyd3ozSi14U2ktVWhpSzItS2dSY2pyNWZZeHJBSVRLb2RRUWdpc2dPYWRRMWdlOUV2cGlLOHROSUtrRWc?oc=5"
-    },
-    {
-     "title": "דירוג מניות הבנקים בנובמבר: המנצח המפתיע והמפסיד הגדול",
-     "source": "אייס",
-     "date": "2026-12-06",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNmFCM29wMG82M2VENnRpRjJCRzNBd0ltRm4tNUp2SEVuTjBQWWZxamNTNU1rVUtONWhBejlPSnBnQlU2anFlMWRfdFVXdkVveDI1M2FWaUZTNHZIaWdR?oc=5"
-    },
-    {
-     "title": "מניות בוול סטריט ייסחרו 23 שעות ביממה החל מיום ראשון הבא",
-     "source": "ביזפורטל",
-     "date": "2026-11-29",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PQW13VW85ZDhtelQ4aGFnbExEVGxhRXR1dllNZGo3OWN0aDBGSDNCVC1keFJyQmlfeWYtWjFseDZWY1lUREoxSGh5dHNJWV9OX1FsSUlKOGpHb2FxN3paTjkzQnZiZmViWV80Q0drRGc?oc=5"
     }
    ]
   },
@@ -473,16 +466,16 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yLVJZLWhiaEhsTzVseE5iTmpFdXU3WVBGbVdDYkJCZmsyX3JQVUVVRzcxekRudjNUajhhdUNSZjJoSTdPRGszVXlXYnpoeEFjZ1ZHVjNWbnNZNEF2MU9SbnYzWW5uWGlYcFZEWE9XUVFQdUlXdVE?oc=5"
     },
     {
-     "title": "קרן סל הראל סל ת\"א 125",
-     "source": "ביזפורטל",
-     "date": "2026-12-25",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13b0FnOVVCS3NYOFFvNi1Uc2VFOUxiOVRBRmJleUM2T2RXdWd1NERhbDl6ejNNbHVmcU5OS2ZRdmZITmpqYlRsaXE1MGczMkNwMVh5ODV2RUlTZkEtS1V3QVVYODJPNFFqMzJJNGpSZGtDdw?oc=5"
-    },
-    {
      "title": "מדד ת\"א-ביטוח: שער, הרכב וגרף",
      "source": "ביזפורטל",
      "date": "2026-12-25",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HaDlpMnQtY0xyVXA1QzdiRHNQaVB5bGVMYkh4NHAtQkhSa084cGVSMTNWdWdVdGgyc094YWlCZ2ZCdlNfTVJDTGdBVm1SWUVRTmE2czZKTnVaNF9zMEdxMkxNNU9EN2lSN09RS0xtVmxiTkk?oc=5"
+    },
+    {
+     "title": "מניית הפניקס: שער, גרף, חדשות ודוחות",
+     "source": "ביזפורטל",
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xbWdldExMUEptRjNnbWZfanBmUXlqRk5kSk01dXFYellZVTlnNDI4Z29Wd05HLWYwTkkxamhZbmQ4T0Y4M29CcEY4ZUtxMFRmVG9QOEtrcldFOG9mR1pOdllmQVJQenRvUnp6M2U4MU1EQVB4?oc=5"
     }
    ]
   },
@@ -602,6 +595,12 @@
    },
    "news": [
     {
+     "title": "מניית כלל ביטוח: שער, גרף, חדשות ודוחות",
+     "source": "ביזפורטל",
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEcld0UExDWUNwMllDZ0RYMzhZMkt4c25fNURKbDFCOGRQOVZmN08tQjdOSHdaVUpidkNwOUoxVGJqOUphOXpxUnpIcWk1cWNqQlU3WHZrWW43bjhRRDRzQmc0STV5S2FPelBDRE9CdTJzQXBq?oc=5"
+    },
+    {
      "title": "גם השנה: מניות הביטוח בראש",
      "source": "ביזפורטל",
      "date": "2026-12-25",
@@ -618,12 +617,6 @@
      "source": "ביזפורטל",
      "date": "2026-12-25",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yLVJZLWhiaEhsTzVseE5iTmpFdXU3WVBGbVdDYkJCZmsyX3JQVUVVRzcxekRudjNUajhhdUNSZjJoSTdPRGszVXlXYnpoeEFjZ1ZHVjNWbnNZNEF2MU9SbnYzWW5uWGlYcFZEWE9XUVFQdUlXdVE?oc=5"
-    },
-    {
-     "title": "מניית הפניקס: שער, גרף, חדשות ודוחות",
-     "source": "ביזפורטל",
-     "date": "2026-12-25",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xbWdldExMUEptRjNnbWZfanBmUXlqRk5kSk01dXFYellZVTlnNDI4Z29Wd05HLWYwTkkxamhZbmQ4T0Y4M29CcEY4ZUtxMFRmVG9QOEtrcldFOG9mR1pOdllmQVJQenRvUnp6M2U4MU1EQVB4?oc=5"
     }
    ]
   },
@@ -743,28 +736,28 @@
    },
    "news": [
     {
-     "title": "הדקה שבה אפליקציות המסחר קרסו וכולם רק רצו לקנות מניה אחת",
-     "source": "גלובס",
-     "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HOGZ3R2xlOGp2OEo1VmJKUXRsR1A4aE1LQnhiWlZLWkt6Zl9PeERjOFdPcEhvTTZCZGNCRW1sbTk5Yjl6cWNYdzNud0JSbEV6WFN3VXFYdHlRMjZKa25FR055X0o3QVNm?oc=5"
-    },
-    {
-     "title": "היתרון הגדול של הבנקים - האפליקציות של מיטב, אי.בי.אי ואקסלנס קרסו ביום הזינוק של אנבידיה",
+     "title": "מיטב טרייד - פרופיל מניה",
      "source": "ביזפורטל",
-     "date": "2026-11-24",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yaVNJQXdOSkhyU1ZvTzgyODAxYWF2LTdJc0JMLUFoSkZvalZ2Und4SEFwY3dnM3pSR2ZSVnFQVFdUU1RJRzV2cVBKSkRFOU9IakdWZS1LQkxibmxibkRQSmpZTUF2eE5Gbm9QemYxNmk?oc=5"
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5peXFVak9VYVp4d05qNjE3cGI5T1NLbVhvRFE1NThPYU9GQmZaU2VROHBuS1NzVmtNY0lINnVDQXpHSUVIUDN5WW1UNEVzU0FGdFcxelNJYUFBeFZ5X0k4T1dqTWk2eGQ4MEQ5eE9ZTzE?oc=5"
     },
     {
-     "title": "מיטב: הרווח ברבעון עלה ב-29% ל-148 מיליון שקל, והתחזית לשנה עולה",
+     "title": "מניית מיטב טרייד: שער, גרף, חדשות ודוחות",
      "source": "ביזפורטל",
-     "date": "2026-11-19",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PeU1WbDlxc2VRRjlzZ1dPeGhnaU5YZ05sSjg1TmdtNjdBa1lUVXpka3ZITEp5bHBVTHJUR0VFUV9uUG44TEJub3NOT2lLaXExNVJYWUZrd1ZLTUdtQldfMzdHVEdDUkE5VkhCc1VpcTg?oc=5"
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wRTViOWZDelVralFvUzE4cHlYcVZlM2l0RjdDcHVMNXJOSUJ2VnhyVTY0Y3kwNWRURThNUlJ6UEJLalhxSnQ2X3RDTUpuVWNYbGFxN1JsUDYyd1ZXcXNkQmpLNTI2X0RMWFZzdUhJS0h0WDFUQ0E?oc=5"
     },
     {
-     "title": "מניית מיטב צנחה אחרי פרצת אבטחה: מידע אישי של כ-3,000 לקוחות נחשף",
-     "source": "מעריב",
-     "date": "2026-09-29",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50azk3UGJSdDhQSHcxejFZbGRpQnpITGF5NU4zUTdFZ19rR2pBbVZwc3o2dElmV1B3YU1WZm94NUJKdDRxaVowWU50Ni1QSVlMcnNlLS1XbllmNUVETkJVYXJ6RmJNQQ?oc=5"
+     "title": "מיטב טרייד אפ 1: שער כתב האופציה, גרף ונתוני מסחר",
+     "source": "ביזפורטל",
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kSllFZVJSSlEteFlNZWFQUzdyZHNxYVBkU211VjNkZ1VzRV81eC1KTU5TTlpxMWRuT0J2VUliQ00wVlB6ZktrSEtkWlN3c3JVakFxZ2ZaTU5KcXkxejVhT3Fkem1qNkJ5QmQ4cQ?oc=5"
+    },
+    {
+     "title": "מניית מיטב השקעות: שער, גרף, חדשות ודוחות",
+     "source": "ביזפורטל",
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xZjFDV3M0cUVGeVpjVkM2S3U5VlJkdEdsb0JGd04ybkw5dnFyR3JLRVhkMFhFQThkRWI2ZEFiWHJPMDNsZ1pRRENpZTU0OVdVMklCMmhjM1ZEXzVwVXdiRUNwSXJQal9kOFFUWWxENmNHd2hYWlE?oc=5"
     }
    ]
   }
