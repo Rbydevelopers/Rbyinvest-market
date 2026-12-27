@@ -9,11 +9,11 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51WHhUVGZza0RqNkYyZ0tZUVpCX0ctNE1QZ0Eta2pPQ002UWVORFdadUJ2U0YtNEItb3ZGcmVjMFJuMHVXeG9hak5hQUNMQXhjUzU4a0U1TGZnaWhMeUJLckt4RURHcUJtcE83NFZRc3hoV2lZWDlwSjFR?oc=5"
     }
    ],
-   "status": "ok"
+   "status": "stale"
   },
   "מס״ב (Masav)": {
    "items": [],
-   "status": "ok"
+   "status": "missing"
   },
   "Bits of Gold": {
    "items": [
@@ -66,10 +66,10 @@
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xUV90RW80QnBpY3RfUWxHS3pGWW52SUFxT2ZVblF4aW1UWkxVa1podEtsdktmYThKNm9uZDYwZ3NTN2llSFJrTUI2WGRTdEdQNC1sSFVrcExnX3RXSkRaeGFWQUhCTzFya1AzUF9MejFIOGFuNWdDc0tRUVU?oc=5"
     }
    ],
-   "status": "stale"
+   "status": "ok"
   }
  },
- "updated_iso": "2026-12-26T20:46:09+00:00",
+ "updated_iso": "2026-12-27T10:02:00+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -157,6 +157,12 @@
    },
    "news": [
     {
+     "title": "מניית פועלים: שער, גרף, חדשות ודוחות",
+     "source": "ביזפורטל",
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKdDE5b1BOaGw3bFVfUWd5Wm1WOWJvVTRRUzNFbW1PU2wwT3JhUDBHMWMtN0REVkNGcWV3SkJ2SG9NVGhBMkE2U0pkUGwwWGg4QUVsVS1qVEdqSnZNdHpyRTVuc05tU1BBS3BVQTQ2QUkyLS1R?oc=5"
+    },
+    {
      "title": "בנק הפועלים הכניס יותר - בנק לאומי הרוויח יותר - FUNDER-PRO: השוואת הדוחות של שני ענקי הבנקאות הישראלים - מי מהם מוכן יותר להאטה ?",
      "source": "פאנדר",
      "date": "2026-11-19",
@@ -173,12 +179,6 @@
      "source": "ביזפורטל",
      "date": "2026-11-18",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IWDRxQXpqSFlDSkd1YnBxc09WSmViQjFpd0VJdEdBLS1VSXlwRVB0QTBtNU50ZE4yekN4Szd2djY4OUNSbEN6eVJNRVl2WjlNMTZ0VmxhR0VjTHVNNnZJUlp1VFd0UVQ3TXhLOVZBYU0?oc=5"
-    },
-    {
-     "title": "בנק לאומי הרוויח 3 מיליארד שקל ברבעון; יחלק לבעלי המניות 1.5 מיליארד",
-     "source": "כלכליסט",
-     "date": "2026-11-17",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5VzFjeHpiemI2TkdMNGVVcWZIVGNuYkx0V2M0aEZ1RVhKbTRTSFRfZWYwdkxoRHpsWUxHZmhuMjlQbVlmU1JOSjJwR0FnNTJ3VVBTUHRZUmlpMmpUQ2NWb1I5VQ?oc=5"
     }
    ]
   },
@@ -232,12 +232,6 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sTDVIX2UxWEl3Rlc5cW4wSzZDdk5kU1RPenU5N3AtNVhpRmc1eURVeTlVMTdqTkdBemQxUTMzbWVaeWlXZTVSaFVQbFpDN3U2dnJoMFpLcEpjd3NFREFGLWVVNWR4V3VEUVhqbnU3S1E?oc=5"
     },
     {
-     "title": "בנק הפועלים חילק ב-20 בדצמבר 424,414 מניות ל-417,656 חשבונות",
-     "source": "פאנדר",
-     "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Ob2lINTA2eTJsR1VycHRRamttVEhOdS1NWmJGU0RUUTBRSGNRZVZPVEZSU3g2LXlzR1VKTXZId0t4ZkJ4ZkU4Z2g3ZlNhbzVw?oc=5"
-    },
-    {
      "title": "במה להשקיע בבורסה? שלושה צ'אטבוטים הסכימו רק על מניה אחת - משפט - TheMarker",
      "source": "TheMarker",
      "date": "2026-12-22",
@@ -248,6 +242,12 @@
      "source": "בחדרי חרדים",
      "date": "2026-12-21",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlWjhZY0NtdExWSDJmR3pwT1YtY2tmdXJWUENGTzdRX2VqOWVWNkNDX1IxdFlMZlV5UDAyV2xCVUdYTkdMTWVsSWkwNA?oc=5"
+    },
+    {
+     "title": "מעל חצי מיליון לקוחות בחרו לקבל את מניית בנק הפועלים",
+     "source": "כלכליסט",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54ajc3UEpxZ19KRGNDWDU1TzNKX2pRWXRvMTkwLWZFTmNRRzNLV3BGaFgzdEVBUWNRY3QxM2JQWHhobnpPeXB2bUUyRFVqTHVrWGt1MFdaQlVGZzZrLVJrWXNXRQ?oc=5"
     }
    ]
   },
@@ -608,22 +608,22 @@
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04X2xGYnZ0RmRQZms0NE5uZ0JKNDhnalNFenBfdk9pcDh4aWdZajJZc0hkbVloS0ViWDNSQk1ES2xOa1NpWnVuVUlUeU9lU2preDMxWFlreER3YVVhOTlhckxNeUFOZ3Z0Zzhj?oc=5"
     },
     {
-     "title": "מדד הבנקים עלה 0.9%, קמטק ירדה 4.3% בנעילה בת\"א",
+     "title": "מניית הפניקס: שער, גרף, חדשות ודוחות",
      "source": "ביזפורטל",
-     "date": "2026-12-10",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0T01rMkJXNFg0LXBNU2NwY0N2anhKUWE0cFQwZlBuWmJjWXFDU0NKRkZ1cmVYbGVCV1ludkdMY2Ywb0JJYWJjTW5ibzJIcV80VklqUk9jTEtJcGUydDA0dV90aWExOGhCMElFSWtOS2k?oc=5"
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xbWdldExMUEptRjNnbWZfanBmUXlqRk5kSk01dXFYellZVTlnNDI4Z29Wd05HLWYwTkkxamhZbmQ4T0Y4M29CcEY4ZUtxMFRmVG9QOEtrcldFOG9mR1pOdllmQVJQenRvUnp6M2U4MU1EQVB4?oc=5"
     },
     {
-     "title": "הפניקס: בעלים, מנכ״ל, מוצרים, מניה, דיבידנד וטלפון שירות",
-     "source": "פואנטה",
-     "date": "2026-12-09",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BTWFFZ2NXa21BUHE1QWVQS1JEdkhkejVrUmlyWmZkNUlaeHRGTUE1OG9PS09HVEFCanJSTWpnVXo0dVRySXpyN3gzckRtLU9wZHJj?oc=5"
+     "title": "מניית מגה אור: שער, גרף, חדשות ודוחות",
+     "source": "ביזפורטל",
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XVFVpN0lqRklPM1dvUlVrWUFHbTIxdmxSb3BleUNsWTNQVW40NGFuLTRqVEg2TkpWSHdWX25GSXRXRm1DSU5BZGZzMXRZcU9iSmhMeVFKYVhGTXRxdWxGalVQVGktTlU4OGFHMV8yeWJ2TjA?oc=5"
     },
     {
-     "title": "ת\"א 90 ננעל בעלייה של 1.6% בהובלת הבנקים, ג'י סיטי צנחה 11.8%",
+     "title": "מניית דור אלון: שער, גרף, חדשות ודוחות",
      "source": "ביזפורטל",
-     "date": "2026-12-08",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kc2M4ay1fOTZuNDAyb1U1NnVGZVpMdmNTbDViU2FRX20zejhDX3pZUXhVdDNNdXpVTkpnMEVqd0FNMTVSTGJRMFF1eTdSeks2dDRkOUpiSS1MX1ZnSm82NW8zUnBSbXl5QlBQNERCT3I?oc=5"
+     "date": "2026-12-25",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42VlVBM0RYOHBjR292NWJMQk5NOTQ1eFZvTHpWaHVHMGlBUl93cTNzRDZET19XMmpBUnM0OUx6eEkxV3VsV0hXN3pYamx5Vm9zMUJXcGhOTm5xMF92WDVXS0NlT1VhcERYVzcySUNGS0lSemtpZXc?oc=5"
     }
    ]
   },
@@ -708,16 +708,16 @@
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXRaXzZTTFMzSjJ0ZGNXMkxMYlpXX3prZHlPNW9zYkZYbXNOWFN6Q2NaWW9UWE5mNmE3R21YYV83dVU4NHBpVUlBdk5iSlBZZnJyV25aS2tBTGdjTTM4VUdlV0RtZnd3dDhVLW1uTjUwYm5RY3ZrMTN1dnE3ZjdvWUN4Tk1qZ09JQXBNdWlocTg4MWVqSC1ad1dnM05DUQ?oc=5"
     },
     {
+     "title": "מניית עמל הולדינגס: שער, גרף, חדשות ודוחות",
+     "source": "ביזפורטל",
+     "date": "2026-12-15",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xdEE4R1lWVHZIc3F4YjV0ZlZBNGh5VkxYWElrMm5TOWNVMTBzX1J6RkJodE5YX1FFZlRmUmZMV3J6a1ZFaVB1SjdHX3gxeUp2TXJwUmlGWE93c2ZVMlNKU1MydW1NR2pOUjB4NmxhaU5jNDVYcGc?oc=5"
+    },
+    {
      "title": "מניית עמל עולה 5% למרות ירידה ברווחים",
      "source": "ביזפורטל",
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9odzduVmVaV3J1VjhEYUMtZi1BVkRSOC00TjJkLUh0UjhxQXU2Nm5uN19JSHB6cDA3RmdVSVk1Z0J1bUtRSXFabERLcmlMb0RRY0xzNV9PM0NKd1p5V0J6ZE9PRFlFR0E0cEN6bFI2bng?oc=5"
-    },
-    {
-     "title": "עמל הולדינגס - פרופיל מניה",
-     "source": "ביזפורטל",
-     "date": "2026-11-14",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzSHRwd3FjdzZCdWVPNzJ5Yks0eFZZWGd5dy1NR2MySWZOTm81d3dGRGNjS2lvY2NQYy1teXVoand6X19NT3JWWVBtVFZYZExwb3BSNjJwSEl6TEdGYzdYWEEyajJaY20zSmh3WnFlMmY?oc=5"
     }
    ]
   },
