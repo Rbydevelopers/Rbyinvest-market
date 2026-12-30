@@ -62,7 +62,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2026-12-29T18:42:49+00:00",
+ "updated_iso": "2026-12-30T00:21:52+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -109,34 +109,34 @@
   "NVDA": {
    "name": "NVIDIA Corporation",
    "ccy": "USD",
-   "last": 139.535,
+   "last": 140.11,
    "date": "2026-12-29",
-   "d1": -1.632007290656634,
-   "w1": 3.412889080482917,
-   "m1": -7.279554409712818,
-   "ytd": -25.182303666429284,
+   "d1": -1.2266516872013966,
+   "w1": 3.8390337328611412,
+   "m1": -6.897471263155753,
+   "ytd": -24.87399431080345,
    "status": "ok"
   },
   "SPY": {
    "name": "State Street SPDR S&P 500 ETF T",
    "ccy": "USD",
-   "last": 734.85,
+   "last": 736.27,
    "date": "2026-12-29",
-   "d1": -0.5050287602693881,
-   "w1": 0.8439636717281873,
-   "m1": 0.8965795524015885,
-   "ytd": 7.761906675604036,
+   "d1": -0.31276198991893045,
+   "w1": 1.0388372714982275,
+   "m1": 1.091554828520902,
+   "ytd": 7.970148695327861,
    "status": "ok"
   },
   "LUMI.TA": {
    "name": "BK LEUMI LE ISRAEL",
    "ccy": "ILA",
-   "last": 7681.0,
-   "date": "2026-12-29",
-   "d1": 1.0657894736842088,
-   "w1": 3.6572199730094512,
-   "m1": 5.551738353717184,
-   "ytd": 9.41595441595442,
+   "last": 7600.0,
+   "date": "2026-12-28",
+   "d1": 0.0,
+   "w1": 4.668778405178342,
+   "m1": 4.438642297650142,
+   "ytd": 8.26210826210827,
    "status": "ok",
    "he_name": "בנק לאומי",
    "fin": {
@@ -178,34 +178,34 @@
   "GOOGL": {
    "name": "Alphabet Inc.",
    "ccy": "USD",
-   "last": 285.255,
+   "last": 285.55,
    "date": "2026-12-29",
-   "d1": -1.690446208088947,
-   "w1": -1.6090674423498097,
-   "m1": 3.7441859716584647,
-   "ytd": -8.864215692392175,
+   "d1": -1.5887840539556164,
+   "w1": -1.5073211342323867,
+   "m1": 3.851468092448207,
+   "ytd": -8.769971951128197,
    "status": "ok"
   },
   "SNDK": {
    "name": "Sandisk Corporation",
    "ccy": "USD",
-   "last": 86.085,
+   "last": 86.52,
    "date": "2026-12-29",
-   "d1": -1.8415027593702837,
-   "w1": -0.2953408202845398,
-   "m1": 0.8493421613602559,
-   "ytd": 190.11710275082447,
+   "d1": -1.345496403919122,
+   "w1": 0.2084784720992383,
+   "m1": 1.3589456705957126,
+   "ytd": 191.5830983684705,
    "status": "ok"
   },
   "POLI.TA": {
    "name": "BANK HAPOALIM B.M.",
    "ccy": "ILA",
-   "last": 7719.0,
-   "date": "2026-12-29",
-   "d1": 2.1301931727970347,
-   "w1": 5.249522770657222,
-   "m1": 7.506963788300847,
-   "ytd": 7.133934767522554,
+   "last": 7558.0,
+   "date": "2026-12-28",
+   "d1": -0.29023746701847264,
+   "w1": 4.205156486970907,
+   "m1": 5.264623955431746,
+   "ytd": 4.899375433726583,
    "status": "ok",
    "he_name": "בנק הפועלים",
    "fin": {
@@ -247,12 +247,12 @@
   "DSCT.TA": {
    "name": "ISRAEL DISCOUNT BK",
    "ccy": "ILA",
-   "last": 3163.0,
-   "date": "2026-12-29",
-   "d1": 1.2808197246237496,
-   "w1": 3.2647730982696688,
-   "m1": 7.220338983050856,
-   "ytd": -6.475458308693083,
+   "last": 3123.0,
+   "date": "2026-12-28",
+   "d1": -0.09596928982725794,
+   "w1": 3.410596026490076,
+   "m1": 5.864406779661024,
+   "ytd": -7.658190419869904,
    "status": "ok",
    "he_name": "בנק דיסקונט",
    "fin": {
@@ -266,40 +266,40 @@
    },
    "news": [
     {
-     "title": "עמלות מסחר בבורסה 2026: איפה הכי זול לקנות מניות בארץ ובחו\"ל, לפי נתוני הבורסה",
-     "source": "ביזפורטל",
-     "date": "2026-12-27",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lY1k3elFjbEQ4YzNzV3pRNS1mWWQwaUdJT2FHRW5WWkxLMXU5WmxScDZJSHpJeXI2dTdMaUhNYVlOeC0zTy0tZnFxR3FqNHU0eTkxMHBIRW1lb2tIelNTYlFsdVZpVkQ1U05Iajd3?oc=5"
-    },
-    {
-     "title": "דיסקונט - המלצות על מניה",
-     "source": "ביזפורטל",
-     "date": "2026-12-25",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02Rzc3YnpncHJ2ZmpzOG5wUTFiTEJteGQ0MUJOOTAxYnE2TWY3ckdYOUxoa3BwaXJRMHlicnF6R29KekZKVWhJVkhlRlRhSkFKOHBFT0RHVjA4NG5jY3hCcDkwU1hGYVZHOWpfWXdkY1doSjVYVzdJ?oc=5"
-    },
-    {
      "title": "בנק דיסקונט: טלפון, משכנתאות, סניפים, מספר בנק, מרכנתיל ומי הבעלים",
      "source": "פואנטה",
      "date": "2026-12-13",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zZm56T3hGc3pJQkhodTlwRUFxR001S3NXTDh2OTQ3M2FvbWpkZzI1Y2ZVRlViWGxsb2JrSkpPcmN3ZXFTSW1CYWFVRHZ3RUpoV2F5N254V0hSSHM?oc=5"
     },
     {
+     "title": "איתותים על מניות בוול סטריט: השירות החדש של הבנק הבינלאומי",
+     "source": "פואנטה",
+     "date": "2026-12-13",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KM25GSHBNU3NWNldYRkw2aU5nV3lVWXRWUjIzY2Q5REtoVndySC15Mll3UmhvYi1vWHhPSTZoN2hBZk50MjQwc0tJNnFYUXBoS0tXR0lqNkFnMHlHLXNieUxB?oc=5"
+    },
+    {
      "title": "\"שוק איגרות החוב אטרקטיבי ביותר\": איפה רואה הזדמנויות יועץ ההשקעות של דיסקונט",
      "source": "ביזפורטל",
      "date": "2026-12-07",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ndkNLVy1zRTdaZGZSSlVCbkFadFFjX1ZhWXVMSElhbHZKa0FHemlDTThxVXE3ZVJJOUtkUnlHcFlJN2hFODVhZzFHNV9KYmVIcTlaUzNfbEt5bi1HaUI1dWtvYjRtMmpNNkxKMlhDdUw?oc=5"
+    },
+    {
+     "title": "בנק אוף אמריקה מזהה הזדמנות במניית דיסקונט",
+     "source": "גלובס",
+     "date": "2026-11-19",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XR3g3N3l6V3lQNDNNd3VYRXdLeWdMOURral9JVDZFQmZ6eHFCNFpBYVpIcnZpa0pNMUdKalFZeDBCcm1Pbzg0dTlrN2FNdGNGV0Q0ZU9udUtuN0lDMG1xaWJRMVM3V280?oc=5"
     }
    ]
   },
   "MZTF.TA": {
    "name": "MIZRAHI TEFAHOT BK",
    "ccy": "ILA",
-   "last": 22030.0,
-   "date": "2026-12-29",
-   "d1": 1.8963922294171986,
-   "w1": 4.65558194774347,
-   "m1": 7.884427032321262,
-   "ytd": -0.9442446043165464,
+   "last": 21620.0,
+   "date": "2026-12-28",
+   "d1": 0.04627487274408981,
+   "w1": 4.748062015503884,
+   "m1": 5.876591576885404,
+   "ytd": -2.7877697841726667,
    "status": "ok",
    "he_name": "מזרחי טפחות",
    "fin": {
@@ -325,28 +325,28 @@
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02Rzc3YnpncHJ2ZmpzOG5wUTFiTEJteGQ0MUJOOTAxYnE2TWY3ckdYOUxoa3BwaXJRMHlicnF6R29KekZKVWhJVkhlRlRhSkFKOHBFT0RHVjA4NG5jY3hCcDkwU1hGYVZHOWpfWXdkY1doSjVYVzdJ?oc=5"
     },
     {
+     "title": "שני הבנקים שעשויים להרוויח ממכירת קרפור - בלי להחזיק אפילו מניה אחת ברשת",
+     "source": "ביזפורטל",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rQVJ6N25LSEQtbGEzMmhvZEhSSVk4dkcwTDBqVE1mZTdFTVZHRjZJQ1R6bGdfMVhCdGxjbmFpMVIteWlWSjBub3pBVUl4Xy1lWjJuREY3QlQ5NTdJVTR0Z2hmNjhqNE45XzZnUkVSTUM?oc=5"
+    },
+    {
      "title": "הבורסה תרכוש מלאומי ומזרחי טפחות 37.5% ממס\"ב ב-146 מיליון שקל",
      "source": "ביזפורטל",
      "date": "2026-12-15",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LYWJaZm1PaXJzR3Z0VnNaTzVxYjZZZ0VsRWQ4dld2V21zbW1CVTNITVhwLTA4RGZadGUyWkZRRXhmTEhTYXB0cGZtUlFRbkQxVFQ1bFBKeE5teHhRUUVOTWFvZlhxN04yQjRkVG83Nlo?oc=5"
-    },
-    {
-     "title": "הבנקאי שטוען: המניות בסקטור הזה מעניינות לאחר שאיבדו 40%",
-     "source": "גלובס",
-     "date": "2026-12-08",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnbHE2Vk16LUg3bDRXZEVCcEJVNF9BVGF1Z210cnVST3p1d0YyVm84RzZXN2FuN2hOMlFxVnlUNFJJM01xNUdHTlZuUDBHQlpRc3hxT0RNYUN1Q3FKQ2t0aXZVdVRzeEUt?oc=5"
     }
    ]
   },
   "FIBI.TA": {
    "name": "FIRST INTER BK ISR",
    "ccy": "ILA",
-   "last": 21840.0,
-   "date": "2026-12-29",
-   "d1": 2.0560747663551426,
-   "w1": 3.703703703703698,
-   "m1": 6.329113924050622,
-   "ytd": -12.814371257485035,
+   "last": 21400.0,
+   "date": "2026-12-28",
+   "d1": -0.971772327626097,
+   "w1": 3.833090732654054,
+   "m1": 4.186952288218104,
+   "ytd": -14.57085828343313,
    "status": "ok",
    "he_name": "הבינלאומי הראשון",
    "fin": {
@@ -388,12 +388,12 @@
   "JBNK.TA": {
    "name": "BANK OF JERUSALEM",
    "ccy": "ILA",
-   "last": 1686.0,
-   "date": "2026-12-29",
-   "d1": 0.17825311942958333,
-   "w1": -2.2041763341067333,
-   "m1": -4.20454545454545,
-   "ytd": -27.2020725388601,
+   "last": 1683.0,
+   "date": "2026-12-28",
+   "d1": -3.2758620689655182,
+   "w1": -4.102564102564099,
+   "m1": -4.374999999999996,
+   "ytd": -27.331606217616578,
    "status": "ok",
    "he_name": "בנק ירושלים",
    "fin": {
@@ -435,12 +435,12 @@
   "HARL.TA": {
    "name": "HAREL INS INVS",
    "ccy": "ILA",
-   "last": 17970.0,
-   "date": "2026-12-29",
-   "d1": -0.2774694783573839,
-   "w1": -2.442996742671011,
-   "m1": -3.126684636118593,
-   "ytd": 44.56958970233307,
+   "last": 18020.0,
+   "date": "2026-12-28",
+   "d1": -2.3306233062330595,
+   "w1": -1.6912165848336103,
+   "m1": -2.857142857142858,
+   "ytd": 44.971842316975064,
    "status": "ok",
    "he_name": "הראל השקעות",
    "fin": {
@@ -482,12 +482,12 @@
   "PHOE.TA": {
    "name": "PHOENIX FINANC LTD",
    "ccy": "ILA",
-   "last": 17000.0,
-   "date": "2026-12-29",
-   "d1": 0.5322294500295754,
-   "w1": -2.2426682001150056,
-   "m1": -0.3516998827667095,
-   "ytd": 28.98330804248861,
+   "last": 16910.0,
+   "date": "2026-12-28",
+   "d1": -2.5360230547550433,
+   "w1": -2.197802197802201,
+   "m1": -0.8792497069167626,
+   "ytd": 28.300455235204858,
    "status": "ok",
    "he_name": "הפניקס",
    "fin": {
@@ -529,12 +529,12 @@
   "MGDL.TA": {
    "name": "MIGDAL INS & FINAN",
    "ccy": "ILA",
-   "last": 2116.0,
-   "date": "2026-12-29",
-   "d1": 0.379506641366234,
-   "w1": -0.7969995311767453,
-   "m1": 12.6730564430245,
-   "ytd": 36.869340232858995,
+   "last": 2108.0,
+   "date": "2026-12-28",
+   "d1": -0.47214353163361755,
+   "w1": -1.5873015873015928,
+   "m1": 12.247071352502669,
+   "ytd": 36.35187580853816,
    "status": "ok",
    "he_name": "מגדל ביטוח",
    "fin": {
@@ -576,12 +576,12 @@
   "CLIS.TA": {
    "name": "CLAL FIN & INS LTD",
    "ccy": "ILA",
-   "last": 28200.0,
-   "date": "2026-12-29",
-   "d1": 0.1776198934280604,
-   "w1": -0.5291005291005346,
-   "m1": 8.92236384704519,
-   "ytd": 37.09285367039379,
+   "last": 28150.0,
+   "date": "2026-12-28",
+   "d1": -1.5734265734265729,
+   "w1": 0.10668563300142431,
+   "m1": 8.729239088451134,
+   "ytd": 36.84978123480798,
    "status": "ok",
    "he_name": "כלל ביטוח",
    "fin": {
@@ -623,12 +623,12 @@
   "MMHD.TA": {
    "name": "MENORA MIVTACHIM",
    "ccy": "ILA",
-   "last": 51700.0,
-   "date": "2026-12-29",
-   "d1": 0.01934610176048679,
-   "w1": -1.071565250669726,
-   "m1": 3.400000000000003,
-   "ytd": 29.44416624937407,
+   "last": 51690.0,
+   "date": "2026-12-28",
+   "d1": -0.8630609896432717,
+   "w1": -1.2041284403669694,
+   "m1": 3.3800000000000052,
+   "ytd": 29.419128693039553,
    "status": "ok",
    "he_name": "מנורה מבטחים",
    "fin": {
@@ -670,12 +670,12 @@
   "AMAL.TA": {
    "name": "AMAL HOLDINGS AD L",
    "ccy": "ILA",
-   "last": 1555.0,
-   "date": "2026-12-29",
-   "d1": 3.6666666666666625,
-   "w1": 2.3026315789473673,
-   "m1": -3.3561218147918015,
-   "ytd": 7702.3079588020355,
+   "last": 1500.0,
+   "date": "2026-12-28",
+   "d1": 0.0,
+   "w1": 0.0,
+   "m1": -6.774394033561215,
+   "ytd": 7426.342082445694,
    "status": "ok",
    "he_name": "עמל החזקות",
    "fin": {
@@ -717,12 +717,12 @@
   "MTRD.TA": {
    "name": "MEITAV TRADE INV",
    "ccy": "ILA",
-   "last": 1781.0,
-   "date": "2026-12-29",
-   "d1": 0.11242270938729426,
-   "w1": 7.548309178743962,
-   "m1": 5.384615384615388,
-   "ytd": 8289.072248714674,
+   "last": 1779.0,
+   "date": "2026-12-28",
+   "d1": -0.8361204013377921,
+   "w1": 6.14558472553699,
+   "m1": 5.266272189349119,
+   "ytd": 8279.651617329257,
    "status": "ok",
    "he_name": "מיטב טרייד",
    "fin": {
