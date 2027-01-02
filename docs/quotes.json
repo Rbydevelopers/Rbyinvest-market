@@ -62,7 +62,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2027-01-01T18:48:41+00:00",
+ "updated_iso": "2027-01-02T00:34:50+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -131,12 +131,12 @@
   "LUMI.TA": {
    "name": "BK LEUMI LE ISRAEL",
    "ccy": "ILA",
-   "last": 7800.0,
-   "date": "2027-01-01",
-   "d1": 2.3353450537916487,
-   "w1": 2.6315789473684292,
-   "m1": 8.183079056865461,
-   "ytd": 2.3353450537916487,
+   "last": 7622.0,
+   "date": "2026-12-31",
+   "d1": -0.23560209424083878,
+   "w1": 0.7268402273027608,
+   "m1": 2.5013448090371204,
+   "ytd": 8.575498575498575,
    "status": "ok",
    "he_name": "בנק לאומי",
    "fin": {
@@ -200,12 +200,12 @@
   "POLI.TA": {
    "name": "BANK HAPOALIM B.M.",
    "ccy": "ILA",
-   "last": 7910.0,
-   "date": "2027-01-01",
-   "d1": 3.45278577033743,
-   "w1": 4.353562005277034,
-   "m1": 8.908164670246466,
-   "ytd": 3.45278577033743,
+   "last": 7646.0,
+   "date": "2026-12-31",
+   "d1": 0.05234231876471984,
+   "w1": 1.9330755899213514,
+   "m1": 3.632420710219564,
+   "ytd": 6.120749479528098,
    "status": "ok",
    "he_name": "בנק הפועלים",
    "fin": {
@@ -247,12 +247,12 @@
   "DSCT.TA": {
    "name": "ISRAEL DISCOUNT BK",
    "ccy": "ILA",
-   "last": 3138.0,
-   "date": "2027-01-01",
-   "d1": 1.3893376413570246,
-   "w1": 0.38387715930903177,
-   "m1": 5.196111297351669,
-   "ytd": 1.3893376413570246,
+   "last": 3095.0,
+   "date": "2026-12-31",
+   "d1": -0.737652341244388,
+   "w1": -0.7058068655758754,
+   "m1": 0.8800521512385862,
+   "ytd": -8.48610289769367,
    "status": "ok",
    "he_name": "בנק דיסקונט",
    "fin": {
@@ -294,12 +294,12 @@
   "MZTF.TA": {
    "name": "MIZRAHI TEFAHOT BK",
    "ccy": "ILA",
-   "last": 22000.0,
-   "date": "2027-01-01",
-   "d1": 2.9480580252690736,
-   "w1": 1.8047200370199024,
-   "m1": 7.317073170731714,
-   "ytd": 2.9480580252690736,
+   "last": 21370.0,
+   "date": "2026-12-31",
+   "d1": -1.5207373271889368,
+   "w1": -1.1105969458583997,
+   "m1": 1.5201900237529653,
+   "ytd": -3.9118705035971257,
    "status": "ok",
    "he_name": "מזרחי טפחות",
    "fin": {
@@ -341,12 +341,12 @@
   "FIBI.TA": {
    "name": "FIRST INTER BK ISR",
    "ccy": "ILA",
-   "last": 21990.0,
-   "date": "2027-01-01",
-   "d1": 2.6610644257702987,
-   "w1": 1.7584451642757903,
-   "m1": 8.271787296898081,
-   "ytd": 2.6610644257702987,
+   "last": 21420.0,
+   "date": "2026-12-31",
+   "d1": -0.9250693802035137,
+   "w1": -1.15366866635902,
+   "m1": 2.145922746781115,
+   "ytd": -14.491017964071862,
    "status": "ok",
    "he_name": "הבינלאומי הראשון",
    "fin": {
@@ -388,12 +388,12 @@
   "JBNK.TA": {
    "name": "BANK OF JERUSALEM",
    "ccy": "ILA",
-   "last": 1737.0,
-   "date": "2027-01-01",
-   "d1": 3.9497307001795434,
-   "w1": -0.17241379310344307,
-   "m1": -3.9269911504424826,
-   "ytd": 3.9497307001795434,
+   "last": 1671.0,
+   "date": "2026-12-31",
+   "d1": -0.5357142857142838,
+   "w1": -1.763668430335097,
+   "m1": -10.112963959117804,
+   "ytd": -27.849740932642487,
    "status": "ok",
    "he_name": "בנק ירושלים",
    "fin": {
@@ -413,12 +413,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JUUpYMmtQYWtDaXhScjB0VkczNjMwZmpKbllsSUF0Nmc1XzUyZnFLWGRLMklhLThXT19ldE54dDA2dW5JRlNfVHJPbU1GNXZV?oc=5"
     },
     {
-     "title": "מצטרף חדש למרוץ: בנק ירושלים בוחן את רכישת כאל, המניה מזנקת במחזור קטן",
-     "source": "גלובס",
-     "date": "2026-12-01",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLYUZUTzN1S0toVjhWXzdiUWptS09qTDl0S0dESTllVWFEY1VOSUFaSk0xTWM0bU1sZmk0eGdvUjUwME13a05OOGQzSmFGM0s1OXQ1d21zQi1KNVhRRmhHXzlFbnI0RkFQ?oc=5"
-    },
-    {
      "title": "האם פרשת היעלמות העובדת עדיין מוחקת שווי לבנק ירושלים? | וואלה כלכלה ועסקים",
      "source": "וואלה",
      "date": "2026-10-26",
@@ -429,18 +423,24 @@
      "source": "ביזפורטל",
      "date": "2026-08-17",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OdS1KOWw1UEFKZTBkTFV1QS1nMHRlWUg2LTJHcXVaQ19DbHRlQ2dIb213Q2VJdE9PSlAzM2x6aHJuMzRGanotdDZoTEF5RmlRdWM0NzR6eFJHc3BrRUNLbk4yMVowQ3YyT1EyQ3dDMGc?oc=5"
+    },
+    {
+     "title": "אחרי דרמת מלי יהלומי: בנק ירושלים חושף את הדוחות הרבעוניים",
+     "source": "ice (אייס)",
+     "date": "2026-08-17",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXbDJtZk1tQUpIbVlqY2x4N013M1QzVl9FaXQ3cFNDSDVZclNIbEtPekxTNmxhWjVvZEh0NU9TaWZka3NlVG5RenRPU0hJMFZ0LXIwcUs2azFBRGNUTDhN?oc=5"
     }
    ]
   },
   "HARL.TA": {
    "name": "HAREL INS INVS",
    "ccy": "ILA",
-   "last": 17790.0,
-   "date": "2027-01-01",
-   "d1": -0.44767767207610776,
-   "w1": -3.577235772357723,
-   "m1": -6.319115323854662,
-   "ytd": -0.44767767207610776,
+   "last": 17870.0,
+   "date": "2026-12-31",
+   "d1": -0.7222222222222241,
+   "w1": -4.438502673796796,
+   "m1": -6.2926061877294215,
+   "ytd": 43.76508447304908,
    "status": "ok",
    "he_name": "הראל השקעות",
    "fin": {
@@ -482,12 +482,12 @@
   "PHOE.TA": {
    "name": "PHOENIX FINANC LTD",
    "ccy": "ILA",
-   "last": 16300.0,
-   "date": "2027-01-01",
-   "d1": -1.2719563900666309,
-   "w1": -6.051873198847257,
-   "m1": -5.177428737638157,
-   "ytd": -1.2719563900666309,
+   "last": 16510.0,
+   "date": "2026-12-31",
+   "d1": -3.4502923976608146,
+   "w1": -5.87229190421893,
+   "m1": -5.549199084668189,
+   "ytd": 25.265553869499247,
    "status": "ok",
    "he_name": "הפניקס",
    "fin": {
@@ -529,12 +529,12 @@
   "MGDL.TA": {
    "name": "MIGDAL INS & FINAN",
    "ccy": "ILA",
-   "last": 2030.0,
-   "date": "2027-01-01",
-   "d1": -0.24570024570024218,
-   "w1": -4.154863078375826,
-   "m1": 2.8368794326241176,
-   "ytd": -0.24570024570024218,
+   "last": 2035.0,
+   "date": "2026-12-31",
+   "d1": -3.964134025483723,
+   "w1": -4.86208508648901,
+   "m1": 1.9028542814221394,
+   "ytd": 31.63001293661061,
    "status": "ok",
    "he_name": "מגדל ביטוח",
    "fin": {
@@ -576,12 +576,12 @@
   "CLIS.TA": {
    "name": "CLAL FIN & INS LTD",
    "ccy": "ILA",
-   "last": 27750.0,
-   "date": "2027-01-01",
-   "d1": -0.17985611510791255,
-   "w1": -2.9720279720279685,
-   "m1": 0.9457984721716883,
-   "ytd": -0.17985611510791255,
+   "last": 27800.0,
+   "date": "2026-12-31",
+   "d1": -1.5929203539822967,
+   "w1": -3.7729318103149834,
+   "m1": 0.43352601156070314,
+   "ytd": 35.148274185707336,
    "status": "ok",
    "he_name": "כלל ביטוח",
    "fin": {
@@ -623,12 +623,12 @@
   "MMHD.TA": {
    "name": "MENORA MIVTACHIM",
    "ccy": "ILA",
-   "last": 50350.0,
-   "date": "2027-01-01",
-   "d1": -1.4677103718199636,
-   "w1": -3.4330648254698892,
-   "m1": -0.47440205574224015,
-   "ytd": -1.4677103718199636,
+   "last": 51100.0,
+   "date": "2026-12-31",
+   "d1": -0.8729388942773975,
+   "w1": -3.512084592145015,
+   "m1": -1.0265349602944007,
+   "ytd": 27.941912869303962,
    "status": "ok",
    "he_name": "מנורה מבטחים",
    "fin": {
@@ -670,12 +670,12 @@
   "AMAL.TA": {
    "name": "AMAL HOLDINGS AD L",
    "ccy": "ILA",
-   "last": 1530.0,
-   "date": "2027-01-01",
-   "d1": 2.0000000000000018,
-   "w1": 2.0000000000000018,
-   "m1": 5.517241379310356,
-   "ytd": 2.0000000000000018,
+   "last": 1500.0,
+   "date": "2026-12-31",
+   "d1": -0.990099009900991,
+   "w1": 0.0,
+   "m1": -7.749077490774903,
+   "ytd": 7426.342082445694,
    "status": "ok",
    "he_name": "עמל החזקות",
    "fin": {
@@ -701,28 +701,28 @@
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9odzduVmVaV3J1VjhEYUMtZi1BVkRSOC00TjJkLUh0UjhxQXU2Nm5uN19JSHB6cDA3RmdVSVk1Z0J1bUtRSXFabERLcmlMb0RRY0xzNV9PM0NKd1p5V0J6ZE9PRFlFR0E0cEN6bFI2bng?oc=5"
     },
     {
+     "title": "נעילה מעורבת בת\"א; הדולר זינק ומתקרב ל3.35 שקלים",
+     "source": "גלובס",
+     "date": "2026-11-24",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03dXNlTWYzdE1SdmszWlFjTW9iRUhzdHlnOHh3MnAyUnlodk5UTngwY3d5VGtlY2VteEdlXzhweUd4eWNWRUwwNEpYVXNlYkh1S0NOWnlIbGdyVjVrY0xFS3hHemE1Z3hr?oc=5"
+    },
+    {
      "title": "ירידה ברווח הרבעוני של עמל הולדינגס - גם בשל הוצאות השכר",
      "source": "כלכליסט",
      "date": "2026-11-24",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OM285UVh0b0k3aEFOTGpZQXI4TGNCd29JTXRoQ1FNZUhqN041SzZfekFsLVhPeS1jRjMxaVREb1ljMjkyVmNoLVZPZ3h6Q2NEOG5kMTc2VGVqUFdNWVFtdDV3?oc=5"
-    },
-    {
-     "title": "עמל הולדינגס - פרופיל מניה",
-     "source": "ביזפורטל",
-     "date": "2026-11-14",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzSHRwd3FjdzZCdWVPNzJ5Yks0eFZZWGd5dy1NR2MySWZOTm81d3dGRGNjS2lvY2NQYy1teXVoand6X19NT3JWWVBtVFZYZExwb3BSNjJwSEl6TEdGYzdYWEEyajJaY20zSmh3WnFlMmY?oc=5"
     }
    ]
   },
   "MTRD.TA": {
    "name": "MEITAV TRADE INV",
    "ccy": "ILA",
-   "last": 1800.0,
-   "date": "2027-01-01",
-   "d1": 2.2727272727272707,
-   "w1": 0.33444816053511683,
-   "m1": 2.33086981239341,
-   "ytd": 2.2727272727272707,
+   "last": 1760.0,
+   "date": "2026-12-31",
+   "d1": 0.2849002849002913,
+   "w1": -2.2222222222222254,
+   "m1": -0.9009009009009028,
+   "ytd": 8190.1556191677855,
    "status": "ok",
    "he_name": "מיטב טרייד",
    "fin": {
