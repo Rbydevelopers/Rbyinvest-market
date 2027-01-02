@@ -1,6 +1,6 @@
 {
- "updated_il": "02.01.2027 02:34",
- "updated_iso": "2027-01-02T02:34:15.754407+02:00",
+ "updated_il": "02.01.2027 12:08",
+ "updated_iso": "2027-01-02T12:08:50.588842+02:00",
  "central_bank_rates": [
   {
    "label": "Israel — BoI",
@@ -224,34 +224,34 @@
   "israel": [
    {
     "label": "TA-35",
-    "value": 4197.21,
+    "value": 4183.46,
     "status": "ok",
-    "d1": -0.8002671827213814,
-    "w1": -1.6519398142162633,
-    "m1": 3.125805493585476,
-    "ytd": 15.981226875295329,
+    "d1": -0.3275985744808585,
+    "w1": -1.1558490312663428,
+    "m1": 3.139201204195907,
+    "ytd": -0.3275985744808585,
     "key": "TA35.TA",
     "as_of": "2027-01-02"
    },
    {
     "label": "TA-90",
-    "value": 3741.76,
+    "value": 3774.5,
     "status": "ok",
-    "d1": -0.2226627330148001,
-    "w1": -2.3352806059472986,
-    "m1": -2.440705970002177,
-    "ytd": -1.8897031824450572,
+    "d1": 0.8749890465697074,
+    "w1": -1.3581700915210715,
+    "m1": -0.39714606309999567,
+    "ytd": 0.8749890465697074,
     "key": "TA90.TA",
     "as_of": "2027-01-02"
    },
    {
     "label": "TA-125",
-    "value": 4090.81,
+    "value": 4088.4,
     "status": "ok",
-    "d1": -0.7027037661954116,
-    "w1": -1.7991845725171096,
-    "m1": 2.0019857442797218,
-    "ytd": 11.92550696249739,
+    "d1": -0.05891635679678986,
+    "w1": -1.2110637849029104,
+    "m1": 2.4879987573715345,
+    "ytd": -0.05891635679678986,
     "key": "^TA125.TA",
     "as_of": "2027-01-02"
    },
@@ -375,12 +375,12 @@
    },
    {
     "label": "Nifty 50 — India",
-    "value": 25309.9,
+    "value": 25275.5,
     "status": "ok",
-    "d1": 0.9220990619433378,
-    "w1": 0.11669118979198423,
-    "m1": -2.252902240448762,
-    "ytd": -3.1370523506066283,
+    "d1": -0.13591673651052183,
+    "w1": -0.0193841495754854,
+    "m1": -1.5368134008570289,
+    "ytd": -0.13591673651052183,
     "key": "^NSEI",
     "as_of": "2027-01-02"
    }
@@ -400,7 +400,7 @@
   "  JP yields (2026/12/25): {'1Y': 1.779, '3Y': 1.947, '5Y': 2.164, '10Y': 2.765}",
   "Indices: israel",
   "  search 'TA Banks 5': TA-BANKS.TA[TLV] TA Banks-5, HRL-F12.TA[TLV] Harel Index Funds Ltd. - Harel Sal (4A) TA-Banks 5, 204.TA[TLV] TA Banks 5-Equal Weight",
-  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, CINSF[PNK] China Taiping Insurance Holdings Company Limited, HIUC.SG[STU] China Taiping Insurance Holdings Co Ltd, CTIHY[PNK] China Taiping Insurance Holdings Company Limited, AKHI.QA[DOH] Al Khaleej Takaful Insurance Company Q.P.S.C.",
+  "  search 'TA Insurance': 0966.HK[HKG] China Taiping Insurance Holdings Company Limited, CTIHY[PNK] China Taiping Insurance Holdings Company Limited, HIUC.F[FRA] China Taiping Insurance Holdings Company Limited, CINSF[PNK] China Taiping Insurance Holdings Company Limited, WETHAQ.KW[KUW] Wethaq Takaful Insurance Company K.S.C.P.",
   "Indices: us",
   "Indices: europe",
   "Indices: asia",
