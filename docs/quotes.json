@@ -2,7 +2,7 @@
  "news": {
   "שב״א (Shva)": {
    "items": [],
-   "status": "ok"
+   "status": "missing"
   },
   "מס״ב (Masav)": {
    "items": [],
@@ -62,7 +62,7 @@
    "status": "ok"
   }
  },
- "updated_iso": "2027-01-02T10:09:18+00:00",
+ "updated_iso": "2027-01-02T17:21:25+00:00",
  "source": "Yahoo Finance (via yfinance)",
  "lists": {
   "alerts": [
@@ -366,6 +366,12 @@
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94YXo0dlhoUkJjbTh4Nk5rTDNNdWZKeS10b2N6cjBfcjBBaGt0a1lidXFfaHpNT285T1cyZHUxZ1pjelo5YzkxcEs3S2xYR0czc3Rv?oc=5"
     },
     {
+     "title": "מעל 1.2 מיליארד מניות של HD Securities נסחרות רשמית בבורסת HOSE.",
+     "source": "Vietnam.vn",
+     "date": "2026-12-31",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTk9YZGUzbnhKYS1PZTAtMWZwSkVPTDU4bk0ya1dyWkFhdkdvTWE4SkVtQVoyVlFfcF9NcUxWbVdhMFRhTWFsQUl2VTdhcmlXc3ZKNC1hUzBWZFFPblZqcHBDNjhLV1FwcExhaDNPazFuMUxRZ1hIQkk1ZHhpYmd1VmU4VlhxRlEwRVVRYThXWUdaQQ?oc=5"
+    },
+    {
      "title": "דירוג מניות הבנקים ב-2026: הגדולים השאירו את היתר מאחור",
      "source": "ice (אייס)",
      "date": "2026-12-28",
@@ -376,12 +382,6 @@
      "source": "ביזפורטל",
      "date": "2026-12-27",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lY1k3elFjbEQ4YzNzV3pRNS1mWWQwaUdJT2FHRW5WWkxLMXU5WmxScDZJSHpJeXI2dTdMaUhNYVlOeC0zTy0tZnFxR3FqNHU0eTkxMHBIRW1lb2tIelNTYlFsdVZpVkQ1U05Iajd3?oc=5"
-    },
-    {
-     "title": "כיום, כמעט 300 מניות נסחרות ביום האחרון ב-HNX לפני שהן עוברות ל-HOSE.",
-     "source": "Vietnam.vn",
-     "date": "2026-12-22",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR1MtX0hzb2VMN1Ixd0dzak5aekRPSkw4cjRxbmk5Z1U0NlJSbXRMSVNSQ3Bod3VPdVIwc2ltR3h2V012Z3dqcnVTWjZpbGVzbHhJb0ExTGhROUx6M1FFdTdTT3M1cjRJMmlSUzJpMzd6RFhNd21IMDhYRHZCN0FkOC01cEhvVmR3MGYzLTY1TXFiblFLZ1RvMHBWb2h5TDhXTjVrejFB?oc=5"
     }
    ]
   },
@@ -413,22 +413,22 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lY1k3elFjbEQ4YzNzV3pRNS1mWWQwaUdJT2FHRW5WWkxLMXU5WmxScDZJSHpJeXI2dTdMaUhNYVlOeC0zTy0tZnFxR3FqNHU0eTkxMHBIRW1lb2tIelNTYlFsdVZpVkQ1U05Iajd3?oc=5"
     },
     {
-     "title": "אחרי שלא הצליח לרכוש את ישראכרט, בנק ירושלים בוחן רכישת מניות בכאל",
-     "source": "פאנדר",
-     "date": "2026-12-02",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JUUpYMmtQYWtDaXhScjB0VkczNjMwZmpKbllsSUF0Nmc1XzUyZnFLWGRLMklhLThXT19ldE54dDA2dW5JRlNfVHJPbU1GNXZV?oc=5"
+     "title": "מעל חצי מיליון לקוחות בחרו לקבל את מניית בנק הפועלים",
+     "source": "כלכליסט",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54ajc3UEpxZ19KRGNDWDU1TzNKX2pRWXRvMTkwLWZFTmNRRzNLV3BGaFgzdEVBUWNRY3QxM2JQWHhobnpPeXB2bUUyRFVqTHVrWGt1MFdaQlVGZzZrLVJrWXNXRQ?oc=5"
+    },
+    {
+     "title": "מעל חצי מיליון לקוחות בחרו לקבל את מניית בנק הפועלים",
+     "source": "כיכר השבת",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2tmV0Jwa3FwSmVMY3Q1UkNkbFRRa3pqUmNOWERKbEFSbEdZaW5nR3hrT2lOQmZPMi1TTk1EaTlXSjlMRk1pcEV4LWRmdkEzRjhDRUN0Tllib0VEM0NKNzVVSEdkVEE5WDZnaEVncVZ6dXpYU19PMEg1Rlg2YXNEX2hiSkVWMVNMZFViYldn?oc=5"
     },
     {
      "title": "37% מתיק ההשקעות במניה אחת: \"זה איש עסקים ששם כסף על הציבור שלי\"",
      "source": "TheMarker",
      "date": "2026-12-01",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXBRcDUyZHRmZlZIRnlMWGxYZzZCbFpVdGRlLUFYajJJUUx0RUZERUJsaUswa253WmEyY0pQVGxaY2s1TDFTcTg2Q19VZ3lOQ1pZZFdXcXNVb1VWeFZ3eXJlVjZvc2hraHE4R3BPZHE3RFY1WmNWQlV6Xy04X1o4YXNzZlNvMHYzcEhPbnFnVUxaU1U3VlpzQWxYV0Y2Qjh6R1dHMXdhcVVyeXpLT094a2hBcnpWX3FCeHRZaUxSMDdXNGs?oc=5"
-    },
-    {
-     "title": "האם פרשת היעלמות העובדת עדיין מוחקת שווי לבנק ירושלים? | וואלה כלכלה ועסקים",
-     "source": "וואלה",
-     "date": "2026-10-26",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43VEJGQTNfU29jRkJkVm04UjNiem9pVlZjTEFUWGpWZnpuQVFXZTVYcld5U2g1UnJYRGkyblFZbWt3bVF5N1Vlc1g1ZUF2cWh6QmhaOXpjRkpFc2RXSnlVU3FB?oc=5"
     }
    ]
   },
